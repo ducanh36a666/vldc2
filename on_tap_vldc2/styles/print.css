@@ -1,0 +1,101 @@
+/* =========================================================
+   VLDC2 · In ấn khổ A4 (Tờ công thức, Khung lý thuyết, Hằng số)
+   ========================================================= */
+@page {
+  size: A4;
+  margin: 13mm 12mm 14mm;
+}
+
+@media print {
+  html, body {
+    background: #ffffff !important;
+    color: #111827 !important;
+    font-family: "Segoe UI", Arial, sans-serif !important;
+    font-size: 9.6pt !important;
+    line-height: 1.42 !important;
+    min-height: 0 !important;
+  }
+  body > *:not(.print-area) { display: none !important; }
+  .print-area {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .print-area a { color: #111827 !important; text-decoration: none !important; }
+  .print-area .doc-a4 {
+    max-width: none !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+    box-shadow: none !important;
+  }
+  .print-area .doc-a4 h1 {
+    font-size: 17pt !important;
+    margin: 0 0 2mm !important;
+    color: #111827 !important;
+  }
+  .print-area .doc-a4 h2 {
+    font-size: 11.5pt !important;
+    margin: 5mm 0 1.8mm !important;
+    padding-bottom: 1mm !important;
+    border-bottom: 1.2pt solid #1d4ed8 !important;
+    color: #1e3a8a !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  .print-area .doc-a4 h3 {
+    font-size: 10pt !important;
+    margin: 3mm 0 1mm !important;
+    color: #111827 !important;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  .print-area .doc-a4 p,
+  .print-area .doc-a4 li {
+    font-size: 9.3pt !important;
+    line-height: 1.42 !important;
+    color: #1f2937 !important;
+    margin-bottom: 1.2mm !important;
+  }
+  .print-area .doc-a4 .doc-meta { font-size: 8.3pt !important; color: #4b5563 !important; margin-bottom: 2.5mm !important; }
+  .print-area .doc-a4 .doc-two-col { columns: 2 !important; column-gap: 7mm !important; }
+  .print-area .doc-a4 .doc-item,
+  .print-area .doc-a4 .formula-row > div,
+  .print-area .doc-a4 .cram-block,
+  .print-area .doc-a4 .qa-item,
+  .print-area .doc-a4 table tr {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+  .print-area .doc-a4 .formula-row { grid-template-columns: 1fr 1fr !important; gap: 1mm 6mm !important; display: grid !important; }
+  .print-area .doc-a4 .doc-formula { font-size: 9.2pt !important; margin: .5mm 0 1.5mm !important; overflow: visible !important; }
+  .print-area .doc-a4 .katex { font-size: 1.02em !important; }
+  .print-area .doc-a4 .katex-display { margin: 1mm 0 !important; overflow: visible !important; }
+  .print-area .doc-a4 table { width: 100% !important; border-collapse: collapse !important; font-size: 8.4pt !important; margin: 1.5mm 0 3mm !important; }
+  .print-area .doc-a4 th,
+  .print-area .doc-a4 td { border: .6pt solid #94a3b8 !important; padding: 1.2mm 1.6mm !important; vertical-align: top !important; }
+  .print-area .doc-a4 th { background: #eff6ff !important; color: #1e3a8a !important; }
+  .print-area .doc-a4 .doc-note {
+    background: #fffbeb !important;
+    border: .6pt solid #f59e0b !important;
+    padding: 1.8mm 2.4mm !important;
+    border-radius: 1.5mm !important;
+    font-size: 8.8pt !important;
+    margin: 1.5mm 0 2.5mm !important;
+    break-inside: avoid !important;
+  }
+  .print-area .doc-a4 .doc-break { break-before: page !important; page-break-before: always !important; }
+  .print-area .doc-a4 .frame-list { margin: 0 !important; padding-left: 5mm !important; }
+  .print-area .doc-a4 .frame-list li { margin-bottom: 1.1mm !important; }
+  .print-area .doc-a4 .print-signature { margin-top: 8mm !important; font-size: 8pt !important; color: #4b5563 !important; }
+  .print-area .doc-a4 .print-check { margin-right: 1.2mm !important; }
+}

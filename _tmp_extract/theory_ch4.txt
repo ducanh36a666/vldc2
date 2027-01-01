@@ -1,0 +1,1136 @@
+
+
+===== PAGE 1 =====
+Chương 4. ĐIỆN DUNG VÀ ĐIỆN MÔI
+Tuần 2
+VẬT LÝ ĐẠI CƯƠNG 2
+1
+
+
+===== PAGE 2 =====
+Nội dung
+4.1 Tụ điện và điện dung
+4.2 Tụ điện nối tiếp và song song
+4.3 Lưu trữ năng lượng trong tụ điện và năng lượng điện trường
+4.4 Điện môi
+4.5 Mô hình phân tử của điện tích cảm ứng
+4.6 Định luật Gauss trong điện môi
+Ôn lại các nội dung
+21.2, 21.5, 21.7 Phân cực; trường của các vật dẫn tích điện; lưỡng cực điện.
+22.3-22.5 Định luật Gauss.
+23.3, 23.4 Điện thếđối với vật dẫn tích điện; điện thếdo phân bốđiện tích hình trụ.
+2
+
+
+===== PAGE 3 =====
+? Trong chụp ảnh bằng đèn flash, năng lượng được sử
+dụng đểtạo ra đèn flash được lưu trữtrong một tụđiện,
+bao gồm hai vật dẫn đặt gần nhau và mang các điện tích
+trái dấu. Nếu lượng điện tích trên vật dẫn tăng gấp đôi,
+năng lượng lưu trữtăng lên bao nhiều lần?
+(i)
+2;
+(ii) 2;
+(iii) 2 2;
+(iv) 4 ;
+(v) 8.
+Giới thiệu
+3
+
+
+===== PAGE 4 =====
+4.1. Tụ điện và điện dung
+❑Hai vật dẫn bất kỳđược ngăn cách bởi chất cách điện (hoặc chân không) tạo thành một tụđiện.
+❑Ban đầu, các vật dẫn không có điện tích
+❑Electron được truyền từ vật dẫn này sang vật dẫn kia thông qua tác động của nguồn điện bên ngoài
+ → Tích điện cho tụ điện 
+❑Hai bản tụcó điện tích bằng nhau nhưng trái dấu → Tổng điện tích của tụđiện bằng 0
+❑Bản ởđiện thếcao hơn mang điện tích +Q, bản ởđiện thếthấp hơn mang điện tích −Q
+❑Tụđiện được biểu diễn bằng hai đoạn song song.
+❑Một sốtụcó thểphân cực (tụhoá) → lưu ý
+chiều mắc trong mạch.
+❑Đơn vị điện dung: Farad (F) (hệ SI)
+1 F = 1 C/V
+Đặt theo tên Michael Faraday
+❑Điện dung phụ thuộc vào:
+•
+Hình dạng, kích thước các bản
+•
+Khoảng cách giữa các bản
+•
+Chất điện môi giữa hai bản
+Hai vật dẫn bất kỳ và cách điện → tạo thành một tụ điện.
+(4.1)
+Điện dung không phụ 
+thuộc vào Q hay V
+4
+
+
+===== PAGE 5 =====
+4.1. Tụ điện và điện dung
+Tính toán điện dung: Tụđiện trong chân không
+Bố trí hai bản cực tụ điện
+Mặt bên view của điện trường 𝐸
+❑Mô hình tụđiện phẳng
+•
+Hai bản kim loại song song, diện tích A, cách nhau d
+•
+Đặt trong chân không (hoặc không khí, ~ chân không).
+❑Phân bốđiện tích và điện trường
+•
+Hai bản mang điện +Q và −Q, phân bốđều trên bềmặt.
+•
+Điện trường giữa hai bản: Gần như đều; phương ⊥ bản tụ
+Cường độđiện trường giữa hai bản
+❑Mật độđiện tích mặt:
+❑Điện trường trong chân không:
+❑Hiệu điện thếgiữa hai bản tụ:
+𝜎= 𝑄
+𝑎
+𝐸= 𝜎
+𝜀0
+= 𝑄
+𝜀0𝐴
+𝑉𝑎𝑏= 𝐸𝑑= 𝑄𝑑
+𝜀0𝐴
+5
+
+
+===== PAGE 6 =====
+4.1. Tụ điện và điện dung
+❑Định nghĩa điện dung:
+❑Điện dung tụ điện phẳng trong chân không:
+❑Ý nghĩa vật lý:
+• Tăng khi diện tích bản tụ 𝐴tăng
+• Giảm khi khoảng cách 𝑑tăng
+• Không phụ thuộc vào 𝑄hay 𝑉riêng lẻ, chỉ 
+phụ thuộc hình học và môi trường.
+❑Hằng số điện môi chân không:
+𝜀0 = 8,85 × 10−12 F/m
+❑Thay đổi 𝐴hoặc 𝑑⇒thay đổi 𝐶
+❑Ứng dụng
+• Micro tụ điện
+• Cảm biến áp suất
+• Cảm biến rung và âm thanh
+❑Trong micro:
+•
+Một bản cốđịnh, một bản mềm dao động
+•
+Dao động ⇒C thay đổi ⇒tín hiệu điện thay đổi
+❑Tụđiện thương mại:
+•
+Giá trịtừpF →μF
+•
+Dùng trong lọc, tích trữnăng lượng, xửlý tín hiệu
+Tụ điện thương mại được dán nhãn với 
+giá trị điện dung
+C = 2200 μF, 1000 μF, 470 μF
+𝐶= 𝑄
+𝑉𝑎𝑏
+𝐶= 𝜀0𝐴
+𝑑
+6
+
+
+===== PAGE 7 =====
+4.1. Tụ điện và điện dung
+VÍ DỤ4.1 KÍCH THƯỚC CỦA TỤĐIỆN 1-F
+Hai phẳng của tụđiện có điện dung 1,0 F cách nhau 1,0 mm. Diện tích của bản tụlà bao nhiêu?
+Giải
+Mối quan hệgiữa điện dung 𝐶, khoảng cách giữa hai bản cực 𝑑và diện tích 𝐴cho tụđiện phẳng
+𝐴= 𝐶𝑑
+𝜀0
+= (1,0 F) 1,0 × 10−3 m
+8,85 × 10−12 F/m
+= 1,1 × 108 m2
+Điều này tương ứng với một hình vuông khoảng 10 km (khoảng 6 dặm).
+Thểtích của tụlà 𝐴·𝑑= 1,1 × 105 m3 (tương đương với khối lập phương có cạnh khoảng 50 m).
+Để có một tụđiện 𝐶= 1 F có cạnh ~ vài cm →Đưa một chất có 𝜀 thích hợp giữa hai bản cực → giúp khoảng cách hai bản cực 𝑑giảm đáng kể.
+7
+
+
+===== PAGE 8 =====
+4.1. Tụ điện và điện dung
+VÍ DỤ4.2 TÍNH CHẤT CỦA TỤĐIỆN PHẲNG
+Hai bản cực tụđiện phẳng cách nhau 5,00 mm, diện tích 2,00 m2 
+trong chân không. Hiệu điện thế10,0 kV đặt vào tụ. Tính (a) điện
+dung; (b) điện tích mỗi bản; và (c) cường độđiện trường giữa hai bản.
+Giải
+(a) Sửdụng 𝐸= 𝑄/𝜖0𝐴→ tìm 𝐸
+𝐶= 𝜀0
+𝐴
+𝑑= 8,85 × 10−12 F/m
+2,00 m2
+5,00 × 10−3 m
+𝐶= 3,54 × 10−9 𝐹= 0,00354 μF
+(b) Điện tích tụđiện
+𝑄= 𝐶𝑉𝑎𝑏= 3,54 × 10−9 C/V
+1,00 × 104 𝑉
+𝑄= 3,54 × 10−5 C = 35,4 μC
+Bản cực có điện tích +35,4 μC và −35.4 μC.
+(c) Cường độđiện trường
+𝐸= 𝜎
+𝜀0
+= 𝑄
+𝜀0𝐴=
+3,54 × 10−5 C
+8,85 × 10−12 C2/N ⋅m2
+2,00 m2
+𝐸= 2,00 × 106 N/C
+Do Điện trường có độlớn bằng gradient điện thế→Điện trường giữa hai
+bản cực là đều, nên
+(Hãy nhớrằng 1 N/C = 1 V/m.)
+𝐸= 𝑉𝑎𝑏
+𝑑= 1,00 × 104 V
+5,00 × 10−3 m = 2,00 × 106 V/m
+8
+
+
+===== PAGE 9 =====
+4.1. Tụ điện và điện dung
+VÍ DỤ 4.3 TỤ ĐIỆN HÌNH CẦU
+Hai vỏhình cầu dẫn điện đồng tâm được ngăn cách bởi chân không.
+Vỏbên trong có điện tích +𝑄và bán kính ngoài 𝑟𝑎, và vỏngoài điện
+tích −𝑄và bán kính trong 𝑟𝑏. Tìm điện dung của tụđiện hình cầu
+này.
+Lời giải
+Chọn mặt Gaussian hình cầu. Điện trường và điện thếgiữa 2 vỏ cầu giống
+như điện trường bên ngoài do một quảcầu dẫn điện tích điện +𝑄. Điện thế
+giữa các quảcầu là: 𝑉= 𝑄/4𝜋𝜀0𝑟
+Tại bề mặt vỏ cầu, điện thế: 𝑉= 𝑄/4𝜋𝜀0𝑟. Hiệu điện thế:
+𝑉𝑎𝑏= 𝑉𝑎−𝑉𝑏=
+𝑄
+4𝜋𝜀0𝑟𝑎
+−
+𝑄
+4𝜋𝜀0𝑟𝑏
+=
+𝑄
+4𝜋𝜀0
+1
+𝑟𝑎
+−1
+𝑟𝑏
+=
+𝑄
+4𝜋𝜀0
+𝑟𝑏−𝑟𝑎
+𝑟𝑎𝑟𝑏
+Ta có: 𝑄= 𝐶·𝑉𝑎𝑏, từ đó
+𝐶= 𝑄
+𝑉𝑎𝑏
+= 4𝜋𝜀0
+𝑟𝑎𝑟𝑏
+𝑟𝑏−𝑟𝑎
+Nếu ra = 9,5 cm và rb = 10,5 cm
+𝐶= 4𝜋8,85 × 10−12 F/m (0,095 m)(0,105 m)
+0,010 m
+= 1,1 × 10−10 F = 110 pF
+9
+
+
+===== PAGE 10 =====
+4.1. Tụ điện và điện dung
+VÍ DỤ4.4 TỤĐIỆN HÌNH TRỤ
+Hai vật dẫn trụdài, đồng trục ngăn cách bằng chân không. Trụ
+trong bán kính 𝑟𝑎, mật độđiện tích trên đơn vị dài là +𝜆. Trụ
+ngoài bán kính 𝑟𝑏, mật độđiện tích −𝜆. Điện dung trên một
+đơn vịdài của tụ?
+Giải
+Điện thế𝑉giữa các trụđược tính bằng công thức:
+Thay 𝑟= 𝑟𝑏 và 𝑟= 𝑟𝑎→ hiệu điện thế𝑉𝑎𝑏:
+Nếu 𝜆> 0 →thì 𝑉𝑎𝑏> 0: Hình trụbên trong có điện thếcao hơn bên ngoài.
+Do 𝑄= 𝜆𝐿, từ mối liên hệ 𝑄= 𝐶· 𝑉𝑎𝑏
+Điện dung trên một đơn vịchiều dài là:
+Thay thế𝜀0 = 8,85 × 10−12 F/m = 8,85 pF/m, chúng ta nhận được
+𝐶
+𝐿= 55,6 pF/m
+ln 𝑟𝑏/𝑟𝑎
+ĐÁNH GIÁ: Điện dung tụhình trụđồng trục phụ thuộc vào kích thước và lớp vật liệu điện môi ở giữa. Một cáp kết nối TV truyền hình cáp C
+L = 69 pF/m.
+𝑉=
+𝜆
+2𝜋𝜀0
+ln 𝑟0
+𝑟
+𝑉𝑎𝑏= 𝑉𝑏−𝑉𝑎=
+𝜆
+2𝜋𝜀0
+ln 𝑟𝑏
+𝑟𝑎
+𝐶= 𝑄
+𝑉𝑎𝑏
+=
+𝜆𝐿
+𝜆
+2𝜋𝜀0 ln 𝑟𝑏
+𝑟𝑎
+=
+2𝜋𝜀0𝐿
+ln 𝑟𝑏/𝑟𝑎
+𝐶
+𝐿=
+2𝜋𝜖0
+𝑙𝑛𝑟𝑏/𝑟𝑎
+10
+
+
+===== PAGE 11 =====
+4.2. Tụ điện nối tiếp và song song
+Tụđiện nối tiếp
+❑Các tụ được nối đầu – cuối theo chuỗi.
+❑Sau khi sạc: Điện lượng tích trên mỗi tụ bằng nhau:
+𝑄1 = 𝑄2 = 𝑄3 = ⋯= 𝑄
+❑Tổng hiệu điện thế = tổng hiệu điện thế trên từng tụ:
+𝑉= 𝑉1 + 𝑉2 + 𝑉3
+❑Sử dụng 𝑄= 𝐶𝑉, ta có điện dung tương đương
+1
+𝐶𝑒𝑞
+= 1
+𝐶1
++ 1
+𝐶2
++ 1
+𝐶3
++ ⋯
+❑𝐶𝑒𝑞< 𝐶𝑖 thành phần
+❑Ứng dụng:
+•
+Mắc nối tiếp để giảm điện dung
+•
+Tăng khả năng chịu điện áp
+Hai tụ điện nối tiếp
+Tụ điện đơn tương đương
+Ứng dụng: Màn hình cảm ứng và điện
+dung, Màn hình cảm ứng trên điện
+thoại di động, máy nghe nhạc MP3
+hoặc (như hình minh họa ởđây) thiết
+bịy tếsửdụng vật lý của tụđiện
+(4.5)
+11
+
+
+===== PAGE 12 =====
+❑Các bản tụcùng dấu được nối chung với nhau.
+❑Các tụcó cùng hiệu điện thế: 𝑉1 = 𝑉2 = 𝑉3 = 𝑉
+❑Điện tích tổng là tổng điện tích từng tụ:
+𝑄= 𝑄1 + 𝑄2 + 𝑄3
+❑Điện dung tương đương
+❑𝐶𝑒𝑞> 𝐶𝑖 thành phần
+❑Ứng dụng:
+•
+Tăng điện dung
+•
+Tăng khảnăng tích trữnăng lượng
+4.2. Tụ điện nối tiếp và song song
+Tụđiện song song
+Tụ điện đơn tương đương
+12
+
+
+===== PAGE 13 =====
+4.2. Tụ điện nối tiếp và song song
+VÍ DỤ4.5 TỤĐIỆN NỐI TIẾP VÀ SONG SONG
+(b) Tụ tương đương mắc song song:
+𝐶𝑒𝑞= 𝐶1 + 𝐶2 = 6,0 μF + 3.0 μF = 9,0 μF
+Hiệu điện thếtrên mỗi tụđiện = hiệu điện thế tụđiện tương đương = 18 V.
+𝑄1 = 𝐶1𝑉= 6,0 μF
+18 V = 108 μC
+𝑄2 = 𝐶2𝑉= 3,0 μF
+18 V = 54 μC
+Nhận xét: (a) 𝐶𝑒𝑞< 𝐶1, 𝐶2; (b) 𝐶𝑒𝑞> 𝐶1, 𝐶2.
+→ Có thểchứng minh rằng tổng điện tích 𝑄1 + 𝑄2 trên tổhợp song song
+bằng điện tích 𝑄= 𝐶𝑒𝑞𝑉trên tụđiện tương đương không?
+Cho 𝐶1 = 6,0 μF, 𝐶2 = 3,0 μF, 𝑉𝑎𝑏= 18 V. Tìm điện dung tương đương, điện
+tích, hiệu điện thếmỗi tụđiện khi các tụđiện được mắc (a) nối tiếp và (b) song song.
+Giải
+(a) Tụ tương đương mắc nối tiếp
+1
+𝐶eq
+= 1
+𝐶1
++ 1
+𝐶2
+=
+1
+6,0 μF +
+1
+3,0 μF 𝐶eq = 2,0 μF
+Điện tích 𝑄trên mỗi tụđiện nối tiếp = điện tích trên tụđiện tương đương:
+𝑄= 𝐶eq𝑉= 2,0 𝜇𝐹
+18 𝑉= 36 μC
+Hiệu điện thếtrên mỗi tụđiện tỷlệnghịch với điện dung của nó:
+𝑉𝑎𝑐= 𝑉1 = 𝑄
+𝐶1
+= 36 μC
+6,0 μF = 6,0 V
+𝑉𝑐𝑏= 𝑉2 = 𝑄
+𝐶2
+= 36 𝜇𝐶
+3,0 𝜇𝐹= 12,0 V
+13
+
+
+===== PAGE 14 =====
+4.2. Tụ điện nối tiếp và song song
+VÍ DỤ 4.6 MẠNG LƯỚI TỤ ĐIỆN
+Tìm điện dung tương đương của mạng năm tụđiện được hiển thịtrong hình.
+Tụ 12𝜇𝐹 và 6𝜇𝐹 thay bằng tụ 
+tương đương 4𝜇𝐹 
+Tụ 3𝜇𝐹, 11𝜇𝐹 và 4𝜇𝐹 thay 
+bằng tụ tương đương 18𝜇𝐹 
+Tụ 18𝜇𝐹 và 9𝜇𝐹 thay bằng tụ tương đương 6𝜇𝐹 
+Tụ 12 𝜇𝐹và 6 𝜇𝐹nối tiếp → tụ tương đương 𝐶′:
+1
+𝐶′ =
+1
+12 𝜇𝐹+
+1
+6 𝜇𝐹
+𝐶′ = 4 𝜇𝐹
+Tụ3𝜇𝐹, 11𝜇𝐹 và 4𝜇𝐹 mắc song song → tụ tương đương 𝐶′′:
+𝐶′′ = 3 𝜇𝐹+ 11 𝜇𝐹+ 4 𝜇𝐹= 18 𝜇𝐹
+Giải
+𝐶′
+𝐶′′
+Tụ 18𝜇𝐹 và 9𝜇𝐹 nối tiếp→điện dung tương đương 𝐶𝑒𝑞
+1
+𝐶𝑒𝑞
+=
+1
+18 𝜇𝐹+
+1
+9 𝜇𝐹
+𝐶𝑒𝑞= 6 𝜇𝐹
+Nhận xét: Nếu hiệu điện thếtrên toàn mạch 𝑉𝑎𝑏= 9,0 𝑉, điện tích trên toàn 
+mạch là 𝑄= 𝐶𝑒𝑞𝑉𝑎𝑏= 6 𝜇𝐹
+9,0 𝑉= 54 𝜇𝐶.
+→ Bạn có thểtìm điện tích và hiệu điện thế trên từng tụđiện riêng lẻ không?
+𝐶𝑒𝑞
+
+
+===== PAGE 15 =====
+4.3. Lưu trữ năng lượng trong tụ điện, năng lượng điện trường
+Năng lượng lưu trữ trong tụ điện
+Ứng dụng của tụ điện lưu trữ năng lượng
+❑Quá trình SẠC ĐIỆN (Tích điện cho tụ): Thế năng điện lưu trữ trong 
+một tụ điện đã tích điện = công cần thiết để nạp điện cho tụ (để 
+tách các điện tích trái dấu và đặt chúng lên các vật dẫn khác 
+nhau) → Điện tích tăng 0 →𝑄, hiệu điện thếtăng từ0 →V
+❑Phóng điện: Năng lượng dự trữ được thu hồi dưới dạng công do các 
+lực điện thực hiện.
+→ Điện tích giảm 𝑄→0, hiệu điện thếgiảm từV →0
+❑Sử dụng 𝑉= 𝑄/𝐶 → Công cần thiết để nạp điện cho tụ:
+W = න
+0
+𝑊
+𝑑𝑊= න
+0
+𝑄
+𝑉𝑑𝑞= න
+0
+𝑄𝑞
+𝐶𝑑𝑞= 𝑄2
+2𝐶
+→ Đây cũng là công do điện trường thực hiện lên điện tích khi tụ điện 
+phóng điện. 
+Ý nghĩa
+❑Nếu coi Tụ điện chưa tích điện → thế năng 𝑈= 0 thì thế năng của tụ 
+sau khi đã tích điện 
+𝑈= 1
+2 𝐶. 𝑉2 = 𝑄2
+2𝐶
+Thế năng tụ tích điện tương tự thế năng đàn hồi của lò xo bị dãn 𝑈=
+1
+2 𝑘𝑥2 (𝑄 tương tự 𝑥, 1/𝐶 tương tự 𝑘), trong đó năng lượng cung cấp để 
+nạp tụ điện tương tự như công thực hiện khi kéo dãn lò xo.
+Điện dung là thước đo khả năng lưu trữ năng lượng và điện tích của tụ điện
+→ Với nguồn sạc V không đổi, tăng C 
+⇒tăng lượng điện tích được nạp 𝑄= 𝐶. 𝑉 
+⇒ tăng năng lượng dự trữ 𝑈= 1/2𝐶𝑉2
+⇒ giảm công W = 𝑄2/2𝐶 để nạp cho tụ điện một lượng điện tích cố định 
+(càng dễ dàng nạp điện cho tụ)
+15
+
+
+===== PAGE 16 =====
+Năng lượng điện trường
+Năng lượng của tụđiện thực chất tồn tại trong điện
+trường giữa hai bản. Với tụphẳng trong chân không
+𝐸= 𝑉
+𝑑, 𝐶= 𝜀0𝐴
+𝑑
+Năng lượng tụ
+𝑈= 1
+2 𝐶𝑉2 = 1
+2
+𝜀0𝐴
+𝑑. 𝐸. 𝑑2 = 1
+2 𝜀0 𝐴𝑑𝐸2
+Mật độnăng lượng điện trường
+Năng lượng tính trên một đơn vị thể tích
+𝑢=
+𝑈
+(𝐴𝑑)
+𝑢= 1
+2 𝜀𝑜𝐸2
+Công thức đúng cho mọi điện trường trong chân không
+4.3. Lưu trữ năng lượng trong tụ điện, năng lượng điện trường
+❑Hệtụđiện công suất lớn: giải phóng
+năng lượng cực nhanh, đạt công
+suất rất cao trong thời gian ngắn.
+❑Năng lượng chủyếu chuyển thành
+nhiệt hoặc bức xạ
+Ứng dụng của tụđiện: Lưu trữnăng lượng
+❑Tụ điện lưu trữ và giải phóng năng 
+lượng điện nhờ điện trường giữa hai 
+bản tụ.
+❑Giải phóng năng lượng nhanh: năng 
+lượng tích trong tụ được phóng ra 
+trong thời gian rất ngắn →tạo xung 
+ánh sáng mạnh.
+Hình 4.11 Máy Z sử dụng một số lượng lớn tụ điện phẳng
+để tạo ra điện dung tương đương C rất lớn (Phòng thí 
+nghiệm Quốc gia Sandia, Mỹ)
+•
+Giải phóng năng lượng trong vài phần nghìn giây
+•
+Công suất cực đại ~ 2,9 × 10¹⁴ W
+16
+
+
+===== PAGE 17 =====
+4.3. Lưu trữ năng lượng trong tụ điện, năng lượng điện trường
+VÍ DỤ4.7 CHUYỂN ĐỔI ĐIỆN TÍCH VÀ NĂNG LƯỢNG GIỮA CÁC TỤĐIỆN
+Nối tụ𝐶1 = 8.0 𝜇𝐹với nguồn đểsạc đến hiệu điện thế𝑉0 = 120 𝑉rồi ngắt nguồn 
+(mởKhóa 𝑆). Tính (a) Điện tích 𝑄0 trên tụ𝐶1? (b) Năng lượng lưu trữtụ𝐶1? (c) Tụ
+𝐶2 = 4.0 𝜇𝐹ban đầu không được sạc. Chúng ta đóng khóa 𝑆. Sau khi điện tích
+không còn chạy qua, hiệu điện thếgiữa hai đầu và điện tích trên mỗi tụlà bao nhiêu?
+(d) Năng lượng cuối cùng của hệ?
+Giải
+(a) Điện tích ban đầu 𝑄0 trên 𝐶1: 𝑄0 = 𝐶1𝑉0 = 8.0 𝜇𝐹
+120 𝑉= 960 𝜇𝐶
+(b) Năng lượng ban đầu được trữtrong 𝐶1:
+𝑈initial = 1
+2 𝑄0𝑉0 = 1
+2 960 × 10−6 𝐶(120 𝑉) = 0.058 𝐽
+(c) Khi đóng S, điện tích 𝑄0 và −𝑄0 được phân bốtrên các bản cực trên và dưới của cả
+hai tụ. Gọi 𝑄1 và 𝑄2 điện tích cuối cùng trên 𝐶1 và 𝐶2 → 𝑄1 + 𝑄2 = 𝑄0
+Tụmắc song song có hiệu điện thế 𝑉 như nhau → 𝑄1 = 𝐶1𝑉và 𝑄2 = 𝐶2𝑉
+𝑉=
+𝑄0
+𝐶1 + 𝐶2
+=
+960 𝜇𝐶
+8.0 𝜇𝐹+ 4.0 𝜇𝐹= 80 𝑉⇒𝑄1 = 640 𝜇𝐶, 𝑄2 = 320 𝜇𝐶
+(d) Năng lượng cuối cùng của hệlà
+𝑈final = 1
+2 𝑄1𝑉+ 1
+2 𝑄2𝑉= 1
+2 𝑄0𝑉
+= 1
+2 960 × 10−6𝐶(80 𝑉) = 0.038 𝐽
+Nhận xét: 𝑈𝑓𝑖𝑛𝑎𝑙< 𝑈𝑖𝑛𝑖𝑡𝑖𝑎𝑙 do một phần năng lượng đã 
+được chuyển đổi dạng năng lượng khác (vật dẫn nóng lên 
+do điện trởvà năng lượng bức xạdưới dạng sóng điện từ.
+17
+
+
+===== PAGE 18 =====
+4.3. Lưu trữ năng lượng trong tụ điện, năng lượng điện trường
+VÍ DỤ4.8 NĂNG LƯỢNG ĐIỆN TRƯỜNG
+(a) Cường độđiện trường cần thiết đểlưu trữ1.00 J thếnăng trong thểtích 1.00 𝑚3 trong chân không là bao nhiêu?
+(b) Nếu cường độđiện trường tăng 10 lần thì bao nhiêu năng lượng được lưu trữtrên một mét khối?
+Giải
+(a) Mật độnăng lượng là 𝑢= 1.00 𝐽/𝑚3. từPhương trình 𝑢= 1
+2 𝜀𝑜𝐸2, thu được:
+𝐸=
+2𝑢
+𝜀𝑜
+=
+2 1.00 𝐽/𝑚3
+8.85 × 10−12 𝐶2/𝑁⋅𝑚2
+= 4.75 × 105 𝑁/𝐶= 4.75 × 105 𝑉/𝑚
+(b) 𝑢~𝐸2. Nếu tăng 𝐸gấp 10 lần, 𝑢tăng gấp 102 = 100, mật độnăng lượng trởthành 𝑢= 100 𝐽/𝑚3.
+Nhận xét: Không khí khô có thểduy trì điện trường khoảng 3 × 106 𝑉/𝑚mà không bịđánh thủng điện môi, chúng ta sẽthảo luận trong Phần 4.4. Ở
+đó chúng ta sẽthấy rằng cường độđiện trường trong chất cách điện thực tếthậm chí có thểlớn hơn mức này.
+18
+
+
+===== PAGE 19 =====
+4.3. Lưu trữ năng lượng trong tụ điện, năng lượng điện trường
+VÍ DỤ4.9 HAI CÁCH TÍNH NĂNG LƯỢNG ĐƯỢC LƯU TRỮTRONG TỤĐIỆN
+Tụđiện hình cầu có điện tích +𝑄và −𝑄bên trong và bên ngoài. Tìm thếnăng điện lưu trữtrong tụ
+bằng cách (a) sửdụng điện dung 𝐶tìm được thấy trong Ví dụ4.3 và (b) tích phân mật độnăng lượng 𝑢
+Giải
+(a) TừVí dụ4.3, tụđiện hình cầu có điện dung:
+Thay vào biểu thức năng lượng tụ:
+𝑈= 𝑄2
+2𝐶= 𝑄2
+8𝜋𝜀0
+𝑟𝑏−𝑟𝑎
+𝑟𝑎𝑟𝑏
+(b) Điện trường trong vùng 𝑟𝑎< 𝑟< 𝑟𝑏có độlớn là
+𝐸= 𝑄/4𝜋𝜀0𝑟2
+Mật độnăng lượng trong khu vực này là:
+𝑢= 1
+2 𝜀0𝐸2 = 1
+2 𝜀0
+𝑄
+4𝜋𝜖0𝑟2
+2
+=
+𝑄2
+32𝜋2𝜀0𝑟4
+Mật độnăng lượng không đồng đều, giảm nhanh khi khoảng cách tăng.
+𝐶= 4𝜋𝜀0
+𝑟𝑎𝑟𝑏
+𝑟𝑏−𝑟𝑎
+Chia thành các vỏhình cầu có bán kính 𝑟, diện tích bềmặt 4𝜋𝑟2, độ
+dày 𝑑𝑟và thểtích 𝑑𝑉= 4𝜋𝑟2𝑑𝑟 và tích tích phân:
+𝑈= න
+𝑟𝑎
+𝑟𝑏
+𝑢𝑑𝑉= න
+𝑟𝑎
+𝑟𝑏
+𝑄2
+32𝜋2𝜀0𝑟4 4𝜋𝑟2𝑑𝑟= 𝑄2
+8𝜋𝜀0
+න
+𝑟𝑎
+𝑟𝑏𝑑𝑟
+𝑟2
+= 𝑄2
+8𝜋𝜀0
+−1
+𝑟𝑏
++ 1
+𝑟𝑎
+= 𝑄2
+8𝜋𝜀0
+𝑟𝑏−𝑟𝑎
+𝑟𝑎𝑟𝑏
+Nhận xét: Thếnăng điện có thểđược liên kết với các điện tích như trong
+phần (a), hoặc trường như trong phần (b); lượng năng lượng lưu trữlà
+như nhau trong cảhai trường hợp.
+19
+
+
+===== PAGE 20 =====
+4.4. Điện môi
+❑
+Điện môi: lớp không dẫn điện giữa hai bản cực của tụđiện.
+Tụđiện thực tếthường gồm hai dải kim loại và dải điện môi cuộn lại
+ →linh kiện nhỏgọn nhưng đạt điện dung cỡµF.
+Giúp bền cơ học – chịu áp tốt – tăng điện dung, lưu trữ điện tích, năng lượng.
+❑
+Vai trò điện môi:
+• Cơ học: giữkhoảng cách cố 
+định rất nhỏgiữa các bản cực.
+• Tăng điện áp làm việc tối đa:
+chịu được điện trường lớn hơn
+không khí, giảm nguy cơ đánh
+thủng điện môi
+• Tăng điện dung: 𝐶 (điện môi)
+> 𝐶 (chân không/không khí).
+❑Điện dung ban đầu (chân không/không khí): 𝐶0 = 𝑄/𝑉0
+❑Điện dung khi lấp lớp điện môi: 𝐶= 𝑄/𝑉
+❑Thí nghiệm cho 𝑄không thay đổi và 𝑉< 𝑉0 ⇒suy ra: 𝐶> 𝐶0
+❑Khi được lấp đầy hoàn toàn bởi điện môi, hằng số điện môi:
+𝐾= 𝐶
+𝐶0
+❑Với 𝑄không đổi: 𝑄= 𝐶0𝑉0 = 𝐶𝑉, suy ra
+𝑉= 𝑉0
+𝐾
+❑Vì 𝐶> 𝐶0 →𝐾> 1; chân không 𝐾= 1.
+𝑄→𝑉0
+𝑄không đổi 
+nhưng 𝑉< 𝑉0
+20
+
+
+===== PAGE 21 =====
+4.4. Điện môi
+❑Giá trị𝑲phụthuộc vật liệu
+o Chân không: 𝐾= 1
+o Không khí (1 atm): 𝐾≈1,0006 →gần như chân không
+o Nhựa/điện môi rắn: 𝐾∼2– 10 (Teflon, polyethylene, Mylar,
+kính…)
+o Nước có 𝐾rất lớn (≈80) nhưng không phù hợp làm điện môi
+tụvì là dung môi ion tốt →tạo dòng dẫn làm tụphóng điện.
+Bảng Giá trị của hằng số điện môi K tại 20∘C
+Vật liệu
+𝐾
+Vật liệu
+𝐾
+Chân không
+1
+Polyvinyl clorua
+3,18
+Không khi (1 atm)
+1,00059
+Plexiglas ®
+3,40
+Không khí (100 
+atm)
+1,0548
+Kính
+5-10
+Teflon
+2,1
+Neoprene
+6,70
+Polyethylene
+2,25
+Gecmani
+16
+Benzen
+2,28
+Glycerin
+42,5
+Mica
+3-6
+Nước
+80,4
+Mylar
+3,1
+Stronti titanat
+310
+❑Lưu ý quan trọng: không nhầm hằng sốđiện môi 𝐾với 𝜀0.
+o 𝐾: không đơn vị, thay đổi theo vật liệu.
+o 𝜀0: hằng sốđiện môi chân không, có đơn vịF/m (hoặc C2/N ⋅m2).
+❑Thực tế: không có điện môi nào cách điện hoàn hảo ⇒luôn tồn tại dòng
+điện rò giữa hai bản cực. Nếu rò đủlâu làm thay đổi đáng kể𝑄, các mô
+hình lý tưởng suy ra công thức tương đương tụnối tiếp/song song có thể
+không còn chính xác trong tình huống đó.
+21
+
+
+===== PAGE 22 =====
+4.4. Điện môi
+❑Đưa lớp điện môi vào giữa hai bản cực (𝑄không đổi) →hiệu điện thếgiữa hai cực giảm theo hệsố
+𝐾⇒điện trường trong tụcũng giảm tương ứng.
+❑𝐸0 - điện trường khi tụ chân không/không khí, và 𝐸- điện trường khi tụ điện môi, thì:
+𝐸= 𝐸0
+𝐾 (∗)
+❑Giải thích: Điện môi ban đầu trung hòa điện. Đặt trong điện trường → điện tích dương/âm trong 
+điện môi phân bốlại hình thành điện tích cảm ứng trái dấu trên hai bềmặt →Hiện tượng phân cực
+Điện tích cảm ứng và phân cực
+❑𝜎 và 𝜎i - mật độđiện tích mặt trên bản tụ và điện tích cảm ứng bề mặt lớp điện môi.
+Mật độđiện tích “thực” “gây ra điện trường” trong tụlà: 𝝈𝐧𝐞𝐭= 𝝈−𝝈𝒊
+❑Điện trường “thực” trong tụ
+⇒𝑬𝟎= 𝝈
+𝜺𝒐
+ 
+(không có lớp điện môi),
+ 𝑬= 𝝈−𝝈𝒊
+𝜺𝒐
+ 
+(có lớp điện môi)
+Nhận xét: khi 𝐾≫⇒𝜎i ≈𝜎⇒điện tích gần như triệt tiêu ⇒𝐸, 𝑉nhỏhơn nhiều so với chân không
+Từ (∗) ⇒𝝈𝒊= 𝝈𝟏−𝟏
+𝑲 
+Đặt 𝜺= 𝑲𝜺𝒐(công thức độ điện thẩm) ⇒𝑬= 𝝈
+𝜺
+Điện dung tụ 𝐶= 𝐾𝐶0 = 𝐾𝜀0
+𝐴
+𝑑= 𝐾𝐶0
+Mật độ Năng lượng 𝑢= 1
+2 𝐾𝜀0𝐸2 = 1
+2 𝜀𝐸2
+22
+
+
+===== PAGE 23 =====
+4.4. Điện môi
+Hiểu nhầm phổbiến của người học
+❑Hơn 25% học sinh trảlời sai các câu hỏi vềtụđiện và điện dung.
+❑𝐶chỉphụthuộc vào cấu tạo hình học của tụ(kích thước, hình dạng, và vịtrí của
+các vật dẫn) và chất điện môi. 𝐶không phụthuộc vào điện tích Q đặt trên các vật
+dẫn.
+❑Nếu tụđiện cô lập: 𝑄= const →hiệu điện thế𝑉thay đổi khi 𝐶thay đổi.
+❑Hiệu điện thếkhông đổi: 𝑉= const →điện tích 𝑄thay đổi khi 𝐶thay đổi.
+Ứng dụng thực tế
+❑Nhiều thiết bịhoạt động dựa trên sựthay đổi hằng sốđiện môi.
+❑Máy dò đinh tán điện:
+o Bản cực kim loại + bềmặt tường tạo thành tụđiện.
+o Khi gặp ốc vít kim loại →hằng sốđiện môi hiệu dụng thay đổi →điện dung
+thay đổi →kích hoạt tín hiệu.
+23
+
+
+===== PAGE 24 =====
+4.4. Điện môi
+Ví dụ4.10: Tụđiện có và không có điện môi
+Tụ điện với bản cực diện tích 2000 cm2 (2.00×10-1m2) đặt cách nhau 1.00 cm (1.00×10-2 m). Nối tụđiện
+với nguồn điện đểsạc đến hiệu điện thế𝑉0 = 3.00 𝑘𝑉rồi ngắt. Sau đó, chèn một tấm nhựa cách nhiệt
+vào giữa thì thấy hiệu điện thếgiảm xuống 1.00 𝑘𝑉trong khi điện tích trên bản tụkhông đổi. Tìm (a)
+điện dung ban đầu 𝐶0; (b) điện tích 𝑄trên mỗi bản cực; (c) điện dung 𝐶sau khi đưa điện môi vào; (d)
+hằng sốđiện môi 𝐾của điện môi; (e) hằng sốϵ của điện môi; (f) độlớn điện tích cảm ứng 𝑄𝑖trên mỗi mặt
+điện môi; (g) điện trường ban đầu 𝐸0 giữa hai bản cực; và (h) điện trường 𝐸sau khi đưa điện môi vào.
+Giải
+(a) Khi chưa có lớp điện môi (chân không, 𝐾= 1):
+𝐶0 = 𝜀0
+𝐴
+𝑑= 8.85 × 10−12
+2.00 × 10−1
+1.00 × 10−2 = 1.77 × 10−10 F = 177 𝑝F 
+(b) Điện tích trên bản tụ
+𝑄= 𝐶0𝑉0 = 1.77 × 10−10
+3.00 × 103 = 5.31 × 10−7C = 0.531 𝜇C 
+(c) Khi có điện môi (𝑄không đổi), điện dung của tụ là 
+𝐶= 𝑄
+𝑉= 5.31 × 10−7𝐶
+1.00 × 103 𝑉= 5.31 × 10−10 F = 531 𝑝F 
+(d) Hằng số điện môi
+𝐾 = 𝐶
+𝐶0
+= 5.31 × 10−10 F
+1.77 × 10−10 F = 531𝑝F
+177𝑝F = 3.00 
+(hay tính bằng công thức 𝐾= 𝑉0
+𝑉= 3000 V
+1000 V = 3.00)
+24
+
+
+===== PAGE 25 =====
+4.4. Điện môi
+(e) Hằng số điện môi là
+𝜀= 𝐾𝜀0 = (3.00) 8.85 × 10−12 = 2.66 × 10−11 C2/N ⋅m2 
+(f) Điện tích cảm ứng trên mỗi bản cực: Từ biểu thức: 𝜎𝑖= 𝜎1 −1
+𝐾
+𝑄𝑖= 𝑄1 −1
+𝐾
+= 5.31 × 10−7
+1 −
+1
+3.00
+= 3.54 × 10−7 C 
+(g) Điện trường đều giữa hai bản cực, ta tính được điện trường ban đầu:
+𝐸0 = 𝑉0
+𝑑=
+3000 V
+1.00 × 10−2 m = 3.00 × 105 V/m
+(h) Điện trường sau khi lấp vào chất điện môi,
+𝐸= 𝑉
+𝑑=
+1000 V
+1.00 × 10−2 m = 1.00 × 105 V/m
+hoặc tính theo cách khác
+𝐸= 𝜎
+𝜀= 𝑄
+𝜀𝐴=
+5.31 × 10−7 
+2.66 × 10−11 .2.00 × 10−1 = 1.00 × 105 V/m 
+hoặc, từ Phương trình (4.15),
+𝐸= 𝜎−𝜎𝑖
+𝜀0
+= 𝑄−𝑄𝑖
+𝜀0𝐴
+=
+5.31 −3.54 × 10−7
+8.85 × 10−12
+2.00 × 10−1 = 1.00 × 105 V/m 
+hoặc tính theo cách khác,
+𝐸= 𝐸0
+𝐾= 3.00 × 105 V/m
+3.00
+= 1.00 × 105 V/m
+Nhận xét: Chất điện môi làm tăng điện dung theo hệ số 𝐾=
+3.00 và giảm điện trường theo hệ số 1/𝐾= 1/3.00 nhờ sự 
+hình thành điện tích cảm ứng trên bề mặt của điện môi có độ lớn
+𝑄(1 −1/𝐾) = 𝑄(1 −
+1
+3.00) = 0.667𝑄
+25
+
+
+===== PAGE 26 =====
+4.4. Điện môi
+Ví dụ4.11: Lưu trữnăng lượng có và không có điện môi
+Tìm năng lượng tích trữvà mật độnăng lượng của tụđiện trước và sau khi bản cực điện môi được đưa vào.
+Giải
+Năng lượng được lưu trữ𝑈0 (trước) và 𝑈(sau khi có điện môi) là
+ൢ
+𝑈0 = 1
+2 𝐶0𝑉0
+2 = 1
+2 1.77 × 10−10 (3000 )2 = 7.97 × 10−4 J
+ 𝑈= 1
+2 𝐶𝑉2 = 1
+2 5.31 × 10−10 (1000 )2 = 2.66 × 10−4 J 
+⇒𝑈= 1
+3 𝑈0
+ቑ
+𝑢0 = 1
+2 𝜀0𝐸0
+2 = 1
+2 8.85 × 10−12
+3.00 × 105 2 = 0.398 J/m3
+ 𝑢= 1
+2 𝜀𝐸2 = 1
+2 2.66 × 10−11
+1.00 × 105 2 = 0.133 J/m3
+ 𝑢= 1
+3 𝑢0
+Nhận xét
+Thểtích giữa hai bản cực là 𝑉= (0.200)(0.0100) = 0.00200 𝑚3.
+Điện trường đều →𝑢0 đều: 𝑢0 = 𝑈0
+𝑉= 7.97 × 10−4 
+0.00200
+= 0.398 J/m3
+→Khi đưa điện môi vào (trong khi điện tích giữnguyên) thì hằng sốđiện môi 𝜖
+tăng theo hệsố𝐾, điện trường 𝐸và mật độnăng lượng giảm theo hệsố1/K.
+ Năng lượng đi đâu? 
+Điện trường ởmép tụđiện tạo ra lực hút điện môi vềhai bản cực 
+→ Điện trường thực hiện công lên chất điện môi và phần năng
+lượng điện trường giảm đi được chuyển hóa thành công cơ học 
+→giảm mật độnăng lượng của trường điện.
+26
+
+
+===== PAGE 27 =====
+4.4. Điện môi
+Đánh thủng điện môi
+❑Khi điện trường 𝐸≫ ⇒điện môi bịion hóa và dẫn điện
+→xảy ra hiện tượng đánh thủng điện môi.
+❑Cơ chế: khi 𝐸≫ ⇒phá vỡcác liên kết giữcác electron trong
+phân tử → e- bịtách ra và va chạm vào phân tửkhác, giải phóng
+thêm nhiều e- → bản tụphóng điện qua lớp điện môi (như tia sét
+trong không khí).
+❑Mỗi tụđiện sẽcó điện áp định mức cực đại →Nếu điện áp vượt
+quá:
+• xuất hiện hồquang hình thành xuyên qua lớp điện môi → đốt 
+cháy hoặc nung chảy tạo ra một lỗ hổng trên đó
+• tạo đường dẫn điện giữa hai bản cực (ngắn mạch)
+• nếu
+đường dẫn điện tồn tại sau
+khi
+hồ
+quang
+tắt 
+→ tụcó thểhỏng vĩnh viễn (mất tác dụng tích điện).
+❑Độbền điện môi: điện trường tối đa vật liệu chịu mà không bịđánh thủng.
+❑𝐸𝑚ảnh hưởng bởi nhiệt độ, tạp chất, khuyết tật, bất thường ởđiện cực…
+❑Với không khí, độbền điện môi 𝐸𝑚 ~ 3 × 106 V/m.
+❑Vật liệu cách điện có 𝐸𝑚lớn hơn không khí → tụđiện chịu điện áp cao hơn.
+Vật liệu
+Hằng số điện môi, 𝐾
+Độ bền điện môi, 𝐸𝑚(V/m)
+Polycarbonate
+2,8
+3 × 107
+Polyester
+3,3
+6 × 107
+Polypropylene
+2,2
+7 × 107
+Polystyrene
+2,6
+2 × 107
+Kính Pyrex
+4,7
+1 × 107
+Hằng số điện môi và độ bền điện môi của một số vật liệu cách nhiệt
+27
+
+
+===== PAGE 28 =====
+4.5. Mô hình phân tử của điện tích cảm ứng
+Mô hình phân tửcủa phân cực: phân tửphân cực & không phân cực trong điện trường
+❑Giải thích điện tích cảm ứng trên bềmặt điện môi khi xét sắp xếp
+điện tích ởcấp độphân tử.
+❑Phân tửphân cực (ví dụ𝐻2𝑂, 𝑁2𝑂): tổng điện tích dương và âm
+bằng nhau nhưng tâm điện tích phân bốlệch →lưỡng cực điện.
+• 𝐸= 0: lưỡng cực định hướng ngẫu nhiên do chuyển động nhiệt.
+• 𝐸≠0: lưỡng cực định hướng theo 𝐸(do mô-men lực của điện
+trường), nhưng sựđịnh hướng chưa hoàn toàn vì dao động nhiệt.
+Phân tửkhông phân cực: điện tích trong phân tửphân bố lại khi
+đặt trong điện trường →hình thành lưỡng cực điện cảm ứng.
+→ Dù phân tửban đầu phân cực hay không, điện trường đều
+có thểtạo phân cực thông qua định hướng hoặc cảm ứng.
+28
+
+
+===== PAGE 29 =====
+4.5. Mô hình phân tử của điện tích cảm ứng
+Từphân cực phân tử→lớp điện
+tích liên kết trên bềmặt điện môi
+❑Điện môi bịphân cực →sựphân bốlại điện tích
+→ hình thành lớp điện tích liên kết mỏng trên hai 
+lớp điện môi (+𝜎𝑖và −𝜎𝑖phụthuộc chiều 𝐸).
+❑Trong điện môi, phân cực làm các lưỡng cực xếp 
+song song nên vật liệu vẫn trung hòa điện
+Điện môi trong tụđiện: trường tổng hợp giảm & lực
+hút do phân cực
+❑Chưa có điện môi: 𝐸0 đều.
+❑Có điện môi: Phân cực →điện 
+tích liên kết ±𝜎𝑖bề mặt 
+→điện trường phụ ↑↓𝐸0
+→ Điện trường tổng hợp trong 
+điện môi giảm: 𝐸= 𝐸0/𝐾
+❑Lực tác dụng: trong điện trường không đều, một vật
+trung hòa có thểbịhút do phân cực. Điện trường gây
+phân cực tạo vùng tích điện cảm ứng; phía gần nguồn
+điện trường mạnh chịu lực lớn hơn →tổng lực kéo vật về
+phía vùng trường mạnh
+29
+
+
+===== PAGE 30 =====
+4.6. Định luật Gauss trong điện môi
+❑Xét bản cực tụđiện sát khối điện môi →Chọn mặt Gauss là một hộp chữnhật:
+• một phần mặt trong vật dẫn (nơi 𝐸= 0),
+• một phần mặt trong điện môi (nơi 𝐸≠0) →Chỉmặt nằm trong điện môi thông lượng ≠0 (𝐸⊥ mặt).
+• Các mặt còn lại có đóng góp ~0 (do 𝐸|| mặt hoặc 𝐸= 0 trong vật dẫn).
+❑Tổng điện tích bao bởi mặt Gauss gồm: điện tích tựdo trên bản tụ: 𝜎𝐴 và điện tích liên kết bềmặt −𝜎𝑖𝐴.
+Áp dụng định lý Gauss: Φ = ර𝐸𝑑Ԧ𝐴= 𝐸𝐴= 𝜎−𝜎𝑖𝐴
+𝜖0
+ (∗)
+diện 
+tích 
+mặt 
+cắt 𝐴
+Từ công thức: 𝜎𝑖= 𝜎1 −1
+𝐾
+⇒𝜎−𝜎𝑖= 𝜎
+𝐾, thay vào (∗) ta có: 𝐸𝐴= 𝜎𝐴
+𝐾𝜖0
+ hay 𝐾𝐸𝐴= 𝜎𝐴
+𝜖0
+❑Định luật Gauss cho điện môi:
+𝑄encl−free là tổng điện tích tựdo (không phải điện tích liên kết) nằm trong thểtích bao bởi mặt Gauss.
+❑Lưu ý: 
+𝚽= ර𝑲𝑬𝒅𝑨=
+𝑸𝒆𝒏𝒄𝒍−𝒇𝒓𝒆𝒆
+𝝐𝟎
+•Mặt Gauss chỉ“đếm” điện tích tựdo, còn điện tích liên kết đã được tính vào hệsố𝐾.
+•Nếu các phần khác nhau của mặt Gauss đi qua các vùng điện môi có 𝐾khác nhau, có thểdùng 𝐾phù
+hợp cho từng vùng (miễn là điện môi làm việc trong miền tuyến tính, không quá mạnh gây phi tuyến).
+30
+
+
+===== PAGE 31 =====
+4.6. Định luật Gauss trong điện môi
+Sửdụng định luật Gauss tìm điện dung của tụđiện cầu nếu thểtích giữa các lớp vỏđược lấp đầy
+bằng dầu cách điện có hằng sốđiện môi 𝐾.
+Giải
+Định lý Gauss cho điện môi:
+⇒𝐸=
+𝑄
+4𝜋𝐾𝜀0𝑟2 =
+𝑄
+4𝜋𝜀𝑟2 , trong đó 𝜀= 𝐾𝜀0
+Ví dụ4.12: Tụđiện hình cầu với điện môi
+So với trường hợp chân không giữa các lớp, điện trường giảm đi một hệ số 1/𝐾. Hiệu điện thế 𝑉𝑎𝑏 giữa các lớp được giảm đi một hệ số tương tự 
+ ⇒ điện dung 𝐶= 𝑄/𝑉𝑎𝑏 tăng lên một hệ số 𝐾 (giống với một tụ điện phẳng khi chất điện môi được đưa vào).
+Sử dụng kết quả điện dung của tụ Cầu, điện dung với điện môi là:
+𝐶= 4𝜋𝐾𝜀0𝑟𝑎𝑟𝑏
+𝑟𝑏−𝑟𝑎
+= 4𝜋𝜀𝑟𝑎𝑟𝑏
+𝑟𝑏−𝑟𝑎
+Nhận xét: Nếu chất điện môi lấp đầy thểtích giữa hai vật dẫn, điện dung chỉbằng K lần giá trịkhông có chất điện môi. Kết quảphức tạp hơn nếu chất
+điện môi chỉlấp đầy một phần thểtích này.
+∮𝐾𝐸⋅𝑑Ԧ𝐴= ∮𝐾𝐸𝑑𝐴= 𝐾𝐸∮𝑑𝐴= 𝐾𝐸
+4𝜋𝑟2 = 𝑄
+𝜀0
+31
+
+
+===== PAGE 32 =====
+Tóm tắt chương 4
+Tụ điện và 
+điện dung
+•
+Cặp vật dẫn ngăn cách bởi vật liệu cách điện. Khi tụ 
+tích điện, trên hai vật dẫn tích điện tích cùng độ lớn 𝑄 
+và trái dấu. Điện thế giữa 2 vật dẫn𝑉𝑎𝑏~ 𝑄. 
+•
+Điện dung 𝐶 là tỷ lệ của 𝑄 và 𝑉𝑎𝑏
+•
+Đơn vị SI là Farad (F): 1 𝐹= 1𝐶/𝑉.
+•
+Tụ phẳng: hai bản cực song song có diện tích 𝐴, cách 
+nhau 𝑑. 
+•
+Điện dung chỉ phụ thuộc vào 𝐴, 𝑑 và lớp điện môi. 
+•
+Sử dụng 𝐶= 𝑄/𝑉𝑎𝑏 để tìm điện dung
+𝐶= 𝑄
+𝑉𝑎𝑏
+𝐶= 𝑄
+𝑉𝑎𝑏
+= 𝜖0
+𝐴
+𝑑 
+Tụ điện nối 
+tiếp và 
+song song
+•
+Khi tụ điện 𝐶1, 𝐶2, 𝐶3, … được mắc nối tiếp ⇒ 
+nghịch đảo của điện dung tương đương 𝐶𝑒𝑞 bằng 
+tổng nghịch đảo của các điện dung riêng lẻ. 
+•
+Khi tụ điện được mắc song song, điện dung tương 
+đương 𝐶𝑒𝑞 bằng tổng của các điện dung riêng lẻ
+1
+𝐶𝑒𝑞
+= 1
+𝐶1
++ 1
+𝐶2
++ 1
+𝐶3
++ ⋯
+(tụ điện nối tiếp)
+𝐶𝑒𝑞= 𝐶1 + 𝐶2 + 𝐶3 + ⋯
+(tụ điện song song)
+32
+
+
+===== PAGE 33 =====
+Tóm tắt chương 4
+Năng lượng 
+trong tụ 
+điện
+Năng lượng 𝑈 cần thiết để sạc cho tụ 𝐶 đạt hiệu điện thế 𝑉 và điện tích 𝑄 
+bằng năng lượng được lưu trữ trong tụ điện. Mật độ năng lượng (năng lượng 
+trên một đơn vị thể tích)  𝑢~E2
+𝑈= 𝑄2
+2𝐶= 1
+2 𝐶𝑉2 = 1
+2 𝑄𝑉
+𝑢= 1
+2 𝜀0𝐸2
+Điện môi
+Khi được lấp đầy bằng vật liệu điện môi, điện dung tăng theo hệ số 𝐾 (độ 
+thẩm điện của vật liệu). Đại lượng 𝜀= 𝐾𝜀0 là hằng số điện môi của chất 
+điện môi. 
+Với điện tích cố định ở bản tụ, điện tích cảm ứng trên bề mặt của điện môi 
+làm giảm điện trường và hiệu điện thế giữa hai bản cực theo cùng hệ số 𝐾. 
+Điện tích bề mặt là kết quả của phân cực do sự phân bố lại điện tích trong 
+điện môi. 
+Điện trường mạnh, chất điện môi trở thành dẫn điện (đánh thủng điện môi). 
+Điện trường tối đa mà vật liệu chịu được mà không bị đánh thủng được gọi 
+là độ bền điện môi.
+Trong điện môi, biểu thức của mật độ năng lượng giống như trong chân 
+không nhưng thay thế 𝜀0 bằng 𝜀= 𝐾𝜀0. 
+Định luật Gauss trong điện môi có dạng giống trong chân không, với 𝐸 
+được thay thế bằng 𝐾𝐸 và 𝑄encl được thay thế bằng 𝑄encl−free (chỉ bao 
+gồm điện tích tự do (không phải điện tích liên kết) nằm trong mặt Gauss.
+𝐶𝐶= 𝐾𝐶0 = 𝐾𝜀0
+𝐴
+𝑑= 𝜀𝐴
+𝑑
+(tụ điện phẳng chứa đầy chất điện môi)
+ 
+𝑢= 1
+2 𝐾𝜀0𝐸2 = 1
+2 𝜀𝐸2
+ 
+∮ 𝐾𝐸⋅𝑑Ԧ𝐴= 𝑄encl−free 
+𝜀0
+33

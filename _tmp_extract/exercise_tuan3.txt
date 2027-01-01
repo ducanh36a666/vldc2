@@ -1,0 +1,117 @@
+
+
+===== PAGE 1 =====
+BÀI TẬP TRỌNG TÂM CHƯƠNG 5 
+Bài 1 (25.4) Một dây đồng cỡ 18-gauge (đường kính 1.02 mm) mang một dòng 
+điện với mật độ dòng điện là 3.20 x 106 A/m®. Mật độ electron tự do của đồng là 
+8.5 x 1028 electron trên mỗi mét khối. Tính: 
+(a) cường độ dòng điện trong dây 
+(b) tốc độ trôi của các electron trong dây. 
+Bài 2 (25.10) (a) Ở nhiệt độ phòng, cường độ điện trường trong một dây đồng cỡ 
+12-gauge (đường kính 2.05 mm) cần có là bao nhiêu để tạo ra một dòng điện 
+4.50 A chạy qua? 
+(b) Cường độ điện trường sẽ là bao nhiêu nếu dây đó được làm bằng bạc (silver) 
+thay vì đồng? 
+Bai 3 (25.12) Một dây đồng có tiết diện vuông với cạnh 2.3 mm. Dây dài 4.0 m 
+và mang một dòng điện 3.6 A. Mật độ electron tự do là 8.5 x 1028/mŠ. Tìm độ 
+lớn của 
+(a) mật độ dòng điện trong dây 
+(b) điện trường trong dây. 
+(c) Cần bao nhiêu thời gian đề một electron đi hết chiều dài của dây? 
+Bài 4 (25.20) Đặt một hiệu điện thế 4.50 V giữa hai đầu của một dây dẫn dài 
+2.50 m và có bán kính 0.654 mm. Dòng điện chạy qua dây dẫn là 17.6 A. Điện trở 
+suất của dây dẫn là bao nhiêu? 
+Bài 5 (25.20) Xem xét mạch điện được minh họa như trong Hình E25.26. Điện 
+áp đầu cực (terminal voltage) của pin 24.0 V là21.2 V. 
+(a) Điện trở trong r của pin là bao nhiêu? 
+(b) Điện trở R trong mạch là bao nhiêu? 
+FHgure E25.26 
+r 24.0V 
+4.00A 'T 
+l« R 4.00A 
+—W 
+Bài 6 (25.29 s) Khi công tắc S trong Hình E25.29 mở, vôn kế V đọc được giá trị 
+3.08 V. Khi công tắc đóng, số đọc của vôn kế giảm xuống còn 2.97 V, và ampe 
+kế A đọc được giá trị 1.65 A. Tìm suất điện động (E) của pin, điện trở trong (r) 
+của pin, và điện trở mạch (R). Giả sử răng hai dụng cụ đo là lý tưởng, nên chúng 
+không ảnh hưởng đến mạch. 
+
+
+===== PAGE 2 =====
+Figure E25.29 
+N N 
+Bài 7 (25.35 °) Bóng đèn. Định mức công suất của một bóng đèn (chắng hạn như 
+bóng 100 W) là công suất bóng đèn tiêu tán khi được nối với hiệu điện thế 120 V. 
+Điện trở của (a) bóng 100 W và (b) bóng 60 W là bao nhiêu? (c) Mỗi bóng đèn 
+tiêu thụ dòng điện bao nhiêu trong điều kiện sử dụng bình thường? 
+Bài 8 (25.73 *) Xét mạch điện được minh họa như trong Hình P25.73. Nguồn suất 
+điện động có điện trở trong không đáng kề. Các điện trở có giá trị R¡ = 6.00 Q và 
+R›=4.00 9. Tụ điện có điện dung C = 9.00 uF. Khi tụ điện được sạc &Ềy, độ lớn 
+của điện tích trên các bản cực của nó là Q=36.0 uC. Tính suất điện động E. 
+Figure P25.73 
+. 
+,H 
+
+
+===== PAGE 3 =====
+BÀI TẬP TRỌNG TÂM CHƯƠNG 26 
+Bài 1 (26.2 ) Một bộ phận máy có một điện trở X nhô ra từ một lỗ hở bên cạnh. 
+Điện trở này được nôi với ba điện trở khác, như được minh họa trong Hình E26.2. 
+Một ôm kê nôi giữa a và b đo được giá trị là 2.00 ©. Điện trở của X là bao nhiêu? 
+FHgure E26.2 
+ˆ 
+. 11502 5.0 10.0 
+Ị o‡$o 0 
+Bài 2 (26.7 °) Đối với mạch điện được thể hiện trong Hình E26.7, ìm số đọc của 
+ampe kế lý tưởng nếu pin có điện trở trong là 326 O. 
+Figure E26.7 
+4509 
+AMA 
+õ.(ìV 18.009 
+¬r——6@ 
+AAAA 
+15009 
+Bài 3 26.11 s) Trong Hình E26.11, R, =3.00 ©, R2= 6.00 ©), và R2= 5.00 © Pin 
+có điện trở trong không đáng kề. Dòng điện I; qua R; là 4.00 A. 
+(a) Các dòng điện I] và I3 là bao nhiêu? 
+(b) Suất điện động (E) của pin là bao nhiêu? 
+Figure E26.11 
+Hha 
+Bài 4 (26.12 s) Trong Hình F26.11, pin có suất điện động E = 35.0 V và điện trở 
+trong không đáng kề. Điện trở R1=5.00 O, và dòng điện qua R1 là 1.50 A, và 
+dòng điện qua R3 là 4.50 A. Các điện trở R2 và R3 là bao nhiêu? 
+Bài 5 (26.18 *) Trong mạch điện như được minh họa trong Hình E26.18, 
+E=36.0 V, R1=4.00 ©)„ R2=6.00 €), và R3=3.00 }. 
+(a) Hiệu điện thế Vab giữa điểm a và b là bao nhiêu khi công tắc S mở và khi S 
+đóng? 
+
+
+===== PAGE 4 =====
+(b) Với mỗi điện trở, tính dòng điện qua nó khi S mở và khi S đóng. Đồối với mỗi 
+điện trở, dòng điện tăng hay giảm khi S đóng? 
+Figure E26.18 
+-979———A/V¬ 
+al|ls Rọ b 
+L U]Jy 
+R› % Ñ 
++|L 
+l 
+ể 
+Bài 6 (26.24 °) Các pin được minh họa trong mạch điện ở Hình E26.24 có điện 
+trở trong không đáng kể. Tìm dòng điện chạy qua: 
+(a) Điện trở 30.0 ©); (b) Điện trở 20.0 9); (c) Pin 10.0 V. 
+Figure E26.24 
+10.0V = 2000 
+*5.00V 
+Bài 7 (26.25 °) Trong mạch điện được mình họa trong Hình E26.25, tìm: 
+(a) Dòng điện trong điện trở R; (b) Điện trở R; (c) Suất điện động (E) chưa biết. 
+(d) Nếu mạch bị đứt tại điểm x, dòng điện trong điện trở R là bao nhiêu? 
+Figure E26.25 
+280V. m 
+—* 
+6.00 A 
+AMA 
+3.00 0 
+Bài 8 (26.39 *) Một tụ điện được nạp đến hiệu điện thế 12.0 V và sau đó được nối 
+với một vôn kế có điện trở trong 3.40 M€). Sau thời gian 4.00 s, vôn kế đọc được 
+3.0 V. Hỏi (a) điện dung và (b) hằng số thời gian của mạch là bao nhiêu? 

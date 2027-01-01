@@ -1,0 +1,1618 @@
+
+
+===== PAGE 1 =====
+1
+Tuần 3
+VẬT LÝ ĐẠI CƯƠNG 2
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+
+
+===== PAGE 2 =====
+NỘI DUNG HỌC PHẦN
+2
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+5.1 Dòng điện
+5.2 Điện trở suất
+5.3 Điện trở
+5.4 Suất điện động và mạch điện
+5.5 Năng lượng và công suất trong mạch điện
+5.6 Lý thuyết dòng điện trong kim loại
+
+
+===== PAGE 3 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+3
+5.1 Dòng điện
+▪𝐸= 0, electron sẽchuyển động
+hỗn loạn (chuyển động nhiệt) từ
+𝑃1 →𝑃2 trong thời gian Δ𝑡.
+→ Tốc độ ~106𝑚/𝑠
+▪𝐸≠0, lực điện Ԧ𝐹= 𝑞𝐸kéo e
+trôi đến 𝑃2
+′, cách 𝑃2 là 𝑣𝑑Δ𝑡
+theo hướng lực điện 
+→ 
+tốc
+độ 
+trôi
+rất
+chậm 
+𝑣𝑑 ~10−4𝑚/𝑠
+→ Dù e trôi rất chậm, nhưng 𝐸
+được thiết lập dọc theo dây dẫn với
+tốc độ~ tốc độánh sáng → tất cả
+các electron trong dây dẫn hưởng 
+ứng chuyển động cùng một lúc.
+Một electron 𝑞< 0 → lực điện Ԧ𝐹 ngược 
+với hướng của 𝐸
+Không có điện trường trong vật dẫn
+Có điện trường trong vật dẫn
+𝐸= 0 → chuyển động của hỗn loạn
+𝐸≠0 → Lực điện trường kéo e 
+dịch chuyển dọc theo dây dẫn
+❑Chiều dòng
+điện:
+chiều
+chuyển động của các điện tích
+dương (Trong kim loại, thì
+electron (điện tích âm) di
+chuyển
+ngược
+chiều
+điện
+trường)
+→ Chiều dòng điện quy ước
+là chiều điện trường.
+❑Tác dụng nhiệt của dòng
+điện: Lực điện trường thực
+hiện công lên điện tích →tạo
+động năng → chuyển động va
+chạm với các ion trong tinh thể 
+→ chuyển thành nhiệt năng và
+làm tăng nhiệt độcủa vật dẫn
+
+
+===== PAGE 4 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+4
+5.1 Dòng điện
+❑Định nghĩa dòng điện:
+Dòng điện 𝐼là lượng điện tích 𝑑𝑄chạy qua một tiết diện mặt cắt ngang 𝐴trong thời gian 𝑑𝑡:
+•
+Đơn vịSI: Là ampere (𝐴), trong đó 1 A = 1 C/s (Coulomb trên giây).
+•
+Lưu ý: Dòng điện không phải là véc-tơ.
+•
+Chiều dòng điện quy ước: Được định nghĩa là chiều của dòng điện tích dương
+❑Vận tốc trôi (Drift Velocity):
+•
+Nồng độ hạt mang điện (trên một đơn vị thể tích): 𝑛; vận tốc trôi 𝑣𝑑
+→ trong thời gian 𝑑𝑡 hạt di chuyển quãng đường 𝑣𝑑𝑑𝑡.
+•
+Tổng điện lượng 𝑑𝑄đi qua diện tích mặt cắt ngang 𝐴trong thời gian 𝑑𝑡: 𝑑𝑄= 𝑞𝑛𝐴𝑣𝑑𝑑𝑡= 𝑛𝑞𝑣𝑑𝐴𝑑𝑡
+→ Dòng điện: 𝐼= 𝑑𝑞/𝑑𝑡= 𝑛𝑞𝑣𝑑𝐴
+❑Mật độdòng điện (Current Density)
+Mật độdòng điện 𝐽là dòng điện trên một đơn vịdiện tích mặt cắt ngang: 
+ 
+ 
+Đơn vị: Ampe trên mét vuông A/m2.
+•
+Mật độdòng điện Ԧ𝐽 là một đại lượng vectơ, luôn cùng hướng với 𝐸 
+•
+Ԧ𝐽 mô tảcách các điện tích chảy tại một điểm, và hướng của vectơ biết vềhướng của dòng chảy tại điểm đó.
+𝐼= 𝑑𝑄
+𝑑𝑡
+𝐽= 𝐼
+𝐴= 𝑛𝑞𝑣𝑑
+
+
+===== PAGE 5 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+5
+Ví dụ5.1
+Một dây đồng cỡ18-gauge, đường kính 1.02 𝑚𝑚, mang dòng điện không đổi 1.67 𝐴đến một bóng đèn 200 𝑊. Mật độelectron tựdo
+trong dây dẫn là 8.5×1028/m3. Tìm:
+(a) Mật độdòng điện; 
+(b) Tốc độtrôi.
+Giải
+Tóm tắt:
+Dây đồng 18-gauge
+𝑑= 1.02 𝑚𝑚 =1.02 × 10−3 𝑚
+𝐼= 1.67 𝐴
+P = 200 𝑊
+𝑛= 8.5 × 1028 𝑒𝑙𝑒𝑐𝑡𝑟𝑜𝑛/𝑚3
+a.
+Tính mật độ dòng điện: 𝑗= 𝐼
+𝑆
+Bước 1: Tính tiết diện dây dẫn
+𝑆= 𝜋𝑟2 = 𝜋
+𝑑
+2
+2
+=  𝜋
+1.02×10−3
+2
+2
+= 8.17 × 10−7(𝑚2) 
+Bước 2: Tính mật độ dòng điện:
+𝑗= 𝐼
+𝑆=
+1.67
+8.17 ×10−7 = 2.04 × 106 ( 𝐴
+𝑚2) 
+b.
+Tính tốc độ trôi: 𝑣=
+𝐼
+𝑛×𝑒×𝑆=
+𝑗
+𝑛×𝑒=
+2.04 ×106
+8.5 × 1028 ×1.6 × 10−19 = 1.5 × 10−4
+𝑚
+𝑠 
+= 0.15 (mm/s)
+
+
+===== PAGE 6 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+6
+5.2 Điện trở suất
+❑Mật độdòng Ԧ𝐽phụthuộc vào điện trường 𝐸 và tính chất của vật liệu: Ԧ𝑗 ~ 𝐸
+❑Điện trở suất: 
+            Đơn vịSI là Ω ⋅m (ohm-mét)
+❑Độdẫn điện: là nghịch đảo của điện trởsuất 
+       đơn vịSI là 𝛺. 𝑚−1
+→ Có tương quan giữa độdẫn điện và độdẫn nhiệt: các kim loại dẫn điện tốt thường cũng là những vật dẫn nhiệt tốt.
+❑ Điện trở suất của một số vật liệu ở nhiệt độ phòng (20oC):
+𝝆= 𝑬
+𝑱
+σ = 1
+ρ
+Các "dây" đồng đường mạch
+(traces) trên bảng mạch được
+in lên bềmặt tấm nền cách
+điện màu tối. Bảng mạch có
+điện trởsuất cao đến mức gần
+như không có dòng điện nào có
+thểchạy giữa các đường mạch
+dù nằm rất gần nhau (~1 mm).
+
+
+===== PAGE 7 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+7
+❑Điện trởsuất theo nhiệt độ
+•
+Kim loại: Điện trởsuất tăng khi nhiệt độ tăng: 𝜌𝑇= 𝜌0 1 + 𝛼𝑇−𝑇0
+ 
+(𝛼 là hệ số nhiệt điện trở, nhiệt độ tham chiếu T0 có thể là 0 °C hoặc 20 °C)
+Nguyên nhân: tăng nhiệt độ → biên độdao động các ion trong vật dẫn lớn hơn → 
+tăng khảnăng va chạm với các electron → tăng mức độ cản trởdòng điện
+•
+Graphite và chất bán dẫn: Điện trởsuất thường giảm khi nhiệt độtăng (𝛼< 0)
+do có thêm nhiều electron được tự do tham gia dẫn điện.
+•
+Siêu dẫn: Một sốvật liệu có hiện tượng điện trởđột ngột giảm xuống 𝜌=  0 khi
+nhiệt hạ xuống dưới nhiệt độtới hạn – nhiệt độ chuyển pha 𝑇𝑐.
+5.2 Điện trở suất
+Hệ số nhiệt điện trở của một số vật liệu
+
+
+===== PAGE 8 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+8
+•
+Mối liên hệ giữa mật độ dòng điện Ԧ𝐽tại một điểm nơi có điện trường 𝐸 được biểu diễn 
+thông qua điện trở suất ρ: 
+•
+Mối liên hệ giữa dòng điện 𝐼và hiệu điện thế Δ𝑉 được biểu diễn thông qua điện trởsuất ρ 
+(Nếu độlớn của mật độdòng điện Ԧ𝐽và điện trường 𝐸là đồng nhất trên toàn bộdây
+→tổng dòng điện 𝐼= 𝐽. 𝐴và hiệu điện thế𝑉giữa hai đầu là 𝑉= 𝐸𝐿)
+•
+Điện trở (𝑅): Là tỉsốgiữa hiệu điện thếvà cường độdòng điện
+•
+Công thức tính điện trởtừkích thước vật liệu:
+•
+Định luật Ohm: mối quan hệgiữa hiệu điện thế(𝑉), cường độdòng điện (𝐼), và điện trở(𝑅): 
+            đơn vị SI là Ohm (1Ω = 1 V/A)
+5.3 Điện trở (Sinh viên đọc thêm)
+𝑹= 𝑽
+𝑰
+𝑹= 𝝆𝑳
+𝑨
+•
+Điện trở suất
+•
+Chiều dài vật dẫn
+•
+Tiết diện mặt cắt ngang của vật dẫn
+𝑽= 𝑰𝑹
+𝐸= 𝜌. Ԧ𝐽
+Vật dẫn có tiết diện đồng nhất, mật độ dòng điện 
+như nhau trong toàn vật dẫn
+Δ𝑉
+𝐿= 𝜌. 𝐼
+𝐴⇒Δ𝑉= 𝜌𝐿
+𝐴∙𝐼
+
+
+===== PAGE 9 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+9
+5.3 Điện trở (Sinh viên đọc thêm)
+Bảng màu đọc giá trị điện trở
+R = 57 × 102 Ω = 5,5 kΩ ± 10% 
+•
+Dải màu  1 & 2: Hai chữ số đầu tiên.
+•
+Dải màu 3: Hệ số nhân (số mũ của 10) (dải 3 thực ra là 
+màu đỏ).
+•
+Dải màu 4: Sai số 
+(Vàng kim: ±5%, Bạc: ±10%, Không màu: ±20%)
+So sánh dòng nước chảy và dòng điện
+•
+Vòi nước →Cần chênh lệch áp suất lớn giữa 2 đầu vòi 
+nối với nguồn và đầu ra để tạo dòng chảy mạnh.
+•
+Vật dẫn →Cần hiệu điện thếlớn giữa hai đầu đểtạo ra
+một dòng điện đáng kểchạy qua sợi dây.
+•
+Lưu lượng nước tương ứng với cường độdòng điện;
+chênh lệch áp suất tương ứng với hiệu điện thế
+•
+Ống càng hẹp hơn →lực cản trởdòng chảy càng nhiều
+•
+Ống càng dài →lực cản càng lớn
+•
+Lực cản tăng nếu nhồi bông hoặc cát vào ống →tương tự 
+như khi việc tăng điện trởsuất.
+•
+Lưu lượng nước tỉlệthuận với chênh lệch áp suất hai đầu.
+
+
+===== PAGE 10 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+10
+Ví dụ5.2. Điện trường, Hiệu điện thếvà Điện trởtrong dây dẫn
+Sợi dây đồng 18-gauge có diện tích tiết diện là 8.20 × 10−7 m2, mang dòng điện 1.67 A. Tìm:
+(a) Độlớn điện trường trong dây;  
+(b) Hiệu điện thếgiữa hai điểm cách nhau 50m; 
+(c) Điện trởcủa đoạn dây dài 50m đó:
+Giải
+(a) Từ Bảng 25.1, điện trở suất của đồng là 𝜌= 1.72 × 10−8 Ω ⋅m.
+𝐸= 𝜌𝐽= 𝜌𝐼
+𝐴= 1.72 × 10−8Ω ⋅m
+1.67 A
+8.20 × 10−7 m2
+= 0.0350 V/m
+(b) Hiệu điện thế là:
+𝑉= 𝐸𝐿= 0.0350 V/m
+50.0 m = 1.75 V
+(c) Điện trở của đoạn dây dài 50m:
+𝑅= 𝜌𝐿
+𝐴= 1.72 × 10−8Ω ⋅m
+50.0 m
+8.20 × 10−7 m2
+= 1.05Ω
+Hoặc dùng định luật Ohm: 
+𝑅= 𝑉
+𝐼= 1.75 V
+1.67 A = 1.05Ω.
+
+
+===== PAGE 11 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+11
+Ví dụ5.3. SỰ PHỤ THUỘC CỦA ĐIỆN TRỞ VÀO NHIỆT ĐỘ
+Giảsửđiện trởcủa một sợi dây đồng là 1.05 Ω ở 20∘C. Tìm điện trởở0∘C và 100∘C
+Giải
+Sử dụng công thức 𝑅= 𝑅0 1 + 𝛼𝑇−𝑇0
+với hệ số nhiệt điện trở của đồng 𝛼= 0.00393 (∘C−1).
+ 
+Tại 0∘C : Điện trở giảm xuống còn 0.97 Ω.
+ 
+Tại 100∘C : Điện trở tăng lên thành 1.38 Ω.
+Đánh giá: Điện trở ở 100∘C lớn hơn ở 0∘C khoảng 42%. Điều này có nghĩa là cần hiệu điện thế cao hơn 42% để duy trì cùng một cường 
+độ dòng điện khi dây nóng lên.
+
+
+===== PAGE 12 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+12
+❑Điều kiện để duy trì dòng điện ổn định
+•
+Mạch hở(Incomplete Circuit):
+ 
+- Điện trường 𝐸1 tạo ra dòng điện tạm thời.
+ 
+- Điện tích tích tụởhai đầu vật dẫn tạo ra điện trường ngược 𝐸2.
+ 
+- Khi 𝐸𝑡𝑜𝑡𝑎𝑙= 𝐸1 + 𝐸2 = 0 ⇒Dòng điện dừng lại.
+•
+Mạch kín (Complete Circuit):
+ 
+- Cần một "vòng lặp" đểđiện tích quay vềđiểm xuất phát.
+ 
+- Phải có bộphận đểtăng thếnăng của điện tích → bù đắp sựsụt giảm thếnăng do điện trở.
+❑Suất điện động (Electromotive Force - emf)
+•
+Định nghĩa: đại lượng đặc trưng cho khảnăng thực hiện công của nguồn điện đểduy trì dòng điện.
+•
+Cơ chế: Đưa điện tích di chuyển "ngược dốc" (từnơi có thếnăng thấp đến nơi có thếnăng cao).
+•
+Bản chất: Không phải là "lực" (force), mà là năng lượng trên một đơn vịđiện tích.
+•
+Ký hiệu: ℰ 
+Đơn vị: 𝑉𝑜𝑙𝑡1 V = 1 J/C
+5.4 Suất điện động và mạch điện
+
+
+===== PAGE 13 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+13
+❑Nguồn suất điện động (Source of emf)
+•
+Vai trò: Chuyển hóa các dạng năng lượng (hóa năng, cơ năng, nhiệt năng...) thành thếnăng điện
+Ví dụ: Pin, máy phát điện, pin mặt trời, cặp nhiệt điện.
+•
+Nguồn lý tưởng: Duy trì hiệu điện thếkhông đổi giữa hai cực, không phụthuộc vào dòng điện.
+•
+Một hiệu điện thếđược duy trì giữa a và b → a và b gọi là các cực của nguồn điện
+❑Mô hình lực trong nguồn điện
+Trong nguồn điện, có hai loại lực tác động lên điện tích q:
+•
+Lực tĩnh điện (𝐹𝑒= 𝑞𝐸): Có xu hướng kéo điện tích vềphía cực có thếnăng thấp
+•
+Lực phi tĩnh điện (𝐹𝑛): Do bản chất của nguồn (hóa học, từtrường...), giúp đẩy điện tích vềphía cực có
+thếnăng cao.
+→ thực hiện một công dương lên điện tích : 𝑊𝑛= 𝑞𝐸 tạo ra độ dịch chuyển ngược chiều lực điện Ԧ𝐹𝑒
+→ thế năng điện tích tăng lên một lượng 𝒒𝑽𝒂𝒃 bằng với công phi tĩnh điện 𝑾𝒏 → 𝒒𝑬= 𝒒𝑽𝒂𝒃
+•
+Với 𝑽𝒂𝒃= 𝜺   (𝜺 là nguồn suất điện động lý tưởng)
+5.4 Suất điện động và mạch điện
+
+
+===== PAGE 14 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+14
+❑
+Điện trở trong
+•
+Thực tế, các nguồn suất điện động (EMF) trong mạch điện không phải nguồn lý tưởng do điện tích khi di 
+chuyển qua vật liệu của bất kỳ nguồn thực nào đều gặp phải lực cản → gọi 𝑟 là điện trở trong của nguồn. 
+•
+Khi có dòng điện 𝐼 đi qua 𝑟 → độ sụt giảm điện áp do điện trở trong 𝐼𝑟. Hiệu điện thế 𝑉𝑎𝑏 giữa các cực:
+•
+Khi nguồn nối với tải ngoài 𝑅 thì hiện điện thế được xác định: 𝑉𝑎𝑏= 𝐼𝑅.
+Thay vào, ta ca có 
+ℰ−𝐼𝑟= 𝐼𝑅 hoặc 𝐼=
+ℰ
+𝑅+ 𝑟
+→ dòng 𝐼 bằng suất điện động nguồn chia cho tổng điện trở của mạch 𝑅+ 𝑟
+5.4 Suất điện động và mạch điện
+𝑉𝑎𝑏= ℰ−𝐼𝑟
+•
+Nếu 𝐼= 0 → 𝑉𝑎𝑏= ℰ
+•
+Nếu 𝐼≠0 → 𝑉𝑎𝑏< ℰ
+❑Các ký hiệu sơ đồ mạch điện
+Dây dẫn
+Điện trở không đáng kể
+Điện trở
+Có điện trở 𝑹
+Ampe kế
+Đo dòng điện chạy qua nó 
+(điện trở lý tưởng bằng không)
+Vôn kế
+Đo hiệu điện thế 
+giữa hai đầu cực 
+Nguồn có điện trở trong
+𝑟có thể đặt ở hai bên của nguồn
+Nguồn suất điện động
+Vạch dài hơn luôn đại 
+diện cho cực dương
+
+
+===== PAGE 15 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+15
+Ví dụ 5.4. Nguồn trong mạch hở 
+Nguồn ắc quy (pin) với ℰ= 12 𝑉 và 𝑟 =  2 Ω . Xác định sốchỉ𝑉𝑎𝑏 của vôn kế𝑉và 𝐼của ampe kế𝐴.
+Giải
+Do mạch hở (không nối với tải nào) → 𝐼= 0. Hiệu điện thế bằng đúng suất điện động: 𝑉𝑎𝑏= ℰ= 12 V. 
+Kết luận: Điện áp đầu cực của nguồn thực chỉ bằng suất điện động khi không có dòng điện chạy qua nguồn
+Ví dụ 5.5. Nguồn trong mạch kín
+Thêm điện trở 𝑅 =  4 Ω vào pin để tạo mạch kín. Chỉ số vôn kế 𝑉𝑎𝑏và ampe kế 𝐼 bây giờ là bao nhiêu?
+Giải 
+Sửdụng công thức
+Tìm hiệu điện thế𝑉𝑎𝑏: 
+•
+Cách 1 (Xét mạch ngoài): 𝑉𝑎𝑏= 𝐼𝑅= 2
+4 = 8 V.
+•
+Cách 2 (Xét nội bộnguồn): 𝑉𝑎𝑏= ℰ−𝐼𝑟= 12 −2
+2 = 8 V.
+Kết luận: Điện áp đầu cực thấp hơn suất điện động do có dòng điện chạy qua
+𝐼=
+ℰ
+𝑅+ 𝑟=
+12 V
+4 Ω + 2 Ω = 2 A
+
+
+===== PAGE 16 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+16
+Ví dụ 5.6. Sử dụng Vôn kế và Ampe kế
+Nếu di chuyển vôn kếvà ampe kếsang các vịtrí khác nhau như trong Hình, sốchỉcủa chúng sẽthay
+đổi như thếnào?
+Giải
+•
+Trường hợp (a): Vôn kếđo hiệu điện thếgiữa hai đầu điện trở𝑅. Kết quảvẫn là 8 V như ví dụ
+trước. Ampe kếvẫn đo dòng điện chính của mạch là 2 A.
+•
+Trường hợp (b): Vôn kếbây giờđược nối tiếp trong mạch. Vì vôn kếlý tưởng có điện trởvô cùng
+lớn, nó sẽngăn cản dòng điện chạy qua. Khi đó 𝐼= 0 (ampe kếchỉsố0) và vôn kếsẽchỉgiá
+trịsuất điện động ℰ= 12 V.
+
+
+===== PAGE 17 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+17
+Ví dụ 5.7. Nguồn bị đoản mạch 
+Trong mạch ở Ví dụ 5.5 thay điện trở 4 Ω bằng dây dẫn điện trở bằng không (𝑅 =  0). Các số chỉ bây giờ là 
+bao nhiêu?
+Giải
+Vì 𝑅= 0, hiệu điện thếgiữa hai cực phải bằng không: 𝑉𝑎𝑏= 𝐼𝑅= 𝐼0 = 0 V.
+Dòng điện đoản mạch lúc này là: 
+𝐼= ℰ
+𝑟= 12 V
+2 Ω = 6 A
+CẢNH BÁO: Hiện tượng đoản mạch có thểrất nguy hiểm. Dòng điện lớn có thểlàm nóng chảy dây dẫn hoặc
+gây nổpin.
+
+
+===== PAGE 18 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+18
+5.4 Suất điện động và mạch điện
+❑Sự thay đổi điện thế quanh một mạch điện
+Sựthay đổi tổng của thếnăng đối với một điện tích 𝑞thực hiện một vòng kín quanh
+mạch phải bằng không.
+→Tổng đại sốcủa các hiệu điện thếvà suất điện động quanh vòng dây bằng
+không: 𝓔−𝑰𝒓−𝑰𝑹= 𝟎 
+•
+Tăng thế: Khi đi qua nguồn điện từcực âm →cực dương, điện thếtăng một lượng ℰ.
+•
+Sụt thế: Khi đi qua điện trởtrong 𝑟, điện thếgiảm một lượng 𝐼𝑟.
+•
+Sụt thế: Khi đi qua điện trởngoài 𝑅, điện thếgiảm thêm một lượng 𝐼𝑅, đưa điện thế
+trởvềgiá trịban đầu tại điểm xuất phát.
+
+
+===== PAGE 19 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+19
+Một phần tử mạch (điện trở, pin,…) với hiệu điện thế 𝑉𝑎−𝑉𝑏= 𝑉𝑎𝑏 giữa các cực của nó, dòng điện
+𝐼đi theo hướng 𝑎→𝑏. Khi điện tích 𝑞> 0 đi qua phần tử mạch → điện trường thực hiện công lên điện tích
+•
+Nếu 𝑉𝑎> 𝑉𝑏 và 𝑉𝑎𝑏> 0 
+→Thế năng thay đổi 𝑞𝑉𝑎𝑏> 0 (điện tích từ điện thế cao 𝑉𝑎xuống điện thế thấp hơn 𝑉𝑏)
+→ đại diện lượng năng lượng được truyền vào phần tử mạch → Phần tử mạch tải tiêu thụ
+•
+Nếu 𝑉𝑎< 𝑉𝑏 và 𝑉𝑎𝑏< 0 
+→Thế năng thay đổi 𝑞𝑉𝑎𝑏< 0 (điện tích từ điện thế thấp 𝑉𝑎đến điện thế cao hơn 𝑉𝑏)
+→ đại diện lượng năng lượng được truyền ra khỏi phần tử mạch → Phần tử mạch đóng vai trò nguồn
+❑Công suất truyền vào một phần tửmạch
+•
+Dòng điện 𝐼 chạy qua → trong thời gian 𝑑𝑡, lượng điện tích đi qua 𝑑𝑄= 𝐼𝑑𝑡
+•
+Sựthay đổi thếnăng cho lượng điện tích này: 𝑉𝑎𝑏𝑑𝑄= 𝑉𝑎𝑏𝐼𝑑𝑡
+→ Tốc độtruyền năng lượng vào hoặc ra khỏi phần tửmạch (Công suất P):
+ 
+𝑃= 𝑉𝑎𝑏𝐼 
+Đơn vị Watt (1 W = 1 J/s)
+5.5 Năng lượng và công suất trong mạch điện
+❑Công suất tiêu thụ bởi điện trở
+Nếu phần tử là điện trở 𝑅, năng lượng điện được 
+chuyển hóa thành nhiệt năng:
+𝑃= 𝑉𝑎𝑏𝐼= 𝐼2𝑅= 𝑉𝑎𝑏
+2
+𝑅
+
+
+===== PAGE 20 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+20
+5.5 Năng lượng và công suất trong mạch điện
+❑Công suất đầu ra của một nguồn
+•
+Nguồn suất điện động ℰ và điện trở trong 𝑟, được kết nối với một mạch ngoài bằng các dây 
+dẫn (không có điện trở) phía dưới (ví dụ ắc quy ô tô kết nối với đèn pha của xe). 
+•
+Nếu điểm 𝒂có điện thế cao hơn điểm 𝒃 → 𝑽𝒂> 𝑽𝒃 và 𝑽𝒂𝒃> 𝟎. 
+•
+Năng lượng đang cấp cho mạch ngoài với tốc độ
+𝑃= 𝑉𝑎𝑏𝐼 
+(1)
+•
+Với nguồn suất điện động ℰ và điện trở trong 𝑟: 𝑉𝑎𝑏= ℰ−𝐼𝑟
+→ Thay vào (1) ta có Công suất cung cấp cho mạch ngoài
+𝑃= 𝑉𝑎𝑏𝐼= ℰ𝐼−𝐼2𝑟
+ℰ𝐼: Tốc độ chuyển hóa năng lượng phi điện (hóa năng) thành năng lượng điện
+𝐼2𝑟:Tốc độ năng lượng điện bị tiêu tán trong điện trở trong của nguồn
+𝑉𝑎𝑏𝐼: Công suất thực tế mà nguồn cung cấp cho mạch ngoài.
+
+
+===== PAGE 21 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+21
+❑Công suất đầu vào cho một nguồn (Sạc Pin)
+•
+Khi một nguồn điện (như pin) được kết nối với một nguồn khác có suất điện động lớn
+hơn (như máy phát điện), dòng điện có thểđược đẩy ngược vào nguồn → Quá trình 
+sạc pin.
+•
+Dòng điện khi sạc 𝐼đi ngược chiều so với lúc khi đang phát điện, hiệu điện thế:
+𝑉𝑎𝑏= ℰ+ 𝐼𝑟
+•
+Tổng công suất điện cung cấp cho nguồn (ví dụ: pin đang sạc) là:
+𝑃= 𝑉𝑎𝑏𝐼= 𝜀𝐼+ 𝐼2𝑟 
++ ℰ𝐼: Tốc độchuyển đổi năng lượng điện thành năng lượng phi điện (ví dụ chuyển hóa 
+năng lượng hóa thành năng lượng điện tích trữtrong pin).
++ 𝐼2𝑟: Tốc độnăng lượng bịtiêu hao dưới dạng nhiệt năng do điện trởtrong của nguồn 
+→ lý do pin nóng lên khi sạc do một phần năng lượng điện chuyển thành nhiệt do điện trở
+trong của pin).
+5.5 Năng lượng và công suất trong mạch điện
+
+
+===== PAGE 22 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+22
+Ví dụ5.8 Công suất đầu vào và đầu ra trong một mạch điện
+Mạch điện gồm nguồn ℰ= 12V, 𝑟= 2Ω và điện trở ngoài 𝑅= 4Ω  với dòng 
+điện 𝐼= 2A. Tìm tốc độchuyển đổi năng lượng, tốc độtiêu tán năng lượng trong ắc
+quy, tốc độtiêu tán năng lượng trong điện trở4Ω, và công suất đầu ra của ắc quy.
+Giải
+•
+Tốc độchuyển đổi năng lượng trong pin ℰ𝐼: 12V
+2A = 24W
+ 
+(Đây là tốc độchuyển hóa từhóa năng sang điện năng).
+•
+Tốc độtiêu tán năng lượng trong pin 𝐼2𝑟: 2A 2 2Ω = 8W.
+•
+Công suất đầu ra thuần túy của pin: 𝑃= ℰ𝐼−𝐼2𝑟= 24W −8W = 16W.
+•
+Công suất tiêu thụtại điện trởngoài 𝑅= 4Ω : 𝑃𝑅= 𝐼2𝑅= 2A 2 4Ω = 16W.
+Kết luận: Công suất mà nguồn điện thực sựcung cấp ra mạch ngoài 16W bằng chính xác
+công suất mà điện trởngoài tiêu thụ.
+
+
+===== PAGE 23 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+23
+Ví dụ5.9 Thay đổi điện trở ngoài
+Thay điện trở 4Ω bằng 8Ω. Tìm tốc độchuyển đổi năng lượng, tốc độtiêu tán năng
+lượng trong ắc quy, tốc độtiêu tán năng lượng trong điện trở4Ω, và công suất đầu ra
+của ắc quy.
+Giải
+•
+Dòng điện mới:
+𝐼=
+ℰ
+𝑅+ 𝑟=
+12V
+8Ω + 2Ω = 1.2A
+•
+Công suất mới trên điện trở: 𝑃= 𝐼2𝑅= 1.2A 2 8Ω = 11.52W ~ 12W
+Lưu ý: Tăng điện trởkhông đơn thuần làm tăng hay giảm công suất theo tỉlệtương ứng 
+vì dòng điện 𝐼trong mạch cũng thay đổi theo
+
+
+===== PAGE 24 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+24
+Ví dụ5.10 Trường hợp ngắn mạch
+Dựa trên mạch điện tiêu chuẩn gồm nguồn (ℰ= 12V, 𝑟= 2Ω), tìm tốc độchuyển đổi
+năng lượng, tốc độtiêu tán năng lượng trong ắc quy, và công suất đầu ra của ắc quy
+Giải
+•
+Trường hợp ngắn mạch (𝑅= 0), Dòng điện trong mạch đạt cực đại
+𝐼= ℰ
+𝑟= 6A
+•
+Công suất mới trên mạch: 𝑃= 𝐼2r = 6A 2 2Ω = 72W
+Khi đó Toàn bộ72W năng lượng chuyển hóa trong pin đều bịtiêu tán thành nhiệt ngay
+bên trong nguồn (𝐼2𝑟= 72W), khiến pin nóng rất nhanh và có thểphát nổ.
+
+
+===== PAGE 25 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+25
+•
+Giải thích vi mô: sựdẫn điện do chuyển động của các electron tựdo, chuyển động hỗn 
+loạn với tốc độ khoảng 106 m/s. Khi có điện trường, tốc độtrôi (𝑣𝑑 ~ 10−4 m/s) rất
+chậm
+•
+Gia tốc: Dưới tác dụng của điện trường 𝐸, mỗi electron chịu gia tốc: 
+Ԧ𝑎= 𝑞𝐸
+𝑚
+•
+Thời gian tự do trung bình (τ): thời gian trung bình giữa các lần va chạm
+→ Sau khoảng thời gian 𝜏, vận tốc trung bình đạt:
+•
+Mật độ dòng điện 
+ 
+          (𝑛 là electron tự do trên một đơn vị thể tích)
+•
+Định luật Ohm (với 𝑞 = −𝑒): 
+ 
+          (Công thức Điện trở suất) 
+Kết luận: 
+•
+Điện trở suất 𝜌 tỉ lệ nghịch với thời gian tự do trung bình (𝜏) và nồng độ electron (𝑛). 
+•
+Vật liệu có τ càng lớn (ít va chạm) thì dẫn điện càng tốt (điện trở suất thấp).
+5.6 Lý thuyết dẫn điện trong kim loại (Sinh viên đọc thêm)
+𝑣𝑑= Ԧ𝑎𝜏= 𝑞𝜏
+𝑚𝐸
+Ԧ𝐽= 𝑛𝑞𝑣𝑑= 𝑛𝑞2𝜏
+𝑚
+𝐸
+𝜌= 𝐸
+𝐽⇒𝜌=
+𝑚
+𝑛𝑒2𝜏
+
+
+===== PAGE 26 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+26
+5.6 Lý thuyết dẫn điện trong kim loại (Sinh viên đọc thêm)
+❑Điện trở suất và Nhiệt độ 
+•
+Kim loại (Metals):
+Nhiệt độtăng, nguyên tửdao động mạnh hơn →tăng tần suất electron va chạm → Thời gian tựdo trung bình 𝜏 giảm → ρ tăng.
+•
+Siêu dẫn (Superconductors):
+Ởtrạng thái siêu dẫn, không có va chạm không đàn hồi 𝜏→∞, do đó 𝜌= 0.
+•
+Chất bán dẫn (Semiconductors):
+Nồng độhạt tải điện 𝑛tăng rất nhanh theo nhiệt độ, lấn át sựsụt giảm của 𝜏 → 𝜌 giảm mạnh khi nhiệt độtăng.
+❑Cơ chếsinh nhiệt và Đánh thủng điện môi
+•
+Cơ chế sinh nhiệt:
+Các electron tựdo nhận năng lượng từcông của điện trường →va chạm truyền một phần năng lượng cho các nguyên tử→ làm tăng nội
+năng và nhiệt độcủa vật liệu, khiến dây dẫn nóng lên khi có dòng điện chạy qua.
+•
+Hiện tượng đánh thủng điện môi:
+Khi độđiện trường đủlớn → Electron nhận năng lượng cực lớn giữa các va chạm → đểđánh bật các electron đang liên kết với nguyên tử 
+→ Các electron mới này tiếp tục va chạm và giải phóng thêm nhiều electron khác → bùng nổsốlượng hạt tải điện (dòng điện thác lũ) →
+thành chất dẫn điện.
+
+
+===== PAGE 27 =====
+CHƯƠNG 5: DÒNG ĐIỆN, ĐIỆN TRỞ, VÀ SUẤT ĐIỆN ĐỘNG
+27
+Ví dụ5.11 THỜI GIAN TỰ DO TRUNG BÌNH
+Tính thời gian tự do trung bình giữa các lần va chạm trong đồng ở nhiệt độ phòng.
+Giải
+•
+Đối với đồng 𝑛= 8.5 × 1028 m−3 và 𝜌= 1.72 × 10−8 Ω ⋅m. 
+•
+Đối với electron 𝑒= 1.60 × 10−19 C và 𝑚= 9.11 × 10−31 kg
+•
+Từphương trình, ta có:
+𝜏=
+𝑚
+𝑛𝑒2𝜌=
+9.11 × 10−31 kg
+8.5 × 1028 m−3
+1.60 × 10−19 C 2 1.72 × 10−8 Ω ⋅m = 2.4 × 10−14 s 
+ĐÁNH GIÁ: Thời gian tự do trung bình là khoảng thời gian trung bình giữa các lần va chạm của một electron nhất định. 
+Lấy nghịch đảo, ta thấy mỗi electron đạt trung bình 1/𝜏= 4.2 × 1013 lần va chạm mỗi giây!
+
+
+===== PAGE 28 =====
+Ôn tập Chương 5
+28
+Dòng điện và mật độdòng điện:
+Dòng điện: lượng điện tích đi qua một diện tích trong một đơn vịthời gian 
+(Đơn vịSI là ampe 1 A = 1 C/s).
+Cường độdòng 𝐼qua diện tích 𝐴phụthuộc mật độ𝑛điện tích 𝑞, vận tốc trôi 𝑣𝑑.
+Mật độdòng điện là dòng điện trên một đơn vịdiện tích mặt cắt ngang.
+Dòng điện thường được mô tả dưới dạng dòng chảy của các điện tích dương, 
+ngay cả khi các hạt mang điện thực tế là âm hoặc bao gồm cả hai loại dấu.
+𝐼= 𝑑𝑄
+𝑑𝑡= 𝑛𝑞𝑣𝑑𝐴
+Ԧ𝐽= 𝑛𝑞𝑣𝑑
+Điện trởsuất:
+Điện trởsuất 𝜌là tỉsốgiữa độlớn của điện trường và mật độdòng điện.
+Chất dẫn điện tốt có điện trởsuất nhỏ; chất cách điện tốt có điện trởsuất lớn.
+Định luật Ohm: 𝜌là một hằng sốkhông phụthuộc vào giá trịcủa E.
+Điện trở suất thường tăng theo nhiệt độ; đối với những thay đổi nhiệt độ nhỏ, 
+sự biến thiên này được biểu diễn xấp xỉ bằng
+(trong đó 𝛼là hệsốnhiệt điện trở)
+𝜌= 𝐸
+𝐽
+𝜌𝑇= 𝜌0 1 + 𝛼𝑇−𝑇0
+
+
+===== PAGE 29 =====
+Ôn tập Chương 5
+29
+Điện trở:
+Đối với một mẫu vật liệu tuân thủđịnh luật Ohm, hiệu điện thế𝑉 tỉlệthuận với cường
+độdòng điện 𝐼chạy qua nó
+Tỉsố𝑉/𝐼= 𝑅được gọi là điện trởcủa mẫu vật. Đơn vịSI của điện trởlà ohm
+(1Ω = 1 V/A).
+Điện trởcủa một vật dẫn hình trụliên quan đến điện trởsuất 𝜌, chiều dài 𝐿và diện
+tích tiết diện ngang 𝐴
+𝑉= 𝐼𝑅
+𝑅= 𝜌𝐿
+𝐴
+Mạch điện và suất điện động:
+Một mạch điện hoàn chỉnh có một đường dẫn dòng điện liên tục. Đểduy trì dòng điện
+ổn định, mạch phải chứa một nguồn suất điện động (emf) ℰ.
+Đơn vịSI của suất điện động là vôn (𝑉).
+Mọi nguồn điện thực tếđều có điện trởtrong 𝑟, do đó hiệu điện thếởhai đầu cực 𝑉𝑎𝑏
+phụthuộc vào dòng điện
+𝑉𝑎𝑏= ℰ−𝐼𝑟
+
+
+===== PAGE 30 =====
+Ôn tập Chương 5
+30
+Năng lượng và công suất trong mạch điện:
+•
+Một phần tửmạch cung cấp năng lượng vào mạch nếu dòng điện đi từ
+điện thếthấp sang cao trong thiết bị, và nó lấy năng lượng ra khỏi mạch
+nếu dòng điện đi ngược lại.
+•
+Công suất 𝑃bằng tích của hiệu điện thế𝑉𝑎−𝑉𝑏= 𝑉𝑎𝑏và cường độ
+dòng điện 𝐼.
+•
+Một điện trởluôn tiêu tốn điện năng của mạch.
+𝑃= 𝑉𝑎𝑏𝐼
+công suất tỏa ra trên điện trở
+𝑃= 𝑉𝑎𝑏𝐼= 𝐼2𝑅= 𝑉𝑎𝑏
+2
+𝑅
+đối với phần tử mạch tổng quát
+Sự dẫn điện trong kim loại:
+•
+Trong kim loại, dòng điện được tạo ra do sựchuyển động của các electron di
+chuyển tựdo trong tinh thểkim loại nhưng va chạm với các ion dương.
+•
+Trong mô hình cổđiển đơn giản, điện trởsuất của vật liệu liên quan đến khối
+lượng electron, điện tích, tốc độchuyển động hỗn loạn, mật độvà thời gian tựdo
+trung bình giữa các lần va chạm
+𝜌=
+𝑚
+𝑛𝑒2𝜏
+
+
+===== PAGE 31 =====
+NỘI DUNG CHƯƠNG 26
+31
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+6.1 ĐIỆN TRỞ MẮC NỐI TIẾP VÀ SONG SONG
+6.2 CÁC QUY TẮC KIRCHHOFF
+6.3 DỤNG CỤ ĐO ĐIỆN
+6.4 MẠCH RC
+6.5 HỆ THỐNG PHÂN PHỐI ĐIỆN NĂNG
+
+
+===== PAGE 32 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+32
+1. Các kiểu kết nối điện trở cơ bản
+•
+Mắc nối tiếp (Series): 
+Các phần tử được kết nối liên tiếp → một đường dẫn duy nhất cho dòng điện chạy qua →Dòng 
+điện 𝐼là như nhau tại mọi điểm trong mạch nối tiếp.
+•
+Mắc song song (Parallel): 
+Mỗi điện trở có một đường dẫn giữa hai điểm 𝑎và 𝑏. 
+→Hiệu điện thế giữa hai đầu mỗi phần tử là như nhau.
+•
+Mắc hỗn hợp: Kết hợp cả nối tiếp và song song
+2. Điện trở tương đương (𝑹𝒆𝒒)
+Điện trở tương đương là một điện trở đơn lẻ có thể thay thế cho cả một cụm điện trở mà vẫn 
+giữ nguyên tổng dòng điện và hiệu điện thế của mạch.
+𝑉𝑎𝑏= 𝐼𝑅𝑒𝑞
+hoặc
+𝑅𝑒𝑞= 𝑉𝑎𝑏
+𝐼
+6.1 ĐIỆN TRỞ MẮC NỐI TIẾP VÀ SONG SONG
+
+
+===== PAGE 33 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+33
+3. Điện trở nối tiếp
+Khi các điện trở 𝑅1, 𝑅2, 𝑅3, … được mắc nối tiếp:
+•
+Dòng điện: 𝐼chạy qua mỗi điện trở là như nhau.
+•
+Tổng hiệu điện thế 𝑉𝑎𝑏bằng tổng các hiệu điện thế trên mỗi điện trở:
+𝑉𝑎𝑏= 𝑉𝑎𝑥+ 𝑉𝑥𝑦+ 𝑉𝑦𝑏= 𝐼(𝑅1 + 𝑅2 + 𝑅3)
+• Điện trởtương đương 𝑅𝑒𝑞= 𝑉𝑎𝑏/𝐼:
+𝑅𝑒𝑞= 𝑅1 + 𝑅2 + 𝑅3 + ⋯
+Lưu ý: Hiệu điện thếtrên mỗi điện trởtrong mạch nối tiếp không nhất thiết phải bằng nhau trừkhi các giá trịđiện trởcủa chúng bằng nhau
+6.1 ĐIỆN TRỞ MẮC NỐI TIẾP VÀ SONG SONG
+Bằng tổng giá trị của các điện trở thành phần
+
+
+===== PAGE 34 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+34
+4. Điện trở song song
+•
+Hiệu điện thếgiữa các cực của mỗi điện trởphải bằng nhau và bằng 𝑉𝑎𝑏
+•
+Gọi các dòng điện trong ba điện trởlần lượt là 𝐼1, 𝐼2, 𝑣à 𝐼3:
+𝐼1 = 𝑉𝑎𝑏
+𝑅1
+ , 𝐼2 = 𝑉𝑎𝑏
+𝑅2
+, 𝐼3 = 𝑉𝑎𝑏
+𝑅3
+•
+Tổng dòng 𝐼 bằng tổng của ba dòng điện trong các điện trở:
+𝐼= 𝐼1 + 𝐼2 + 𝐼3 = 𝑉𝑎𝑏
+1
+𝑅1
++ 1
+𝑅2
++ 1
+𝑅3
+⇒𝐼
+𝑉𝑎𝑏
+= 1
+𝑅1
++ 1
+𝑅2
++ 1
+𝑅3
+•
+Định nghĩa về điện trở tương đương 𝑅𝑒𝑞= 𝑉𝑎𝑏/𝐼
+1
+𝑅𝑒𝑞
+= 1
+𝑅1
++ 1
+𝑅2
++ 1
+𝑅3
+⇒ Điện trởmắc song song: 
+1
+𝑅𝑒𝑞
+= 1
+𝑅1
++ 1
+𝑅2
++ 1
+𝑅3
++ ⋯
+Nghịch đảo của điện trở tương đương của một cụm mắc song song bằng tổng các nghịch đảo của các điện trở thành phần.
+Điện trở tương đương luôn nhỏ hơn bất kỳ điện trở thành phần nào
+6.1 ĐIỆN TRỞ MẮC NỐI TIẾP VÀ SONG SONG
+
+
+===== PAGE 35 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+35
+4. Điện trở song song
+Trường hợp đặc biệt: Hai điện trở mắc song song
+Điện trở tương đương
+1
+𝑅𝑒𝑞
+= 1
+𝑅1
++ 1
+𝑅2
+= 𝑅1 + 𝑅2
+𝑅1𝑅2
+Từ đó suy ra:
+𝑅𝑒𝑞=
+𝑅1𝑅2
+𝑅1 + 𝑅2
+(Tích chia Tổng)
+Quan hệ giữa Dòng điện và Điện trở
+Vì hiệu điện thế giữa hai đầu đoạn mạch song song là như nhau 𝑉𝑎𝑏= 𝐼1𝑅1 = 𝐼2𝑅2
+ta có tỉ lệ:
+𝐼1
+𝐼2
+= 𝑅2
+𝑅1
+6.1 ĐIỆN TRỞ MẮC NỐI TIẾP VÀ SONG SONG
+Kết luận: Dòng điện chạy qua hai điện trở mắc song 
+song tỉ lệ nghịch với giá trị điện trở của chúng. Dòng 
+điện sẽ ưu tiên đi qua nhánh có điện trở nhỏ nhất.
+
+
+===== PAGE 36 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+36
+Ví dụ6.1 (Điện trở tương đương)
+Tìm điện trởtương đương của các mạch và
+dòng điện trong mỗi điện trở, nếu nguồn suất
+điện động có điện trởtrong không đáng kể
+Rút gọn một mạng lưới điện trở thành một điện trở tương đương 
+duy nhất và tìm dòng điện trong mỗi nhánh
+Giải
+Mạch song song: điện trở6 Ω và 3 Ω mắc song
+song được thay bằng điện trởtương đương 2 Ω.
+1
+𝑅𝑐𝑏
+= 1
+6 Ω + 1
+3 Ω = 1
+2 Ω ⇒𝑅𝑐𝑏= 2 Ω
+Mạch nối tiếp: trở2 Ω nối tiếp 4 Ω tạo ra tổng trởtoàn mạch 6 Ω.
+Dòng điện tổng: 𝐼= 18 V
+6 Ω = 3 A.
+Dòng điện nhánh:
+Dòng điện qua điện trở4 Ωlà 3 A.
+Hiệu điện thếgiữa 𝑐và 𝑏là 𝑉𝑐𝑏= 3 A × 2 Ω = 6 V.
+Dòng điện qua nhánh 6 Ω là 𝐼= 6 V
+6 Ω = 1 A.
+Dòng điện qua nhánh 3 Ω là 𝐼= 6 V
+3 Ω = 2 A.
+Kết quảđánh giá: Tại cụm song song, điện trở3 Ω (nhỏhơn) có dòng
+2 A, gấp đôi dòng qua trở6 Ω(lớn hơn), đúng theo nguyên tắc tỉlệ
+nghịch.
+
+
+===== PAGE 37 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+Ví dụ6.2 (Điện trở tương đương)
+Hai bóng đèn giống hệt nhau (𝑅= 2 Ω) nối vào nguồn 8 V.
+So sánh các thông sốkhi mắc nối tiếp và song song.
+Giải
+(a) - Mắc nối tiếp:
+• Điện trởtổng: 4 Ω → Dòng điện qua mỗi đèn: 2 A.
+• Hiệu điện thếmỗi đèn: 4 V → Công suất mỗi đèn: 𝑃= 𝐼2𝑅= 8 W.
+• Tổng công suất: 𝑃total = 2𝑃= 16 W
+(b) - Mắc song song:
+•
+Hiệu điện thếmỗi đèn bằng hiệu điện thếnguồn: 8 V.
+•
+Cường độdòng điện chạy qua mỗi bóng: 𝐼= 𝑉𝑑𝑒
+𝑅= 8 V
+2 Ω = 4 A
+→ Cảhiệu điện thếvà cường độdòng qua đèn đều lớn gấp đôi so với trường hợp mắc nối tiếp
+→ Công suất cung cấp cho đèn 𝑃= 𝐼2𝑅= 32 W lớn gấp bốn lần → mỗi bóng đèn sẽsáng hơn
+→ Tổng công suất là 𝑃𝑡𝑜𝑡𝑎𝑙= 2𝑃= 64 W, gấp bốn lần so với trường hợp nối tiếp
+Năng lượng tiêu thụ mạch song song gấp bốn lần so với nối tiếp → hết năng lượng nhanh gấp bốn lần
+(c) Câu hỏi phụ: Nếu một đèn bị
+cháy (đứt dây tóc) 
+→ Mạch nối tiếp: do mạch bịhở, không
+có dòng chạy qua, đèn còn lại sẽtắt.
+→ Mạch song song: Đèn còn lại vẫn
+sáng bình thường vì nó vẫn tạo thành
+một mạch kín với nguồn.
+37
+
+
+===== PAGE 38 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+38
+6.2 QUY TẮC KIRCHHOFF
+❑Giới thiệu vềQuy tắc Kirchhoff
+Phân tích các mạng phức tạp không giải quyết bằng cách thu gọn nối tiếp - song song
+VD: Mạch nạp pin (nhiều nguồn suất điện động; Mạch cầu (dùng trong đo lường và điều khiển
+❑Các khái niệm cơ bản
+Nút (Junction): Điểm giao nhau từba dây dẫn trởlên; Vòng (Loop): đường dẫn điện kín bất kỳ.
+❑Quy tắc Nút (Kirchhoff's Junction Rule)
+•
+Phát biểu: Tổng các dòng điện đi vào một nút bằng không σ 𝐼= 0
+•
+Dựa trên sự bảo toàn điện tích: Điện tích không thể tích tụ tại một điểm nối 
+(Giống như dòng nước chảy trong ống).
+❑Quy tắc Vòng (Kirchhoff's Loop Rule)
+•
+Phát biểu: Tổng hiệu điện thế(độsụt thếvà suất điện động) một vòng kín bằng không σ 𝑉= 0
+•
+Định luật bảo toàn: Dựa trên sựbảo toàn năng lượng.
+Lưu ý: Khi tính tổng, cần xét đúng dấu ℰvà độgiảm (𝐼𝑅) theo chiều vòng đã chọn.
+
+
+===== PAGE 39 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+39
+6.2 CÁC QUY TẮC CỦA KIRCHHOFF
+❑Quy ước dấu cho vòng kín
+Để áp dụng quy tắc vòng, cần chọn một chiều đi quanh vòng
+•
+Đối với nguồn điện (E)
+✓Dấu +ℰ: Nếu chiều đi từcực âm (−) sang cực dương (+).
+✓Dấu −ℰ: Nếu chiều đi từcực dương + sang cực âm (−).
+•
+Đối với điện trở(R)
+✓Dấu −𝐼𝑅: Nếu chiều đi cùng chiều với dòng điện (đi qua điện trở
+làm giảm thếnăng).
+✓Dấu +𝐼𝑅: Nếu chiều đi ngược chiều với dòng điện (thếnăng tăng
+lên).
+
+
+===== PAGE 40 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+40
+Ví dụ 6.3 (Mạch điện đơn vòng kín)
+Mạch điện trong hình bao gồm hai bộ nguồn (pin), mỗi bộ có 
+suất điện động (emf) và trở trong, cùng với hai trở ngoài. Tìm:
+(a) Cường độ dòng điện trong mạch.
+(b) Hiệu điện thế 𝑉𝑎𝑏.
+(c) Công suất đầu ra của suất điện động ở mỗi bộ nguồn.
+1. Tìm cường độ dòng điện (𝑰)
+Xét chiều dòng điện ngược chiều kim đồng hồ → Quy tắc vòng Kirchhoff:
+(Chiều giả định đúng).
+2. Tính hiệu điện thế Vab: Tính theo hai cách (đi từ b đến a):
+Đường dưới: 𝑉𝑎𝑏= 𝐼7Ω + 4𝑉+ 𝐼4Ω = 𝟗. 𝟓𝐕
+Đường trên: 𝑉𝑎𝑏= 12𝑉−𝐼2Ω −𝐼3Ω = 𝟗. 𝟓𝐕
+Kết luận: Điểm a có điện thế cao hơn điểm b là 9.5 V.
+3. Công suất đầu ra (P)
+Nguồn 12V: 𝑃12𝑉= ℰ𝐼= 12𝑉
+0.5𝐴= 𝟔𝐖
+(Cung cấp năng lượng).
+Nguồn 4V: 𝑃4𝑉= ℰ𝐼= −4𝑉
+0.5𝐴= −𝟐𝐖
+(Đang sạc/thu năng lượng).
+Giải
+
+
+===== PAGE 41 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+41
+Ví dụ 6.4 (Mạch điện đơn vòng kín)
+Một bộ nguồn 12 V với trở trong 𝑟chưa biết được kết nối với viên pin 
+đang bị cạn kiệt với suất điện động ℰ chưa biết và trở trong 1 Ω, cùng 
+một bóng đèn chỉ thị có trở 3 Ω đang tải dòng điện 2 A. Dòng điện đi 
+qua pin cạn là 1 A theo hướng hình vẽ. Tìm 𝑟, ℰ, và 𝐼đi qua bộ nguồn.
+Giải
+Bước 1: Tìm dòng điện I (Quy tắc nút tại a) 
+𝐼= 1 A + 2 A = 3 A
+Bước 2: Tìm điện trở r (Quy tắc vòng cho vòng ngoài cùng - Vòng 1)
+12 V −𝐼⋅𝑟−2 A
+3 Ω = 0
+12 V −3 A 𝑟−6 V = 0 ⇒𝑟= 2 Ω
+Bước 3: Tìm suất điện động ℰ(Quy tắc vòng bên trái - Vòng 2)
+−ℰ+ 1 A
+1 Ω −2 A
+3 Ω = 0
+Kết luận và Đánh giá
+Dòng điện qua nguồn: 𝐼= 3 A; Điện trở trong: 𝑟= 2 Ω.
+Suất điện động: ℰ= −5 V.
+Dấu âm: Cực tính thực tế của pin ngược với giả định trong 
+hình (cực dương thực sự nằm ở phía dưới).
+
+
+===== PAGE 42 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+42
+Ví dụ 6.5 Công suất trong nguồn pin sạc
+Trong mạch điện của Ví dụ 6.4, hãy tìm công suất cung cấp bởi nguồn 12V, 
+công suất của pin đang nạp điện và công suất tỏa nhiệt trên mỗi điện trở.
+Giải
+1. Công suất tổng: 𝑃𝑡ổ𝑛𝑔= ℰ⋅𝐼= 12V ⋅3A = 36 W
+•
+Hao phí nội bộ: 𝑃𝑟= 𝐼2 ⋅𝑟= 3A 2 ⋅2Ω = 18 W
+•
+Công suất thực tế đầu ra 𝑃net : 36W −18W = 18 W
+2. Công suất tại Pin nạp (Battery being recharged)
+•
+Năng lượng tích trữ 𝑃𝑒𝑚𝑓= ℰpin ⋅𝐼pin = 5V ⋅1A = 5 W
+•
+Hao phí bên trong: 𝑃𝑟−pin = 𝐼pin
+2
+⋅𝑟pin = 1 2 ⋅1 = 1 W
+•
+Tổng công suất nạp vào pin: 5W + 1W = 6 W
+3. Công suất tại Bóng đèn
+Công suất tỏa nhiệt: 𝑃đèn = 𝐼đèn
+2
+⋅𝑅đèn = 2A 2 ⋅3Ω = 𝟏𝟐𝐖
+4. KIỂM CHỨNG
+Định luật bảo toàn năng lượng: 
+𝑃nguồn thực tế= 𝑃nạp pin + 𝑃tỏa nhiệt đèn
+18𝐖= 5𝐖+ 1𝐖+ 12𝐖
+
+
+===== PAGE 43 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+43
+Ví dụ 6.6 Mạch phức tạp
+Mạch "cầu" được minh họa trên hình vẽ. Hãy tìm cường độ dòng điện chạy qua 
+mỗi điện trở và điện trở tương đương của mạng lưới gồm năm điện trở này.
+Giải
+Chúng ta áp dụng quy tắc vòng cho ba vòng đã chọn minh họa trong hình:
+൞
+13 V −𝐼1 1 Ω −𝐼1 −𝐼3
+1 Ω = 0 
+1  
+−𝐼2 1 Ω −𝐼2 + 𝐼3
+2 Ω + 13 V = 0 2  
+−𝐼1 1 Ω −𝐼3 1 Ω + 𝐼2 1 Ω = 0 
+3
+Giải hệ phương trình, thu được: ቐ
+𝐼1 = 6𝐴
+𝐼2 = 5 A
+𝐼3 = −1 A
+; Giá trị âm của 𝐼3 cho biết chiều thực tế của ngược với chiều giả thiết ban đầu.
+Tổng dòng điện chạy qua 𝐼= 𝐼1 + 𝐼2 = 11 A, và độ sụt thế trên toàn mạch bằng suất điện động 13 V của nguồn. Điện trở tương đương mạch cầu
+𝑅𝑒𝑞= 13 V
+11 A = 1.2 Ω
+
+
+===== PAGE 44 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+44
+
+
+===== PAGE 45 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+45
+6.3 DỤNG CỤ ĐO ĐIỆN (Sinh viên đọc thêm)
+•
+Thiết bịđo cường độdòng điện được gọi là Ampe kế.
+•
+Thiết bịđo điện áp được gọi là vôn kế.
+•
+Vôn kế và ampe kế được sử dụng cùng nhau để đo điện trở và công suất.
+•
+Đo điện trở sử dụng một đồng hồ đo D'Arsonval trong một mạch gọi là ôm kế.
+•
+Thế kế (potentiometer) đo suất điện động nguồn mà không lấy dòng điện từ nguồn.
+ampe kế
+vôn kế
+Điện kế d'Arsonval
+Cấu tạo cơ bản của điện kế d'Arsonval
+•
+Cuộn dây (Pivoted coil): dòng điện chạy qua đểtạo lực từ.
+•
+Nam châm vĩnh cửu (Permanent magnet): Tạo ra từtrường
+đều đểtương tác với dòng điện trong cuộn dây.
+•
+Lò xo (Spring): Khi cuộn dây quay, lò xo bịxoắn lại đến khi
+mô-men xoắn từcân bằng với mô-men hồi phục của lò xo.
+•
+Khi 𝐼= 0 → kim ởmức 0. Khi 𝐼≠0 → cuộn dây quay 
+và độlệch góc ~ độ lớn 𝐼
+Thông số quan trọng:
+•
+ 𝐼𝑓𝑠: Dòng điện gây lệch tối đa thang đo.
+•
+𝑅𝑐: Điện trở riêng của cuộn dây.
+Đểđo dòng 𝐼> 𝐼𝑓𝑠→Mắc song song trởShunt (𝑅𝑠ℎ)
+Ampe kếlý tưởng: Điện trởcực nhỏ(xấp xỉbằng 0) để
+không làm thay đổi dòng điện mạch chính.
+
+
+===== PAGE 46 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+46
+Giải
+Giải Phương trình (26.7) để tìm 𝑅𝑠ℎ, ta có:
+𝑅𝑠ℎ= 𝐼𝑓𝑠𝑅𝑐
+𝐼𝑎−𝐼𝑓𝑠
+=
+1,00 × 10−3 A
+20,0 Ω
+50,0 × 10−3 A −1,00 × 10−3 A = 0,408 Ω
+ĐÁNH GIÁ: Việc xem xét điện trở tương đương 𝑅𝑒𝑞của toàn bộ ampe kế là rất hữu ích. 
+𝑅𝑒𝑞=
+1
+𝑅c
++ 1
+𝑅𝑠ℎ
+−1
+=
+1
+20,0 Ω +
+1
+0,408 Ω
+−1
+= 0,400 Ω
+Điện trở sun rất nhỏ so với điện trở cuộn dây, do đó điện trở tương đương gần như bằng với điện trở sun. Kết quả là ta có một ampe kế với điện trở tương 
+đương thấp và dải đo mong muốn 0–50,0 mA.
+Ở mức lệch hết thang đo (𝐼= 𝐼a = 50,0 mA), dòng điện qua điện kế là 1,00 𝑚𝐴, dòng điện qua điện trở sun là 49,0 𝑚𝐴, và hiệu điện thế 
+𝑉𝑎𝑏= 0,0200 V. Nếu dòng điện 𝐼nhỏ hơn 50,0 𝑚𝐴, dòng qua cuộn dây và độ lệch của kim sẽ giảm tỉ lệ thuận tương ứng.
+Ví dụ 6.8 Thiết kế ampere kế
+Cần một điện trở sun (shunt resistance) bao nhiêu để biến điện kế có dòng cực đại 1,00 mA, điện trở 20,0 Ω thành một ampe kế dải từ 0 đến 50,0 mA?
+
+
+===== PAGE 47 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+47
+6.3 DỤNG CỤ ĐO ĐIỆN (Sinh viên đọc thêm)
+❑Vôn kế
+•
+Chức năng: Đo hiệu điện thế(điện áp) giữa hai điểm trong mạch.
+•
+Cách mắc: Mắc song song với đoạn mạch cần đo.
+•
+Đặc tính lý tưởng: Có điện trởvô hạn (𝑅= ∞) đểkhông làm thay đổi dòng điện trong mạch.
+•
+Mởrộng dải đo: Đểđo điện áp 𝑉𝑉lớn hơn giới hạn của cuộn dây, cần mắc thêm một điện trở
+𝑅𝑠nối tiếp.
+•
+Công thức: 𝑉𝑉= 𝐼𝑓𝑠𝑅𝑐+ 𝑅𝑠.
+•
+Ứng dụng thực tế: Kỹthuật điện cơ đồ(Electromyography) sửdụng vôn kếnhạy đểchẩn đoán
+bệnh thần kinh cơ.
+
+
+===== PAGE 48 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+48
+6.3 DỤNG CỤ ĐO ĐIỆN (Sinh viên đọc thêm)
+❑Kết hợp Ampe kế và Vôn kế
+•
+Mục đích: Đo điện trở(𝑅= 𝑉𝑎𝑏/𝐼) và công suất (𝑃= 𝑉𝑎𝑏𝐼).
+•
+Vấn đềthực tế: Do các thiết bịcó nội trở, việc đo đồng thời luôn gây ra sai số:
+✓Cách 1: Ampe kếđo đúng 𝐼thì Vôn kếđo dư điện áp (do cộng áp trên ampe kế).
+✓Cách 2: Vôn kếđo đúng 𝑉thì Ampe kếđo dư dòng điện (do cộng dòng qua vôn kế).
+❑Ôm kế (Ohmmeters)
+•
+Cấu tạo: Gồm một điện kếd’Arsonval, một biến trởvà nguồn điện (pin) mắc nối tiếp.
+•
+Nguyên lý: Đo điện trở𝑅kết nối giữa hai đầu cực x và y.
+✓Khi 𝑅= 0 (ối tắt hai đầu cực x, y → ngắn mạch): Kim lệch hết thang đo (Full scale).
+✓Khi 𝑅→∞(hởmạch): Không có dòng điện, kim không lệch.
+•
+Đặc điểm thang đo: Thang đo ngược (điện trởcàng lớn thì dòng điện/độlệch kim càng nhỏ).
+❑Đồng hồvạn năng kỹthuật số
+•
+Ưu điểm: Độchính xác cao, hiển thịsốtrực tiếp, thay thếcác điện kếcơ học truyền thống.
+•
+Tính năng: Tích hợp đa năng (Vôn kế, Ampe kế, Ôm kế) với dải đo rộng.
+Mạch ôm kế
+
+
+===== PAGE 49 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+49
+6.4 MẠCH RC
+❑Nạp điện cho tụ điện
+•
+Mạch gồm một điện trở 𝑅 và một tụ điện 𝐶 mắc nối tiếp được gọi là mạch 𝑅𝐶.
+•
+Ban đầu tụ chưa tích điện, tại 𝑡 = 0, đóng công tắc →Dòng chạy trong mạch để nạp điện cho tụ.
+•
+Định luật Kirchhoff vòng dây: 
+ℰ−𝑖𝑅−𝑞
+𝐶= 0 (∗) ⇒
+Dòng điện tức thời tại thời điểm bất kỳ: 
+𝑖= ℰ
+𝑅−𝑞
+𝑅𝐶
+Dòng điện ban đầu tại 𝑡= 0, điện tích 𝑞= 0 →𝐼0 = ℰ
+𝑅
+Dòng điện ban đầu tại 𝑡= 0, điện tích 𝑞= 0 →𝐼0 = ℰ
+𝑅
+•
+Thay 𝑖=
+𝑑𝑞
+𝑑𝑡 vào (*) ta có: 
+ℰ−𝑅𝑑𝑞
+𝑑𝑡−𝑞
+𝐶= 0 ⇔
+𝑑𝑞
+𝑞−𝐶ℰ= −1
+𝑅𝐶𝑑𝑡⇔න
+0
+𝑄𝑓
+𝑑𝑞
+𝑞−𝐶ℰ= −1
+𝑅𝐶න
+0
+𝑡
+𝑑𝑡
+•
+Giải phương trình vi phân và tích phân để tìm 𝑞:
+𝑞= 𝐶ℰ1 −𝑒−𝑡/𝑅𝐶⇒𝑞= 𝑄𝑓1 −𝑒−𝑡/𝑅𝐶
+
+
+===== PAGE 50 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+50
+6.4 MẠCH RC
+❑Nạp điện cho tụ điện
+•
+Điện tích của tụ: 𝑞= 𝐶ℰ1 −𝑒−𝑡/𝑅𝐶= 𝑄𝑓1 −𝑒−𝑡/𝑅𝐶
+•
+Dòng điện trong mạch:
+𝑖= 𝑑𝑞
+𝑑𝑡= ℰ
+𝑅𝑒−𝑡/𝑅𝐶= 𝐼0𝑒−𝑡/𝑅𝐶
+• Đặc trưng cho quá trình nạp nhanh hay chậm của tụ
+• Sau thời gian 𝑡= 𝜏 → dòng giảm còn 𝐼= 36.8%𝐼0 và điện tích đạt 𝑞= 36.8%𝑄𝑓
+Hằng số thời gian:
+𝜏=  𝑅𝐶 
+❑Phóng điện của tụ điện
+Tụ điện đã được nạp điện đến 𝑄0, sau đó tháo nguồn điện (ℰ = 0) và nối với 𝑅
+𝑅 ⇒𝑖𝑅= −𝑞
+𝐶⇔𝑑𝑞
+𝑞= −1
+𝑅𝐶𝑑𝑡⇔න
+𝑄0
+𝑞𝑑𝑞
+𝑞= −1
+𝑅𝐶න
+0
+𝑡
+𝑑𝑡
+•
+Điện tích theo thời gian của tụ:  𝑞= 𝑄0𝑒−𝑡/𝑅𝐶
+•
+Dòng điện trong mạch:
+𝑖= 𝑑𝑞
+𝑑𝑡= 𝑄0
+𝑅 𝑒−𝑡/𝑅𝐶= 𝐼0𝑒−𝑡/𝑅𝐶
+Cả điện tích và 
+dòng 
+thay 
+đổi 
+theo thời gian 
+theo hàm mũ
+
+
+===== PAGE 51 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+51
+6.4 MẠCH RC
+Cân bằng Năng lượng
+❑Khi nạp điện cho tụ, năng lượng được phân phối như sau:
+•
+Năng lượng từ nguồn cung cấp: 𝑃= ℰ𝑖
+•
+Năng lượng tỏa nhiệt trên điện trở: 𝑃𝑅= 𝑖𝑣𝑎𝑏= 𝑖2𝑅
+•
+Năng lượng tích lũy trong tụ điện: 𝑃𝐶= 𝑖𝑣𝑏𝑐= 𝑖𝑞
+𝐶
+❑Kết luận:
+•
+Tổng năng lượng do nguồn cung cấp là ℰ𝑄𝑓.
+•
+Tuy nhiên, năng lượng thực tế tích trữ trong tụ điện chỉ là 𝑈= 1
+2 𝑄𝑓ℰ (xem Chương 4)
+•
+Một nửa năng lượng từ nguồn được lưu trữ trong tụ điện, và một nửa còn lại bị tiêu tán 
+dưới dạng nhiệt trong điện trở. 
+Điều này luôn đúng, bất kể giá trị của 𝑅, 𝐶hay ℰ là bao nhiêu.
+ℰ𝑖= 𝑖2𝑅+ 𝑖𝑞
+𝐶
+
+
+===== PAGE 52 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+52
+Ví dụ 6.12 (Nạp điện cho tụ điện): 
+Một điện trở 10 𝑀Ω được mắc nối tiếp với một tụ điện 1 𝜇𝐹 và một pin có suất điện động 
+12 𝑉. Trước khi công tắc được đóng tại thời điểm 𝑡= 0, tụ điện chưa được nạp điện.
+(a) Hằng số thời gian là bao nhiêu? 
+(b)  Tỷ lệ bao nhiêu phần điện tích cuối cùng 𝑄𝑓 có trên tụ điện tại 𝑡= 46 𝑠? 
+(c) Tỷ lệ bao nhiêu phần dòng điện ban đầu 𝐼0 vẫn đang chạy tại 𝑡 =  46 𝑠?
+Giải
+(a) Từ Phương trình hằng số thời gian
+𝜏= 𝑅𝐶= 10 × 106 Ω
+1.0 × 10−6F = 10 s
+(b) Từ Phương trình điện tích của tụ:
+𝑞
+𝑄𝑓
+= 1 −𝑒−𝑡/𝑅𝐶= 1 −𝑒−46 𝑠/ 10 𝑠= 0.99
+(c) Từ Phương trình dòng điện:
+𝑖
+𝐼0
+= 𝑒−𝑡/𝑅𝐶= 𝑒−46 s / 10 s = 0.010
+ĐÁNH GIÁ:
+Sau 4.6 lần hằng sốthời gian, tụđiện đã được nạp 99% và
+dòng điện nạp đã giảm xuống còn 1.0% so với giá trịban đầu.
+Mạch điện sẽnạp nhanh hơn nếu giảm hằng sốthời gian bằng
+cách sửdụng một điện trởnhỏhơn.
+
+
+===== PAGE 53 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+53
+Ví dụ 6.13 (Nạp điện cho tụ điện): 
+Điện trở và tụ điện của ví dụ 6.12 được kết nối lại để thực hiện quá trình phóng điện. Tụ điện có điện tích ban đầu là 5.0 𝜇C và được phóng 
+điện bằng cách đóng công tắc tại 𝑡 =  0.
+(a) Tại thời điểm nào điện tích sẽ còn 0.50 𝜇C?
+(b) Dòng điện tại thời điểm đó là bao nhiêu?
+Giải
+ĐÁNH GIÁ:
+Dòng điện mang dấu âm vì khi phóng điện, chiều dòng điện
+ngược lại so với khi nạp điện.
+Lưu ý rằng tại thời điểm này 𝑞= 0.10𝑄0, nên ta có thểsuy
+ra nhanh 𝑒−𝑡/𝑅𝐶= 0.10 đểtính toán đơn giản hơn.
+a) Giải phương trình tìm thời gian t:
+𝑡= −𝑅𝐶ln
+𝑞
+𝑄0
+= −10 s ln 0.50 𝜇C
+5.0 𝜇C
+= 23 s = 2.3𝜏
+(b) Tính dòng điện i:
+𝑖= −𝑄0
+𝑅𝐶𝑒−𝑡/𝑅𝐶= −5.0 × 10−6 C
+10 s
+𝑒−2.3 = −5.0 × 10−8A
+
+
+===== PAGE 54 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+54
+6.5 HỆ THỐNG PHÂN PHỐI ĐIỆN NĂNG (Sinh viên đọc thêm)
+❑Hệ thống Phân phối Điện năng (Gia đình vs. Ô tô)
+•
+Dòng điện sử dụng:
+✓Gia đình/Công nghiệp: Dòng điện xoay chiều (AC) để dễ dàng thay đổi điện áp 
+bằng máy biến áp.
+✓Ô tô: Dòng điện một chiều (DC) cấp bởi pin/ắc quy và máy phát điện.
+•
+Cách kết nối thiết bị:
+✓Luôn mắc song song để các thiết bị hoạt động độc lập.
+✓Nếu mắc nối tiếp, một thiết bị hỏng/tắt sẽ làm ngắt toàn bộ mạch.
+•
+Điện áp định mức (rms):
+✓Hoa Kỳ/Canada: 120 V.
+✓Châu Âu: 240 V.
+✓Hệ thống 3 dây: Cung cấp cả 120 V và 240 V cho các thiết bị công suất lớn.
+❑Công thức và Tính toán Điện năng
+•
+Các công thức cơ bản:
+✓Công suất nguồn cấp (𝑃): 𝑃= 𝐼𝑉→ Dòng điện 𝐼 =  𝑃/𝑉.
+✓Điện trở (𝑅): 𝑅 =  𝑉/𝐼 hoặc 𝑅= 𝑉2/𝑃.
+•
+Lưu ý về nhiệt độ: Điện trở của thiết bị khi nóng (đang chạy) 
+cao hơn nhiều so với khi nguội do điện trở suất tăng lên.
+Sơ đồ Hệ thống phân phối điện năng
+
+
+===== PAGE 55 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+55
+6.5 HỆ THỐNG PHÂN PHỐI ĐIỆN NĂNG (Sinh viên đọc thêm)
+❑Sự cố Mạch điện và Thiết bị Bảo vệ
+•
+Các sự cố nguy hiểm: 
+✓Quá tải: Dòng điện lớn gây nóng dây dẫn, dẫn đến hỏa hoạn.
+✓Ngắn mạch: Dây nóng chạm dây trung tính tạo dòng điện cực lớn.
+•
+Thiết bị bảo vệ:
+✓Cầu chì: Dây chì nóng chảy để ngắt mạch (phải thay mới khi cháy).
+✓Cầu giao/Aptomat: Sử dụng nam châm điện hoặc thanh lưỡng kim để ngắt 
+mạch (có thể gạt lại).
+✓GFCI: Ngắt mạch khi dòng rò cực nhỏ (5 mA), bảo vệ chống giật tại nơi ẩm ướt.
+❑An toàn Điện và Tiếp đị
+✓Dây tiếp địa: Kết nối vỏ kim loại thiết bị với đất qua chân thứ 3 
+của phích → ngăn điện giật nếu dây nóng chạm vào vỏ máy.
+✓Phích cắm 3 chân: Chân tròn hoặc hình chữ U là chân tiếp đất. 
+Không nên bỏ qua chân này để đảm bảo an toàn.
+Cầu chì
+Cầu giao
+
+
+===== PAGE 56 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+56
+6.5 HỆ THỐNG PHÂN PHỐI ĐIỆN NĂNG (Sinh viên đọc thêm)
+❑Năng lượng và Chi phí sử dụng
+•
+Đơn vị năng lượng: Năng lượng được bán theo đơn vị kilowatt-giờ (kWh).
+•
+Quy đổi: 1 kWh = 3.6 × 106 J.
+•
+Cách tính tiền điện:
+✓Công thức: 𝐸kWh = 𝑃kW × 𝑡h .
+✓Ví dụ: Máy làm bánh 1.5 kW chạy trong 1 giờ tiêu tốn 1.5 kWh.
+
+
+===== PAGE 57 =====
+CHƯƠNG 6: MẠCH ĐIỆN MỘT CHIỀU
+57
+Ví dụ 6.14 Mạch điện 
+Một máy nướng bánh mì 1800 W, một chảo rán điện 1,3 kW và một bóng đèn 100 W được cắm vào cùng một mạch điện 20 A - 120 V.
+(a) Tính cường độ dòng điện chạy qua mỗi thiết bị và điện trở của mỗi thiết bị?
+(b) Sự kết hợp này có làm ngắt cầu dao (aptomat) không?
+Giải
+a) Tính dòng điện và điện trở:
+Máy nướng bánh (Toaster):
+𝐼𝑡𝑜𝑎𝑠𝑡𝑒𝑟= 1800 W
+120 V = 15 A; 𝑅𝑡𝑜𝑎𝑠𝑡𝑒𝑟= 120 V 2
+1800 W = 8 Ω
+Chảo rán điện (Frying pan):
+𝐼𝑝𝑎𝑛= 1300 W
+120 V = 11 A; 𝑅𝑝𝑎𝑛= 120 V 2
+1300 W ≈11 Ω
+Bóng đèn
+𝐼𝑙𝑎𝑚𝑝= 100 W
+120 V ≈0,83 A; 𝑅𝑙𝑎𝑚𝑝= 120 V 2
+100 W = 144 Ω
+Lưu ý: Hiệu điện thế không đổi →thiết bị có trở nhỏ → dòng điện lớn và tiêu thụ công suất lớn.
+b) Kiểm tra khả năng ngắt cầu dao:
+Tổng dòng điện qua mạch chính là tổng các dòng điện thành 
+phần:
+𝐼= 𝐼toaster + 𝐼frying pan + 𝐼lamp
+= 15 A + 11 A + 0,83 A = 26,83 A ≈27 A
+Vì cường độ dòng điện 27 𝐴này vượt quá định mức 20 𝐴
+của cầu dao, nên cầu dao sẽ bị ngắt.
+
+
+===== PAGE 58 =====
+Ôn tập Chương 6
+58
+Điện trởmắc nối tiếp và song song:
+•
+Khi nhiều điện trở𝑅1, 𝑅2, 𝑅3, …được mắc nối tiếp, điện trởtương
+đương 𝑅𝑒𝑞là tổng của các điện trởthành phần. Dòng điện chạy qua
+tất cảcác điện trởtrong mạch nối tiếp là như nhau.
+•
+Khi nhiều điện trởmắc song song, nghịch đảo của điện trởtương
+đương 𝑅𝑒𝑞bằng tổng nghịch đảo của các điện trởthành phần. Hiệu 
+điện thế trên tất cảcác điện trởtrong mạch song song là như nhau.
+Các quy tắc của Kirchhoff:
+•
+Quy tắc nút (Junction rule): dựa trên định luật bảo toàn điện tích. Quy tắc này
+phát biểu rằng tổng đại sốcủa các cường độdòng điện đi vào một nút bất kỳ
+phải bằng không.
+•
+Quy tắc vòng (Loop rule): dựa trên định luật bảo toàn năng lượng và tính chất
+thếcủa trường tĩnh điện. Quy tắc này phát biểu rằng tổng đại sốcủa các hiệu
+điện thế(độchênh lệch điện thế) quanh một vòng kín bất kỳphải bằng không.
+𝑅𝑒𝑞= 𝑅1 + 𝑅2 + 𝑅3 + ⋯ 
+(điện trở mắc nối tiếp)}
+1
+𝑅𝑒𝑞
+= 1
+𝑅1
++ 1
+𝑅2
++ 1
+𝑅3
++ ⋯
+(điện trở mắc song song)
+෍𝐼= 0
+෍𝑉= 0
+
+
+===== PAGE 59 =====
+Ôn tập Chương 6
+59
+Dụng cụđo điện:
+•
+Điện kếd'Arsonval: độlệch kim tỉlệthuận với cường độdòng trong cuộn dây. Đểđo dải dòng lớn hơn, trở
+sun (shunt resistor) được mắc thêm để một phần dòng qua nhánh → ampe kế.
+•
+Nếu cuộn và trởnối tiếp bổsung tuân theo định luật Ohm, thiết bịcó thểđược hiệu chuẩn đểđo hiệu
+điện thếhoặc điện áp →Thiết bịvôn kế(voltmeter).
+Aampe kếlý tưởng có trởrất nhỏ; vôn kếlý tưởng có điện trởrất lớn.
+Mạch R-C:
+•
+Tụ điện được nạp điện bởi nguồn (pin) nối tiếp với một điện trở → điện tích 
+tiến dần đến giá trị cuối cùng còn dòng điện tiến dần về mức 0 theo đường 
+tiệm cận hàm e mũ. 
+Sau một khoảng thời gian 𝜏= 𝑅𝐶, điện tích đạt 1/e giá trị cuối cùng của nó. 
+→ 𝜏 là hằng số thời gian hoặc thời gian hồi phục của mạch. 
+•
+Tụ điện phóng điện, điện tích tiến dần đến 0 còn dòng điện tiến dần giá trị cuối 
+cùng theo hàm e mũ. 
+→ Hằng số thời gian là như nhau đối với cả quá trình nạp và phóng điện. 
+𝑞= 𝐶ℰ1 −𝑒−𝑡/𝑅𝐶
+= 𝑄𝑓1 −𝑒−𝑡/𝑅𝐶
+𝑖= 𝑑𝑞
+𝑑𝑡= ℰ
+𝑅𝑒−𝑡/𝑅𝐶
+= 𝐼0𝑒−𝑡/𝑅𝐶
+𝑞= 𝑄0𝑒−𝑡/𝑅𝐶
+𝑖= 𝑑𝑞
+𝑑𝑡= −𝑄0
+𝑅𝐶𝑒−𝑡/𝑅𝐶
+= 𝐼0𝑒−𝑡/𝑅𝐶

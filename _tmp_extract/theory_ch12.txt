@@ -1,0 +1,961 @@
+
+
+===== PAGE 1 =====
+Chương 12. SÓNG ĐIỆN TỪ 
+Tuần 9
+VẬT LÝ ĐẠI CƯƠNG 2
+
+
+===== PAGE 2 =====
+2
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.1. Phương trình Maxwell và Sóng điện từ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+12.3. Sóng điện từ hình sin 
+12.4. Năng lượng và Động lượng trong Sóng điện từ 
+12.5. Sóng điện từ dừng 
+12.6. Bài tập ví dụ
+Tuần 9:
+Nội dung học phần
+
+
+===== PAGE 3 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+“Ánh sáng thực sự là gì?”
+Mục tiêu:
+✓Hiểu được sóng điện từ xuất phát từ các phương trình Maxwell.
+✓Mô tả được cấu trúc và tính chất của sóng điện từ phẳng.
+✓Viết được phương trình sóng điện từ hình sin, các đại lượng 𝑓, 𝜆, 𝑘, 𝜔.
+✓Tính năng lượng, cường độ, áp suất bức xạ của sóng điện từ.
+✓Hiểu khái niệm sóng điện từ dừng trong khoang cộng hưởng.
+3
+
+
+===== PAGE 4 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.1. Phương trình Maxwell và Sóng điện từ 
+A. Maxwell thống nhất điện & từ
+➢Trước Maxwell: điện học và từ học là hai lĩnh vực tách biệt.
+➢Maxwell đưa ra 4 phương trình (dạng khái niệm):
+1.
+Gauss cho điện trường: điện tích là nguồn của 𝐸.
+2.
+Gauss cho từ trường: không tồn tại đơn cực từ.
+3.
+Faraday: 
+𝜕𝐵
+𝜕𝑡 sinh ra 𝐸 xoáy.
+4.
+Ampère–Maxwell: dòng điện và
+𝜕𝐸
+𝜕𝑡 sinh ra 𝐵 xoáy.
+➢Ý tưởng then chốt: 𝐸 biến thiên →𝐵 và 𝐵 biến thiên →𝐸.
+4
+
+
+===== PAGE 5 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.1. Phương trình Maxwell và Sóng điện từ 
+B. Dạng vi phân của phương trình Maxwell (chân không)
+Trong vùng chân không, không có điện tích và dòng dẫn: 𝜌= 0, Ԧ𝐽= 0:
+Gauss cho điện trường
+∇⋅𝐸= 0
+Gauss cho từ trường
+∇⋅𝐵= 0
+Faraday
+∇× 𝐸= −𝜕𝐵
+𝜕𝑡
+Ampère–Maxwell
+∇× 𝐵= 𝜇0𝜀0
+𝜕𝐸
+𝜕𝑡
+5
+
+
+===== PAGE 6 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+tại đây
+12.1. Phương trình Maxwell và Sóng điện từ 
+C. Phương trình sóng cho 𝑬 
+Bước 1: Lấy toán tử xoáy của Faraday:
+∇× (∇× 𝐸) = −𝜕
+𝜕𝑡(∇× 𝐵)
+Bước 2: Thay từ Ampère–Maxwell:
+∇× (∇× 𝐸) = −𝜕
+𝜕𝑡𝜇0𝜀0
+𝜕𝐸
+𝜕𝑡
+= −𝜇0𝜀0
+𝜕2𝐸
+𝜕𝑡2
+Bước 3: Dùng đồng nhất thức vector (xem thêm tại đây):
+∇× (∇× 𝐸) = ∇(∇⋅𝐸) −∇2𝐸
+Trong chân không: ∇⋅𝐸= 0⇒
+−∇2𝐸= −𝜇0𝜀0
+𝜕2𝐸
+𝜕𝑡2
+hay
+𝜵𝟐𝑬= 𝝁𝟎𝜺𝟎
+𝝏𝟐𝑬
+𝛛𝒕𝟐
+Đây là phương trình sóng 3D với tốc độ
+𝑣=
+1
+𝜇0𝜀0
+6
+
+
+===== PAGE 7 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.1. Phương trình Maxwell và Sóng điện từ 
+D. Phương trình sóng cho 𝑩
+Tương tự, lấy xoáy của Ampère–Maxwell:
+∇× (∇× 𝐵) = 𝜇0𝜀0
+𝜕
+𝜕𝑡(∇× 𝐸)
+Thay Faraday, dùng ∇⋅𝐵= 0⇒
+∇2𝐵= 𝜇0𝜀0
+𝜕2𝐵
+𝜕𝑡2
+⇒ Cả𝐸 lẫn 𝐵 đều là nghiệm của phương trình sóng với cùng tốc độ 𝑣.
+Kết luận:
+𝑐≡𝑣=
+1
+𝜇0𝜀0
+7
+
+
+===== PAGE 8 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.1. Phương trình Maxwell và Sóng điện từ 
+E. Ý nghĩa vật lý của 𝒄=
+𝟏
+𝜺𝟎𝝁𝟎
+𝜀0: “khả năng cho phép điện” của chân không (độ “dễ nén” của trường E).
+𝜇0: “độ từ thẩm” của chân không (phản ứng với B).
+Tốc độ sóng hoàn toàn do tính chất chân không quyết định.
+Về số học:
+𝜇0 = 4𝜋× 10−7     H/m.
+𝜀0 ≈8,85 × 10−12     F/m.
+⇒ 𝑐≈2,998 × 108 m/s.
+Maxwell “nhìn” con số này, so với số đo tốc độ ánh sáng lúc đó ⇒ kết luận ánh sáng là sóng điện từ.
+8
+
+
+===== PAGE 9 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.1. Phương trình Maxwell và Sóng điện từ 
+F. Nguồn phát sóng: vì sao phải có gia tốc?
+➢
+Điện tích q chuyển động: vị trí là Ԧ𝑟(𝑡).
+➢
+Trường tại điểm quan sát phụ thuộc không chỉ vị trí hiện tại của q, mà là vị trí tại thời điểm trễ 𝑡𝑟𝑒𝑡= 𝑡−𝑅
+𝑐 .
+➢
+Khi q chuyển động thẳng đều, đường sức E “trượt” đều theo q, hình dạng không đổi ⇒ không sinh ra sóng lan ra vô 
+hạn.
+➢
+Khi q gia tốc: Đường sức bị “bẻ cong”, tạo vùng E, B biến thiên tách khỏi q ⇒ lan ra ngoài dạng sóng.
+➢
+Mối liên hệ với mạch LC: điện tích trên bản tụ dao động qua lại → dòng điện dao động trong cuộn dây → bức xạ sóng 
+radio.
+9
+
+
+===== PAGE 10 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.1. Phương trình Maxwell và Sóng điện từ 
+G. Phổ điện từ & c = λf 
+Giải thích công thức
+𝑐= 𝜆𝑓
+Một “đỉnh” sóng đi được quãng đường λ trong thời gian T = 1/f  ⇒ 𝜆/𝑇= 𝑐.
+Vì c cố định trong chân không, nên f và λ tỉ lệ nghịch.
+10
+
+
+===== PAGE 11 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+A. Mô hình sóng phẳng 1D
+Giả sử sóng phẳng truyền theo +x, các đại lượng không phụ thuộc y, z:
+𝐸(𝑥, 𝑡) = 𝐸𝑦(𝑥, 𝑡) ො𝑦
+𝐵(𝑥, 𝑡) = 𝐵𝑧(𝑥, 𝑡) Ƹ𝑧
+Khi đó phương trình Maxwell đơn giản thành phương trình một biến x, t.
+➢
+Gauss: 
+𝜕𝐸𝑦
+𝜕𝑦= 0 (tự động thỏa mãn).
+➢
+Faraday: chỉ còn
+(∇× 𝐸)𝑧= 𝜕𝐸𝑦
+𝜕𝑥= −𝜕𝐵𝑧
+𝜕𝑡
+➢Ampère–Maxwell:
+(∇× 𝐵)𝑦= −𝜕𝐵𝑧
+𝜕𝑥= 𝜇0𝜀0
+𝜕𝐸𝑦
+𝜕𝑡
+➢
+Từ đây sẽ thấy vừa E ⟂ B, vừa E, B ⟂ hướng truyền.
+11
+
+
+===== PAGE 12 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+B. Sóng là sóng ngang
+Hình dung một “hộp Gaussian” có hai mặt vuông góc với hướng truyền x:
+Trong sóng phẳng, E không có thành phần theo x ⇒𝐸⋅𝑑Ԧ𝐴 qua hai mặt “trái–phải” bằng 0 
+⇒ thỏa mãn: 
+∮𝐸⋅𝑑Ԧ𝐴= 0
+Nếu E có thành phần Eₓ ≠ 0, thông lượng qua hai mặt sẽ +/−EₓA ⇒ Gauss yêu cầu phải có 
+điện tích bên trong – mâu thuẫn với “chân không”.
+Lập luận tương tự cho B.
+⇒𝐸⊥𝑘, 𝐵⊥𝑘 (k: vectơ sóng).
+12
+
+
+===== PAGE 13 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+C. Từ Maxwell đến E = cB 
+Từ Faraday:
+𝜕𝐸𝑦
+𝜕𝑥= −𝜕𝐵𝑧
+𝜕𝑡
+Từ Ampère–Maxwell:
+−𝜕𝐵𝑧
+𝜕𝑥= 𝜇0𝜀0
+𝜕𝐸𝑦
+𝜕𝑡
+Xét nghiệm sóng phẳng dạng
+𝐸𝑦(𝑥, 𝑡) = 𝐸0cos(𝑘𝑥−𝜔𝑡), 𝐵𝑧(𝑥, 𝑡) = 𝐵0cos(𝑘𝑥−𝜔𝑡)
+Lấy đạo hàm:
+𝜕𝐸𝑦
+𝜕𝑥= −𝑘𝐸0sin(𝑘𝑥−𝜔𝑡), 𝜕𝐵𝑧
+𝜕𝑡= +𝜔𝐵0sin(𝑘𝑥−𝜔𝑡)
+Thay vào
+𝜕𝐸𝑦
+𝜕𝑥= −
+𝜕𝐵𝑧
+𝜕𝑡 :
+−𝑘𝐸0sin(𝑘𝑥−𝜔𝑡) = +𝜔𝐵0sin(𝑘𝑥−𝜔𝑡) ⇒𝑘𝐸0 = 𝜔𝐵0
+Biết 𝑣= 𝜔/𝑘= 𝑐⇒
+𝐸0 = 𝑐𝐵0
+13
+(1)
+(2)
+
+
+===== PAGE 14 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+D. Từ Maxwell đến 𝒄=
+𝟏
+𝝁𝟎𝜺𝟎
+Dùng (2) với nghiệm sóng:
+𝜕𝐵𝑧
+𝜕𝑥= −𝑘𝐵0sin(𝑘𝑥−𝜔𝑡);     
+𝜕𝐸𝑦
+𝜕𝑡= 𝜔𝐸0sin(𝑘𝑥−𝜔𝑡)
+Thay vào:
+−(−𝑘𝐵0sin(𝑘𝑥−𝜔𝑡)) = 𝜇0𝜀0(𝜔𝐸0sin(𝑘𝑥−𝜔𝑡)) ⇒𝑘𝐵0 = 𝜇0𝜀0𝜔𝐸0
+Dùng 𝐸0 = 𝑐𝐵0:
+𝑘𝐵0 = 𝜇0𝜀0𝜔𝑐𝐵0;     
+𝜔
+𝑘=
+1
+𝜇0𝜀0𝑐
+Nhưng 𝜔/𝑘= 𝑣= 𝑐⇒ 𝑐2 =
+1
+𝜇0𝜀0 ⇒𝑐=
+1
+𝜇0𝜀0
+14
+
+
+===== PAGE 15 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+E. Quy tắc bàn tay phải
+Vectơ sóng 𝑘 cùng hướng truyền.
+Vectơ E, B, k tuân theo:
+𝐸× 𝐵= 1
+𝜇0
+( Ԧ𝑆)     ∥𝑘
+Dùng bàn tay phải:
+15
+
+
+===== PAGE 16 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+F. Phân cực tuyến tính 
+Sóng phẳng truyền theo 𝑘; nếu 𝐸 luôn song song một trục cố định vuông góc 𝑘(ví dụ trục y), ta nói sóng phân 
+cực thẳng theo trục đó.
+Dạng tổng quát:
+𝐸= Ƹ𝑒𝐸0𝑐𝑜𝑠𝑘⋅Ԧ𝑟−𝜔𝑡+ 𝜙, Ƹ𝑒⊥𝑘
+Trong thực tế:
+➢Anten TV thu tốt nhất khi “hướng” phù hợp với phân cực sóng.
+➢Kính phân cực chỉ cho một hướng E đi qua.
+➢
+16
+
+
+===== PAGE 17 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+G. Ôn lại: phương trình sóng cơ học 
+Với sóng cơ truyền dọc trục x, li độ 𝑦(𝑥, 𝑡)của từng điểm phải thỏa phương trình sóng:
+𝜕2𝑦(𝑥, 𝑡)
+𝜕𝑥2
+= 1
+𝑣2
+𝜕2𝑦(𝑥, 𝑡)
+𝜕𝑡2
+Đây là điều kiện toán học để một nhiễu loạn lan truyền với tốc độ v.
+Ý tưởng: nếu ta chứng minh một thành phần của điện trường 𝐸𝑦(𝑥, 𝑡) thỏa phương trình sóng, thì điện trường 
+hành xử như một sóng với vận tốc xác định.
+17
+
+
+===== PAGE 18 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+H. Áp dụng Faraday: thiết lập hệ thức 
+Bước 1: chọn đường kín và mặt phẳng
+Lấy một hình chữ nhật nằm trong mặt phẳng xy, cao a, rộng Δ𝑥.
+Cạnh trái tại 𝑥, cạnh phải tại 𝑥+ Δ𝑥.
+Faraday (dạng tích phân trong chân không):
+∮𝐸⋅𝑑𝓁= −𝑑Φ𝐵
+𝑑𝑡
+18
+
+
+===== PAGE 19 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+H. Áp dụng Faraday: thiết lập hệ thức 
+Bước 2: tính vế trái – vòng tích phân của E
+Hai cạnh nằm trong vùng sóng có E song song y:
+tại 𝑥: −𝐸𝑦(𝑥, 𝑡)𝑎 (chiều ngược dấu do hướng quét ngược chiều kim đồng hồ).
+tại 𝑥+ Δ𝑥: 𝐸𝑦(𝑥+ Δ𝑥, 𝑡)𝑎.
+Hai cạnh còn lại song song x ⇒𝐸⊥𝑑𝓁⇒ không đóng góp.
+Do đó:
+∮𝐸⋅𝑑𝓁= −𝐸𝑦(𝑥, 𝑡)𝑎+ 𝐸𝑦(𝑥+ Δ𝑥, 𝑡)𝑎= 𝑎[𝐸𝑦(𝑥+ Δ𝑥, 𝑡) −𝐸𝑦(𝑥, 𝑡)]
+19
+
+
+===== PAGE 20 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+H. Áp dụng Faraday: thiết lập hệ thức 
+Bước 3: tính vế phải – tốc độ biến thiên thông lượng B
+Mặt chữ nhật có diện tích 𝐴= 𝑎Δ𝑥, giả sử Δ𝑥 đủ nhỏ để 𝐵𝑧 gần như đồng đều 
+trên mặt:
+Φ𝐵= 𝐵𝑧(𝑥, 𝑡) 𝐴= 𝐵𝑧(𝑥, 𝑡)𝑎Δ𝑥
+Lấy đạo hàm theo thời gian (dùng đạo hàm riêng vì 𝐵𝑧 phụ thuộc cả x, t):
+𝑑Φ𝐵
+𝑑𝑡= 𝜕𝐵𝑧(𝑥, 𝑡)
+𝜕𝑡
+𝑎Δ𝑥
+20
+
+
+===== PAGE 21 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+H. Áp dụng Faraday: thiết lập hệ thức 
+Bước 4: thay vào Faraday và lấy giới hạn
+𝑎[𝐸𝑦(𝑥+ Δ𝑥, 𝑡) −𝐸𝑦(𝑥, 𝑡)] = −𝜕𝐵𝑧
+𝜕𝑡𝑎Δ𝑥
+Chia cả hai vế cho 𝑎Δ𝑥:
+𝐸𝑦(𝑥+ Δ𝑥, 𝑡) −𝐸𝑦(𝑥, 𝑡)
+Δ𝑥
+= −𝜕𝐵𝑧(𝑥, 𝑡)
+𝜕𝑡
+Khi Δ𝑥→0, biểu thức vế trái → đạo hàm riêng theo x:
+𝛛𝑬𝒚(𝒙, 𝒕)
+𝝏𝒙
+= −𝛛𝑩𝒛(𝒙, 𝒕)
+𝝏𝒕
+Đây là phiên bản vi phân của Faraday cho sóng phẳng 1D.
+21
+
+
+===== PAGE 22 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+I. Áp dụng Ampère–Maxwell
+Giờ ta làm tương tự nhưng cho 𝐵.
+Bước 1: chọn đường kín mới
+Lấy hình chữ nhật nằm trong mặt xz, cao a (theo z), rộng Δ𝑥 (theo x).
+Áp dụng Ampère–Maxwell trong chân không:
+∮𝐵⋅𝑑𝓁= 𝜇0𝜀0
+𝑑Φ𝐸
+𝑑𝑡
+Vế trái:
+Hai cạnh trong vùng sóng có B song song z:
+tại 𝑥: +𝐵𝑧(𝑥, 𝑡)𝑎.
+tại 𝑥+ Δ𝑥: −𝐵𝑧(𝑥+ Δ𝑥, 𝑡)𝑎(do hướng ngược).
+Hai cạnh dọc x không góp phần.
+22
+
+
+===== PAGE 23 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+I. Áp dụng Ampère–Maxwell
+Nên:
+∮𝐵⋅𝑑𝓁= −𝐵𝑧(𝑥+ Δ𝑥, 𝑡)𝑎+ 𝐵𝑧(𝑥, 𝑡)𝑎
+Vế phải:
+Thông lượng E qua hình chữ nhật:
+Φ𝐸= 𝐸𝑦(𝑥, 𝑡)𝑎Δ𝑥
+Đạo hàm theo thời gian:
+𝑑Φ𝐸
+𝑑𝑡= 𝜕𝐸𝑦(𝑥, 𝑡)
+𝜕𝑡
+𝑎Δ𝑥
+23
+
+
+===== PAGE 24 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+I. Áp dụng Ampère–Maxwell
+Bước 2: thay vào Ampère–Maxwell
+−𝐵𝑧(𝑥+ Δ𝑥, 𝑡)𝑎+ 𝐵𝑧(𝑥, 𝑡)𝑎= 𝜇0𝜀0
+𝜕𝐸𝑦(𝑥, 𝑡)
+𝜕𝑡
+𝑎Δ𝑥
+Chia cho 𝑎Δ𝑥 và lấy giới hạn Δ𝑥→0:
+−𝐵𝑧(𝑥+ Δ𝑥, 𝑡) + 𝐵𝑧(𝑥, 𝑡)
+Δ𝑥
+= 𝜇0𝜀0
+𝜕𝐸𝑦
+𝜕𝑡
+−𝛛𝑩𝒛(𝒙, 𝒕)
+𝝏𝒙
+= 𝝁𝟎𝜺𝟎
+𝛛𝑬𝒚(𝒙, 𝒕)
+𝝏𝒕
+Đây là phiên bản 1D của Ampère–Maxwell cho sóng phẳng
+24
+
+
+===== PAGE 25 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+I. Phương trình sóng
+Ta có hai hệ thức:
+𝜕𝐸𝑦
+𝜕𝑥= −
+𝜕𝐵𝑧
+𝜕𝑡
+; 
+−
+𝜕𝐵𝑧
+𝜕𝑥= 𝜇0𝜀0
+𝜕𝐸𝑦
+𝜕𝑡
+Bước 1: Lấy
+𝜕
+𝜕𝑥 của 
+𝜕𝐸𝑦
+𝜕𝑥= −
+𝜕𝐵𝑧
+𝜕𝑡 :
+𝜕2𝐸𝑦
+𝜕𝑥2 = −𝜕
+𝜕𝑥(𝜕𝐵𝑧
+𝜕𝑡) = −𝜕2𝐵𝑧
+𝜕𝑥𝜕𝑡
+Bước 2: Lấy
+𝜕
+𝜕𝑡 của −
+𝜕𝐵𝑧
+𝜕𝑥= 𝜇0𝜀0
+𝜕𝐸𝑦
+𝜕𝑡 :
+−𝜕2𝐵𝑧
+𝜕𝑥𝜕𝑡= 𝜇0𝜀0
+𝜕2𝐸𝑦
+𝜕𝑡2
+25
+
+
+===== PAGE 26 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+I. Phương trình sóng
+Bước 3: Hai vế trái của hai phương trình trên giống nhau ⇒ ta kết hợp:
+𝜕2𝐸𝑦(𝑥, 𝑡)
+𝜕𝑥2
+= 𝜇0𝜀0
+𝜕2𝐸𝑦(𝑥, 𝑡)
+𝜕𝑡2
+Đây chính là phương trình sóng điện từ (1D) cho thành phần 𝐸𝑦 trong chân không.
+26
+
+
+===== PAGE 27 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.2. Sóng điện từ phẳng và Tốc độ ánh sáng
+I. Phương trình sóng
+So sánh với:
+𝜕2𝑦
+𝜕𝑥2 = 1
+𝑣2
+𝜕2𝑦
+𝜕𝑡2
+→ vai trò của 𝑦 được thay bởi 𝐸𝑦, còn
+1
+𝑣2
+𝜇0𝜀0
+nên
+𝑣=
+1
+𝜇0𝜀0
+= 𝑐
+Hoàn toàn trùng với biểu thức tốc độ ánh sáng đã tìm bằng cách khác.
+27
+
+
+===== PAGE 28 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.3. Sóng điện từ hình sin 
+A. Sóng hình sin 1D
+Với sóng truyền theo +x, phân cực theo y:
+𝐸𝑦(𝑥, 𝑡) = 𝐸0cos(𝑘𝑥−𝜔𝑡+ 𝜙𝐸)
+𝐵𝑧(𝑥, 𝑡) = 𝐵0cos(𝑘𝑥−𝜔𝑡+ 𝜙𝐵)
+Kết quả Maxwell: 𝜙𝐸= 𝜙𝐵 (cùng pha), 𝐸0 = 𝑐𝐵0 .Thường chọn 𝜙𝐸= 𝜙𝐵= 0.
+Các đại lượng:
+✓Biên độ: 𝐸0, 𝐵0.
+✓Bước sóng: 𝜆= 2𝜋/𝑘.
+✓Chu kỳ: 𝑇= 2𝜋/𝜔.
+✓Tần số: 𝑓= 1/𝑇.
+28
+
+
+===== PAGE 29 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.3. Sóng điện từ hình sin 
+A. Sóng hình sin 1D
+Với sóng truyền theo +x, phân cực theo y:
+𝐸𝑦(𝑥, 𝑡) = 𝐸0cos(𝑘𝑥−𝜔𝑡+ 𝜙𝐸)
+𝐵𝑧(𝑥, 𝑡) = 𝐵0cos(𝑘𝑥−𝜔𝑡+ 𝜙𝐵)
+29
+
+
+===== PAGE 30 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.3. Sóng điện từ hình sin 
+Ví dụ 12.1: Một laser khí CO2 phát ra một sóng điện từ hình sin truyền trong chân không theo chiều âm của 
+trục x. Bước sóng là 10,6 µm (trong vùng hồng ngoại) và vectơ điện trường E song song với trục z, với 𝐸max
+= 1,5 MV/m. Hãy viết các phương trình vectơ cho E và B như là hàm của thời gian và vị trí.
+30
+
+
+===== PAGE 31 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.3. Sóng điện từ hình sin 
+B. Sóng trong môi trường có ε, μ
+Thay 𝜀0, 𝜇0 bằng 𝜀, 𝜇.
+Phương trình sóng:
+∇2𝐸= 𝜀𝜇𝜕2𝐸
+𝜕𝑡2 ⇒𝑣=
+1
+𝜀𝜇
+Đặt 𝜀= 𝐾𝜀0,  𝜇= 𝐾𝑚𝜇0.
+𝑣=
+1
+𝐾𝐾𝑚
+1
+𝜀0𝜇0
+=
+𝑐
+𝐾𝐾𝑚
+Chiết suất:
+𝑛≡𝑐
+𝑣=
+𝐾𝐾𝑚≈
+𝐾(𝐾𝑚≈1)
+31
+
+
+===== PAGE 32 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.3. Sóng điện từ hình sin 
+Ví dụ 12.2: 
+(a) Vào một buổi tối ghé thăm cửa hàng trang sức, bạn cầm một viên kim cương giơ lên dưới ánh sáng của đèn 
+đường hơi natri. Hơi natri nóng phát ra ánh sáng vàng với tần số 5,09 × 1014 Hz. Hãy tìm bước sóng trong 
+chân không và vận tốc sóng cũng như bước sóng trong kim cương, với 𝐾= 5,84 và 𝐾𝑚= 1,00 tại tần số 
+này.
+(b) Một sóng vô tuyến 90,0 MHz (trong băng tần FM) truyền từ chân không vào một vật liệu ferrite cách điện 
+(một vật liệu sắt từ được dùng trong cáp máy tính để triệt nhiễu vô tuyến). Hãy tìm bước sóng trong chân 
+không và vận tốc sóng cũng như bước sóng trong ferrite, với 𝜅= 10,0 và 𝜅𝑚= 1000 tại tần số này.
+32
+
+
+===== PAGE 33 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.4. Năng lượng và Động lượng trong Sóng điện từ 
+A. Năng lượng riêng của E và B
+Mật độ năng lượng (trong một đơn vị thể tích) của điện trường:
+𝑢𝐸= 1
+2 𝜀0𝐸2
+Từ trường:
+𝑢𝐵= 1
+2𝜇0
+𝐵2
+Tổng:
+𝑢= 𝑢𝐸+ 𝑢𝐵
+Trong sóng điện từ: 𝐸= 𝑐𝐵⇒
+𝑢𝐸= 1
+2 𝜀0𝐸2, 𝑢𝐵= 1
+2𝜇0
+(𝐸
+𝑐)2= 1
+2 𝜀0𝐸2
+⇒
+𝑢= 𝜀0𝐸2 = 𝐵2
+𝜇0
+, 𝑢𝐸= 𝑢𝐵= 𝑢
+2
+33
+
+
+===== PAGE 34 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.4. Năng lượng và Động lượng trong Sóng điện từ 
+B. Vectơ Poynting 
+Xét sóng phẳng, diện tích A vuông góc với hướng truyền, trong thời gian dt:
+Thể tích mà sóng “lấp đầy” là 𝑑𝑉= 𝐴𝑐𝑑𝑡.
+Năng lượng chứa trong đó: 𝑑𝑈= 𝑢𝑑𝑉= 𝑢𝐴𝑐𝑑𝑡.
+Công suất qua diện tích A:
+𝑑𝑈
+𝑑𝑡= 𝑢𝐴𝑐⇒1
+𝐴
+𝑑𝑈
+𝑑𝑡= 𝑢𝑐
+Đặt vectơ Poynting Ԧ𝑆≡1
+𝐴
+𝑑𝑈
+𝑑𝑡= 𝑢𝑐.
+Với 𝑢= 𝜀0𝐸2: 𝑆= 𝜀0𝑐𝐸2 = 𝐸2
+𝜇0𝑐
+Dạng vectơ tổng quát thỏa mãn Ԧ𝑆= 𝐸𝐵
+𝜇0 và hướng theo 𝑘: 𝑺= 𝟏
+𝝁𝟎𝑬× 𝑩
+34
+
+
+===== PAGE 35 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.4. Năng lượng và Động lượng trong Sóng điện từ 
+C. Cường độ trung bình của sóng hình sin 
+Với
+𝐸= ො𝑦𝐸0 cos 𝑘𝑥−𝜔𝑡,
+𝐵= Ƹ𝑧𝐵0cos(𝑘𝑥−𝜔𝑡)
+ta có:
+Ԧ𝑆= 1
+𝜇0
+𝐸𝐵sin 𝜃= 1
+𝜇0
+𝐸𝐵
+vì 𝜃= 90∘.
+Thay 𝐵= 𝐸
+𝑐: 𝑆= 1
+𝜇0 𝐸𝐸
+𝑐= 𝐸2
+𝜇0𝑐
+→ phụ thuộc cos2(𝑘𝑥−𝜔𝑡).
+Giá trị trung bình theo thời gian: ⟨cos2⟩= 1
+2
+⇒𝑰= ⟨𝑺⟩= 𝟏
+𝟐𝜺𝟎𝒄𝑬𝟎
+𝟐= 𝟏
+𝟐
+𝒄
+𝝁𝟎𝑩𝟎
+𝟐
+35
+
+
+===== PAGE 36 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.4. Năng lượng và Động lượng trong Sóng điện từ 
+Ví dụ 12.3: 
+Xét một sóng điện từkhông hình sin với 𝐸= 100 V/m = 100 N/C. Hãy tìm giá trị của 𝐵, mật độ năng lượng 𝑢, và 
+tốc độ truyền năng lượng trên một đơn vị diện tích 𝑆.
+1. Tìm 𝐵
+Trong sóng điện từ trong chân không: 𝐸= 𝑐𝐵⇒𝐵= 𝐸
+𝑐=
+100
+3,00×108 ≈3,33 × 10−7 T
+2. Mật độ năng lượng 𝑢: 
+𝑢= 𝑢𝐸+ 𝑢𝐵= 𝜀0𝐸2 = 𝐵2
+𝜇0
+= 8,85 × 10−12 × (100)2 = 8,85 × 10−8J/m3
+Với 𝜀0 = 8,85 × 10−12 F/m:
+3. Tốc độ truyền năng lượng trên một đơn vị diện tích 𝑆 (vectơ Poynting)
+Độ lớn: 𝑆= 𝑢𝑐= 8,85 × 10−8 × 3,00 × 108 ≈2,66 × 101W/m2 ≈26,6W/m2
+36
+
+
+===== PAGE 37 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.4. Năng lượng và Động lượng trong Sóng điện từ 
+Ví dụ 12.4:  Một đài phát thanh trên bề mặt Trái Đất phát ra một sóng hình sin với tổng công suất trung bình 
+50 kW. Giả sử rằng máy phát bức xạ đều theo mọi hướng phía trên mặt đất (điều này khó xảy ra trong thực 
+tế), hãy tìm các biên độ điện trường và từ trường Emax và Bmax được vệ tinh ở cách anten 100 km phát hiện.
+37
+
+
+===== PAGE 38 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.4. Năng lượng và Động lượng trong Sóng điện từ 
+Ví dụ 12.4:  Một đài phát thanh trên bề mặt Trái Đất phát ra một sóng hình sin với tổng công suất trung bình 
+50 kW. Giả sử rằng máy phát bức xạ đều theo mọi hướng phía trên mặt đất (điều này khó xảy ra trong thực 
+tế), hãy tìm các biên độ điện trường và từ trường Emax và Bmax được vệ tinh ở cách anten 100 km phát hiện.
+38
+
+
+===== PAGE 39 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.4. Năng lượng và Động lượng trong Sóng điện từ 
+D. Động lượng & áp suất bức xạ 
+Sóng mang năng lượng U đi với c ⇒ “tương đương” với một lượng động lượng p sao cho công suất lực = tốc độ 
+truyền năng lượng. Kết quả của phân tích động lực học điện từ trường cho kết quả:
+𝑝= 𝑈
+𝑐
+Dòng năng lượng qua diện tích A trong thời gian Δt:
+𝑈= 𝐼𝐴Δ𝑡
+Nếu hấp thụ hoàn toàn, động lượng do sóng truyền cho vật hấp thụ là:
+𝑝= 𝑈
+𝑐= 𝐼𝐴Δ𝑡
+𝑐
+39
+
+
+===== PAGE 40 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.4. Năng lượng và Động lượng trong Sóng điện từ 
+D. Động lượng & áp suất bức xạ 
+⇒ lực trung bình:
+𝐹= 𝑝
+Δ𝑡= 𝐼𝐴
+𝑐
+⇒ áp suất:
+𝑝rad = 𝐹
+𝐴= 𝐼
+𝑐 (hấp thụ)
+Nếu gương phản xạ hoàn toàn: động lượng đổi hướng ⇒ hiệu ứng gấp đôi:
+𝑝rad = 2𝐼
+𝑐
+40
+
+
+===== PAGE 41 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.4. Năng lượng và Động lượng trong Sóng điện từ
+Ví dụ 12.5: Một vệtinh quay quanh Trái Đất được trang bịcác tấm thu năng lượng mặt trời với tổng diện tích
+4,0 m². Nếu bức xạMặt Trời vuông góc với các tấm pin và được hấp thụhoàn toàn, hãy tìm công suất trung
+bình của bức xạMặt Trời được hấp thụvà lực áp suất bức xạtrung bình.
+41
+
+
+===== PAGE 42 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.4. Năng lượng và Động lượng trong Sóng điện từ
+Ví dụ 12.5: Một vệtinh quay quanh Trái Đất được trang bịcác tấm thu năng lượng mặt trời với tổng diện tích
+4,0 m². Nếu bức xạMặt Trời vuông góc với các tấm pin và được hấp thụhoàn toàn, hãy tìm công suất trung
+bình của bức xạMặt Trời được hấp thụvà lực áp suất bức xạtrung bình.
+42
+
+
+===== PAGE 43 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.5. Sóng điện từdừng
+A. Tạo sóng dừng từ hai sóng ngược chiều
+Hai sóng phẳng:
+𝐸1 = ො𝑦𝐸0cos(𝑘𝑥−𝜔𝑡), 𝐸2 = ො𝑦𝐸0cos(𝑘𝑥+ 𝜔𝑡)
+Cộng:
+𝐸= 𝐸1 + 𝐸2 = ො𝑦2𝐸0cos𝑘𝑥cos𝜔𝑡
+Phụ thuộc x qua cos𝑘𝑥→ biên độ không đồng đều.
+Phụ thuộc t qua cos𝜔𝑡→ mọi điểm dao động cùng tần số.
+Nút E: cos𝑘𝑥= 0 ⇒𝑘𝑥=
+2𝑚+1 𝜋
+2
+⇒𝑥=
+2𝑚+1 𝜆
+4
+.
+Bụng E: cos𝑘𝑥= 1 ⇒𝑘𝑥= 𝑚𝜋⇒𝑥=
+𝑚𝜆
+2 .
+Tương tự cho B nhưng lệch pha không gian
+𝜆
+4.
+Lưu ý: trong trường hợp sóng dừng, năng lượng được trao đổi qua lại giữa điện trường và từ trường. 
+43
+
+
+===== PAGE 44 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.5. Sóng điện từdừng
+A. Điều kiện biên trong khoang kim loại
+Xét hai bản dẫn song song tại x = 0 và x = L, với sóng dừng:
+Điều kiện trên bề mặt kim loại lý tưởng:
+Thành phần tiếp tuyến của E = 0 ⇒ 𝐸𝑦(0, 𝑡) = 𝐸𝑦(𝐿, 𝑡) = 0.
+Với 𝐸𝑦(𝑥, 𝑡) = 2𝐸0cos𝑘𝑥cos𝜔𝑡:
+Tại x = 0: cos(0) = 1 ≠0⇒ buộc cos𝜔𝑡= 0 với mọi t ⇒ vô lý.
+Do đó dạng thích hợp thường dùng:
+𝐸𝑦(𝑥, 𝑡) = 𝐸0sin𝑘𝑥sin𝜔𝑡
+cho phép nút tại x = 0, L.
+Điều kiện:
+𝐸𝑦(0, 𝑡) = 0,  𝐸𝑦(𝐿, 𝑡) = 0 ⇒sin(𝑘𝐿) = 0 ⇒𝑘𝐿= 𝑛𝜋
+⇒𝜆𝑛= 2𝐿
+𝑛,
+𝑓𝑛= 𝑛𝑐
+2𝐿
+44
+
+
+===== PAGE 45 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.5. Sóng điện từdừng
+A. Liên hệ với sóng trên dây & khoang cộng hưởng 
+➢Công thức 𝜆𝑛=
+2𝐿
+𝑛 giống hệt dây rung hai đầu cố định.
+➢Trong thực tế:
+✓
+Lò vi sóng: khoang thép – sóng dừng vi ba (f ~ 2,45 GHz).
+✓
+Khoang cộng hưởng RF trong máy gia tốc hạt.
+✓
+Khoang laser: sóng dừng ánh sáng giữa hai gương, chỉ mode thỏa λₙ được khuếch đại mạnh.
+45
+
+
+===== PAGE 46 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.5. Sóng điện từdừng
+Ví dụ 12.6: Sóng điện từdừng được thiết lập trong một khoang có hai vách song song, dẫn điện rất tốt, cách
+nhau 1,50 cm.
+a)
+Hãy tính bước sóng dài nhất 𝜆 và tần sốthấp nhất 𝑓 của các sóng dừng này.
+b)
+Đối với một sóng dừng có bước sóng này, trong khoang thì tại đâu 𝐸 có độlớn cực đại? Tại đâu 𝐸 bằng
+không? Tại đâu 𝐵 có độlớn cực đại? Tại đâu 𝐵 bằng không?
+46
+
+
+===== PAGE 47 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.5. Sóng điện từdừng
+Ví dụ 12.6: 
+(a) Bước sóng dài nhất và tần số thấp nhất
+Khoang có vách dẫn điện song song, cách nhau
+𝑑= 1,50 cm = 1,50 × 10−2 m.
+Với hai vách dẫn điện lý tưởng, cường độ điện trường tiếp tuyến tại vách phải bằng 0 → ta có nút (node) của E tại 
+mỗi vách.
+Sóng dừng đơn giản nhất (mode cơ bản) có: Nút tại 𝑥= 0 và 𝑥= 𝑑,
+Tức là nửa bước sóng nằm giữa hai vách:
+𝜆max
+2
+= 𝑑⇒𝜆max = 2𝑑= 2 × 1,50 × 10−2 = 3,00 × 10−2 m = 3,00 cm
+Tần số tương ứng: : 𝑓min =
+𝑐
+𝜆max =
+3,00×108
+3,00×10−2 = 1,00 × 1010 Hz
+47
+
+
+===== PAGE 48 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.5. Sóng điện từdừng
+Ví dụ 12.6: 
+(b) Vị trí nút / bụng của E và B cho mode này
+Với mode cơ bản, dạng sóng dừng (bỏ qua hệ số thời gian) dọc theo trục vuông góc vách có thể viết:
+Điện trường: 𝐸(𝑥) ∝sin
+𝜋𝑥
+𝑑
+Từ trường: 𝐵(𝑥) ∝cos
+𝜋𝑥
+𝑑
+Điện trường E:
+𝐸= 0 (nút)  khi sin
+𝜋𝑥
+𝑑
+= 0 ⇒𝑥= 0,       𝑑 → tại hai vách dẫn điện.
+𝐸 cực đại (bụng) khi: sin
+𝜋𝑥
+𝑑
+= ±1 ⇒𝑥=
+𝑑
+2 → giữa khoang, chính giữa hai vách.
+48
+
+
+===== PAGE 49 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+12.5. Sóng điện từdừng
+Ví dụ 12.6: 
+(b) Vị trí nút / bụng của E và B cho mode này
+Từ trường B:
+𝐵= 0 (nút) khi: cos
+𝜋𝑥
+𝑑
+= 0 ⇒𝑥=
+𝑑
+2  → tại giữa khoang.
+𝐵cực đại (bụng) khi
+cos 𝜋𝑥
+𝑑
+= ±1 ⇒𝑥= 0,       𝑑
+→ tại hai vách dẫn điện.
+49
+
+
+===== PAGE 50 =====
+CHƯƠNG 12. SÓNG ĐIỆN TỪ 
+Tóm tắt chương 
+Phương trình sóng điện từ trong chân không:
+∇2𝐸= 𝜇0𝜀0
+𝜕2𝐸
+𝜕𝑡2 ,
+ ∇2
+𝐵= 𝜇0𝜀0
+𝜕2𝐵
+𝜕𝑡2
+Tốc độ: 𝑐=
+1
+𝜇0𝜀0.
+Sóng phẳng hình sin:
+𝐸= Ƹ𝑒𝐸0cos 𝑘⋅Ԧ𝑟−𝜔𝑡,
+𝐵= 𝑘× Ƹ𝑒
+𝜔
+𝐸0cos(𝑘⋅Ԧ𝑟−𝜔𝑡)
+với 𝐸0 = 𝑐𝐵0,      𝑐=
+𝜔
+𝑘.
+Năng lượng & cường độ:
+𝑢= 𝜀0𝐸2 = 𝐵2
+𝜇0
+,
+Ԧ𝑆= 1
+𝜇0
+𝐸× 𝐵,
+𝐼= ⟨𝑆⟩= 1
+2 𝜀0𝑐𝐸0
+2
+Áp suất bức xạ:
+𝑝= 𝐼
+𝑐     hấp thụ,
+𝑝= 2𝐼
+𝑐      (phản xạ)
+Sóng dừng: λₙ = 2L/n, 𝑓𝑛= 𝑛𝑐/(2𝐿).
+50

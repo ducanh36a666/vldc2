@@ -1,0 +1,1157 @@
+
+
+===== PAGE 1 =====
+Chương 13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+Chương 14. GIAO THOA
+Tuần 11
+VẬT LÝ ĐẠI CƯƠNG 2
+
+
+===== PAGE 2 =====
+2
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.1. Bản chất của ánh sáng 
+13.2. Phản xạ và khúc xạ 
+13.3. Phản xạ toàn phần 
+13.4. Tán sắc 
+13.5. Phân cực 
+13.6. Tán xạ ánh sáng 
+13.7. Nguyên lý Huygens 
+13.8. Bài tập ví dụ
+Tuần 11:
+Nội dung học phần
+
+
+===== PAGE 3 =====
+3
+14.  GIAO THOA
+14.1. Giao thoa và Nguồn kết hợp 
+14.2. Giao thoa hai nguồn ánh sáng
+14.3. Cường độ trong các vân giao thoa 
+14.4. Giao thoa trong bản mỏng
+14.5. Giao thoa kế Michelson
+14.6. Bài tập ví dụ
+Tuần 11:
+Nội dung học phần
+
+
+===== PAGE 4 =====
+4
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+
+
+===== PAGE 5 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.1. Bản chất của ánh sáng 
+Các hiện tượng trung tâm: tia sáng, mặt sóng, phản xạ, khúc xạ, phản xạ toàn phần, tán sắc, phân cực, tán xạ, 
+nguyên lý Huygens.
+➢Vì sao kim cương lấp lánh mạnh?
+➢Vì sao thấy nhiều màu?
+Ánh sáng có “hai thuộc tính”:
+➢Tính sóng: giải thích cho các hiện tượng giao thoa, nhiễu xạ, phân cực…
+➢Tính hạt (photon): giải thích cho các hiện tượng phát xạ–hấp thụ năng lượng, hiệu ứng quang điện…
+Hai mô tả không mâu thuẫn, dùng tùy bài toán
+5
+
+
+===== PAGE 6 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.1. Bản chất của ánh sáng 
+❖ Ánh sáng là sóng điện từ (EM wave)
+❖ Sóng điện từ gồm:
+➢ Điện trường E dao động
+➢ Từ trường B dao động
+❖E ⟂B ⟂phương truyền sóng
+❖Tốc độ trong chân không:
+➢𝑐≈3,00 × 108 m/s
+6
+
+
+===== PAGE 7 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.1. Bản chất của ánh sáng 
+Nguồn sáng & ví dụ minh họa
+• Vật nóng phát bức xạ điện từ:
+Nhiệt độ càng cao →phổ càng dịch về phía bước sóng 
+ngắn hơn →có thể quan sát thấy phát sáng.
+• Laser:
+• Chùm AS gần đơn sắc, định hướng tốt, cường độ cao.
+• Ứng dụng: y học (phẫu thuật/điều trị mắt), kỹ thuật 
+đo.
+7
+
+
+===== PAGE 8 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.1. Bản chất của ánh sáng 
+• Mặt sóng (wavefront) và tia sáng (ray).
+• Mặt sóng: tập hợp các điểm dao động cùng pha
+Ví dụ: các “vòng” sóng nước lan ra từ điểm thả sỏi.
+• Tia sáng: đường chỉ hướng truyền năng lượng 
+(dùng trong quang hình).
+• Trong môi trường đồng nhất: Tia ⟂mặt sóng
+• Ý nghĩa: Dùng tia giúp giải nhanh bài toán phản 
+xạ/khúc xạ.
+8
+Mặt sóng (màu xanh) và các tia sóng (màu tím)
+
+
+===== PAGE 9 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.1. Bản chất của ánh sáng 
+Ví dụ: mặt sóng cầu & tia
+• Nguồn điểm →mặt sóng cầu (trong 
+mặt phẳng cắt là các vòng tròn).
+• Các tia đi theo hướng bán kính, tỏa ra.
+• Khi ra xa nguồn:
+Bán kính lớn → mặt sóng “gần phẳng” →
+chùm tia “gần song song”.
+9
+Mặt sóng (màu xanh) và các tia sóng (màu tím)
+
+
+===== PAGE 10 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.2. Phản xạ và khúc xạ 
+Hiện tượng: vừa phản xạ vừa truyền 
+qua.
+❑ Ở mặt phân cách (ví dụ kính cửa sổ):
+• Một phần ánh sáng phản xạ
+→thấy ảnh phản chiếu.
+• Một phần truyền qua
+→thấy vật phía sau.
+❑ Đây là hình minh họa 2 định luật:
+• Phản xạ.
+• Khúc xạ.
+10
+
+
+===== PAGE 11 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.2. Phản xạ và khúc xạ 
+Hai kiểu phản xạ: gương và khuếch tán.
+❑ Phản xạ gương (specular): Mặt nhẵn →tia phản xạ có hướng rõ →tạo ảnh gương.
+❑ Phản xạ khuếch tán (diffuse):
+• Mặt nhám →tia phản xạ tản nhiều hướng.
+• Nhưng vẫn tuân theo định luật phản xạ ở mức “vi mô”.
+Chiết suất (index of refraction)
+❑Định nghĩa:
+• 𝑐 :tốc độ ánh sáng trong chân không.
+• 𝑣: tốc độ ánh sáng trong môi trường.
+❑Ý nghĩa: 𝑛 càng lớn →ánh sáng đi càng chậm.
+❑Giá trị điển hình:
+11
+𝑛= 𝑐
+𝑣
+Không khí ~ 1,00.
+Nước ~ 1,33.
+Thủy tinh thường ~ 1,5.
+Kim cương ~ 2,4 (rất lớn).
+
+
+===== PAGE 12 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.2. Phản xạ và khúc xạ 
+Định luật phản xạ
+❑Tia tới, tia phản xạ và pháp tuyến nằm trong 
+cùng một mặt phẳng.
+❑Góc phản xạ bằng góc tới (đo với pháp tuyến):
+𝜃𝑟= 𝜃𝑖
+❑Chú ý quan trọng:
+Góc luôn đo với pháp tuyến, không đo với mặt gương.
+12
+
+
+===== PAGE 13 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.2. Phản xạ và khúc xạ 
+Định luật khúc xạ (Snell)
+❑Khi tia truyền từ môi trường 1 sang môi trường 2:
+𝑛1 sin 𝜃1 = 𝑛2 sin 𝜃2
+❑Quy tắc hướng bẻ:
+• Nếu 𝑛2 > 𝑛1 →𝜃2 < 𝜃1: bẻ về phía pháp tuyến.
+• Nếu 𝑛2 < 𝑛1 →𝜃2 > 𝜃1: bẻ ra xa pháp tuyến.
+❑Trường hợp tới vuông góc:
+• 𝜃1 = 0 ⇒𝜃2 = 0 (không đổi hướng).
+13
+
+
+===== PAGE 14 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.2. Phản xạ và khúc xạ 
+Khúc xạ và bước sóng trong môi trường
+❑Khi đi qua mặt phân cách:
+• Tần số 𝑓 không đổi
+❑Vì 𝑣 thay đổi nên bước sóng 𝜆 thay đổi:
+𝜆= 𝜆0
+𝑛
+• 𝜆0 : bước sóng trong chân không/không khí (xấp xỉ).
+❑Hệ quả:
+• Trong môi trường có 𝑛 lớn, 𝜆 ngắn hơn.
+14
+
+
+===== PAGE 15 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.2. Phản xạ và khúc xạ 
+Ví dụ 33.1: Bài toán: nước 𝑛𝑎= 1,33 sang thủy tinh
+𝑛𝑏= 1,52 , góc tới 𝜃𝑎= 60,0∘ . Tìm 𝜃𝑟 và 𝜃𝑏.
+• Theo định luật phản xạ:
+𝜃𝑟= 𝜃𝑎= 60,0∘
+Khúc xạ (Snell)
+𝑛𝑎sin 𝜃𝑎= 𝑛𝑏sin 𝜃𝑏⇒sin 𝜃𝑏= 𝑛𝑎
+𝑛𝑏
+sin 𝜃𝑎
+Nhận xét
+𝑛𝑏> 𝑛𝑎 nên 𝜃𝑏< 𝜃𝑎 (đúng quy tắc bẻ về pháp tuyến).
+15
+
+
+===== PAGE 16 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.2. Phản xạ và khúc xạ 
+Ví dụ 33.2: Dữ kiện: ánh sáng laser He–Ne có 𝜆0 = 633 nm trong không khí, nhưng trong thủy dịch (aqueous humor) có 𝜆= 474 nm. 
+Tính 𝑛, 𝑣, 𝑓.
+Tìm chiết suất
+• Vì 𝑓 không đổi nên 𝜆∝𝑣, và:
+𝑛= 𝜆0
+𝜆= 633
+474 ≈1,34
+Tốc độ ánh sáng trong mắt:
+𝑣= 𝑐
+𝑛= 3,00 × 108
+1,34
+≈2,25 × 108 m/s
+Tần số
+𝑓= 𝑣
+𝜆= 2,25 × 108
+474 × 10−9 ≈4,74 × 1014 Hz
+Nhận xét: 𝑓không đổi, còn 𝑣 và 𝜆 giảm khi vào môi trường có 𝑛> 1
+16
+
+
+===== PAGE 17 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.2. Phản xạ và khúc xạ 
+Ví dụ 33.3: một tia nằm trong mặt phẳng 𝑥𝑦, phản xạ lần lượt trên 2 gương vuông góc nhau.
+❑
+Cách nhìn bằng thành phần vận tốc/hướng tia:
+• Phản xạ trên gương thẳng làm đảo dấu thành phần vận tốc vuông góc mặt gương.
+• Thành phần song song mặt gương giữ nguyên.
+❑
+Với 2 gương vuông góc:
+• Lần 1 đảo dấu trục 𝑦.
+• Lần 2 đảo dấu trục 𝑥.
+❑
+Kết quả cuối:
+• Cả 𝑣𝑥và 𝑣𝑦đều đổi dấu →tia đi ra ngược hướng ban đầu (quay 180°).
+❑
+Ứng dụng:
+• “Corner reflector” trong đèn phản quang xe đạp/ô tô.
+17
+
+
+===== PAGE 18 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.3. Phản xạ toàn phần 
+Điều kiện để có phản xạ toàn phần:
+❑Chỉ xảy ra khi ánh sáng truyền:
+• Từ môi trường chiết suất lớn sang 
+chiết suất nhỏ: 𝑛1 > 𝑛2
+❑Khi tăng góc tới:
+• Góc khúc xạ tăng dần và tiến tới 90∘.
+❑Tại một góc đặc biệt gọi là góc tới hạn:
+• Tia khúc xạ đi dọc mặt phân cách.
+❑Nếu góc tới lớn hơn góc tới hạn:
+• Không còn tia khúc xạ.
+• Toàn bộ ánh sáng bị phản xạ→phản xạ toàn phần.
+18
+
+
+===== PAGE 19 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.3. Phản xạ toàn phần 
+Công thức góc tới hạn & ví dụ số
+• Từ Định luật Snell, khi 𝜃2 = 90∘(tức sin 𝜃2 = 1):
+𝑛1 sin 𝜃𝑐= 𝑛2 ⇒sin 𝜃𝑐= 𝑛2
+𝑛1
+𝑛1 > 𝑛2
+Ví dụ: thủy tinh 𝑛1 = 1,52 sang không khí 𝑛2 = 1,00:
+sin 𝜃𝑐= 1,00
+1,52 = 0,658 ⇒𝜃𝑐≈41,1∘
+Kết luận: Tia trong thủy tinh tới mặt thủy tinh–không khí với 
+𝜃≥41,1∘→phản xạ toàn phần.
+19
+
+
+===== PAGE 20 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.3. Phản xạ toàn phần 
+Ứng dụng: lăng kính 45–45–90 và Porro 
+prism
+❑Vì 𝜃𝑐 (thủy tinh–không khí) < 45°:
+• Lăng kính 45–45–90 có thể dùng như “gương phản xạ 
+100%” nhờ phản xạ toàn phần.
+❑Porro prisms trong ống nhòm:
+• Bẻ hướng tia nhiều lần.
+• Tăng chiều dài quang học, đảo ảnh phù hợp.
+• Bền hơn gương phủ kim loại (không bị xỉn lớp phủ).
+20
+
+
+===== PAGE 21 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.3. Phản xạ toàn phần 
+Ứng dụng: sợi quang (fiber optics) & nội soi
+• Cấu trúc cơ bản:
+• Lõi (core) có 𝑛 lớn hơn.
+• Vỏ (cladding) có 𝑛 nhỏ hơn.
+• Tia trong lõi gặp biên lõi–vỏ ở góc lớn 
+→phản xạ toàn phần (TIR) liên tiếp.
+• Lợi ích:
+• Dẫn ánh sáng đi xa, uốn cong được.
+• Truyền dữ liệu tốc độ cao, nội soi y học.
+21
+
+
+===== PAGE 22 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.3. Phản xạ toàn phần 
+Vì sao periscope “hỏng” khi dính nước?
+❑Nếu bề mặt lăng kính bị phủ nước:
+• Môi trường ngoài không còn là không khí (𝑛≈1) mà gần 𝑛≈1,33
+❑Khi 𝑛2 tăng:
+• 𝜃𝑐= arcsin(𝑛2/𝑛1) tăng
+❑Do đó:
+• Những tia trước đây đủ điều kiện TIR có thể không còn TIR.
+• Ánh sáng bị rò ra ngoài →hình ảnh tối/mất.
+22
+
+
+===== PAGE 23 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.4. Tán sắc 
+Vì sao lăng kính tách màu?
+• Tán sắc: chiết suất 𝑛 phụ thuộc 
+bước sóng 𝜆.
+• Thông thường:
+• Ánh sáng tím (λ ngắn) có 𝑛 lớn hơn 
+→lệch nhiều hơn.
+• Ánh sáng đỏ(λ dài) có 𝑛 nhỏ hơn 
+→lệch ít hơn.
+• Ánh sáng trắng là hỗn hợp nhiều λ
+→đi qua lăng kính →tách thành 
+phổ màu.
+23
+
+
+===== PAGE 24 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.4. Tán sắc 
+Cầu vồng: khúc xạ + phản xạ + tán sắc
+❑Trong mỗi giọt mưa:
+• Khúc xạ khi ánh sáng đi vào giọt.
+• Phản xạbên trong giọt.
+• Khúc xạ khi ánh sáng đi ra.
+• Tán sắc làm tách màu.
+❑Cầu vồng chính:
+• 1 lần phản xạ trong.
+❑Cầu vồng phụ:
+• 2 lần phản xạ trong →mờ hơn, thứ tự màu đảo
+24
+
+
+===== PAGE 25 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.5. Phân cực 
+Phân cực là gì?
+❑
+Ánh sáng là sóng ngang →có thể xác định “hướng dao động”.
+❑
+Phân cực tuyến tính:
+• Vectơ điện trường E dao động theo một phương cố định.
+❑
+Ánh sáng từ đèn thường:
+• Không phân cực (hướng E thay đổi ngẫu nhiên theo thời gian).
+25
+
+
+===== PAGE 26 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.5. Phân cực 
+Kính phân cực (Polaroid) làm gì?
+• Kính phân cực có trục truyền
+(transmission axis)
+• Chỉ cho thành phần 𝐸 song song 
+trục truyền đi qua
+• Thành phần vuông góc bị hấp 
+thụ/triệt mạnh
+• Hệ quả quan trọng:
+Ánh sáng không phân cực qua 1 
+polarizer →cường độ giảm còn một 
+nửa:
+𝐼1 = 𝐼0
+2
+26
+
+
+===== PAGE 27 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.5. Phân cực 
+Định luật Malus (2 kính phân cực)
+• Khi ánh sáng đã phân cực tuyến tính chiếu 
+lên kính phân cực thứ 2 (analyzer):
+𝐼= 𝐼max cos2 𝜙
+• 𝜙 :góc giữa hướng phân cực tới và trục analyzer
+• Các trường hợp:
+• 𝜙= 0∘ :𝐼= 𝐼max (sáng nhất)
+• 𝜙= 90∘ :𝐼≈0 (tối gần như hoàn toàn)
+27
+
+
+===== PAGE 28 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.5. Phân cực 
+Ví dụ 33.5: Bài toán: ánh sáng tới không phân cực cường độ 𝐼0 .Hai kính phân cực lệch nhau 30∘ .Tìm 𝐼1 sau kính 1 và 𝐼2 
+sau kính 2.
+Qua kính 1: Ánh sáng không phân cực:
+𝐼1 = 𝐼0
+2
+Qua kính 2 (Malus): Kính 2 lệch 30∘so với kính 1, nên:
+𝐼2 = 𝐼1 cos2 30∘
+cos 30∘=
+3/2 ⇒
+cos2 30∘= 3/4
+𝐼2 = 𝐼0
+2 ⋅3
+4 = 3
+8 𝐼0
+• Kết luận: Sau 2 kính: chỉ còn 37,5% cường độ ban đầu
+28
+
+
+===== PAGE 29 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.5. Phân cực 
+Phân cực do phản xạ (góc Brewster)
+❑
+Khi ánh sáng phản xạ trên mặt phân cách: Tia phản xạ có thể phân cực một phần
+❑
+Tồn tại góc Brewster 𝜃𝑝: + Tia phản xạ phân cực hoàn toàn
+ 
+ 
+ 
++ Tia phản xạ vuông góc tia khúc xạ
+❑
+Công thức Brewster:
+29
+tan 𝜃𝑝= 𝑛2
+𝑛1
+
+
+===== PAGE 30 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.5. Phân cực 
+Ví dụ 33.6: Ánh sáng Mặt Trời phản xạ trên bề mặt nhẵn của một hồ bơi.
+(a) Với góc phản xạbằng bao nhiêu thì ánh sáng phản xạ bị phân cực hoàn toàn?
+(b) Góc khúc xạtương ứng là bao nhiêu?
+(c) Vào ban đêm, một đèn pha đặt dưới nước được bật trong hồ. Hãy lặp lại các phần (a) và (b) cho các tia sáng từ đèn pha 
+đi từ dưới lên và đập vào mặt nước từ phía dưới.
+Giải:
+Dùng định luật Brewster (góc Brewster): ánh sáng phản xạ phân cực hoàn toàn khi
+tan 𝜃𝐵= 𝑛2
+𝑛1
+và khi đó tia khúc xạ vuông góc với tia phản xạ nên
+𝜃𝐵+ 𝜃𝑡= 90∘.
+Lấy chiết suất gần đúng: 𝑛kk ≈1,00; 𝑛nước ≈1,33.
+30
+
+
+===== PAGE 31 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.5. Phân cực 
+Ví dụ 33.6: 
+Trường hợp ban ngày: tia từ không khí →nước
+(a) Góc phản xạ để ánh sáng phản xạ phân cực hoàn toàn
+Ở Brewster: 𝜃𝑖= 𝜃𝑟= 𝜃𝐵.
+tan 𝜃𝐵= 𝑛nước
+𝑛kk
+= 1,33
+1,00 = 1,33
+Vậy góc phản xạ: 𝜃𝑟≈53,1∘ (đo so với pháp tuyến).
+(b) Góc khúc xạ tương ứng
+𝜃𝑡= 90∘−𝜃𝐵≈90∘−53,1∘= 36,9∘
+Vậy 𝜃𝑡≈36,9∘.
+31
+
+
+===== PAGE 32 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.5. Phân cực 
+Ví dụ 33.6: 
+(c) Ban đêm: tia từ nước →không khí (đèn dưới nước chiếu lên)
+Lúc này 𝑛1 = 𝑛nước = 1,33; 𝑛2 = 𝑛kk = 1,00.
+a) Góc phản xạ để phân cực hoàn toàn (đo trong nước)
+tan 𝜃𝐵
+′ = 𝑛kk
+𝑛nước
+= 1,00
+1,33 = 0,752
+Nên góc phản xạ (bằng góc tới): 𝜃𝑟≈36,9∘ (trong nước, so với pháp 
+tuyến).
+(b) Góc khúc xạ tương ứng (ra không khí)
+𝜃𝑡
+′ = 90∘−𝜃𝐵
+′ ≈90∘−36,9∘= 53,1∘
+Vậy 𝜃𝑡≈53,1∘ (trong không khí).
+Góc tới 36,9∘nhỏ hơn góc tới hạn, nên không bị phản xạ toàn phần.
+32
+
+
+===== PAGE 33 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.5. Phân cực 
+Phân cực tròn và elip 
+• Nếu 𝐸𝑥 và 𝐸𝑦 vuông góc và lệch pha:
+• Tạo phân cực elip
+• Trường hợp đặc biệt:
+• Biên độ bằng nhau + lệch pha 90∘ → phân 
+cực tròn
+• Ứng dụng:
+• Rạp phim 3D (tách ảnh cho hai mắt)
+• Quang học hiện đại, truyền thông quang
+33
+
+
+===== PAGE 34 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.6. Tán xạ ánh sáng 
+Tán xạ Rayleigh và bầu trời xanh
+❑Phân tử không khí tán xạ ánh sáng:
+• Mạnh hơn với bước sóng ngắn
+❑Định tính quan trọng:
+• Cường độ tán xạ ∝1/𝜆4
+❑Hệ quả:
+• Ánh sáng xanh/tím (λ ngắn) bị tán 
+xạ mạnh →bầu trời nhìn xanh
+• Mặt trời lúc hoàng hôn đi qua lớp 
+khí quyển dày: thành phần xanh bị 
+tán xạ mất nhiều →còn đỏ/cam
+34
+
+
+===== PAGE 35 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.6. Tán xạ ánh sáng 
+Vì sao mây trắng?
+• Mây gồm giọt nước/ti thể băng kích thước lớn hơn nhiều so với phân tử khí
+• Tán xạ xảy ra với nhiều bước sóng gần như “đều nhau”
+• Do đó ánh sáng ra khỏi mây là hỗn hợp nhiều màu →trắng
+35
+
+
+===== PAGE 36 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.7. Nguyên lý Huygens 
+Nguyên lý Huygens 
+❖ Mỗi điểm trên một mặt sóng tại thời 
+điểm hiện tại được coi như một nguồn 
+sóng thứ cấp
+• Sau thời gian 𝑡: Mỗi sóng thứ cấp lan ra 
+một đoạn 𝑣𝑡
+• Mặt sóng mới là bao ngoài
+(envelope) của các sóng thứ cấp
+36
+
+
+===== PAGE 37 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.7. Nguyên lý Huygens 
+Dùng Huygens suy ra định luật phản xạ
+• Dựng hình học mặt sóng tới và mặt sóng 
+phản xạ:
+• Các tam giác hình học trong dựng hình 
+cho thấy hai góc bằng nhau
+• Kết quả rút ra:
+𝜃𝑟= 𝜃𝑖
+• Ý nghĩa:
+• Định luật phản xạ không chỉ là “thực 
+nghiệm”, mà phù hợp với mô hình sóng
+37
+
+
+===== PAGE 38 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.7. Nguyên lý Huygens 
+Dùng Huygens suy ra định luật khúc xạ 
+• Trong hai môi trường: tốc độ sóng khác nhau 
+𝑣1, 𝑣2
+• Dựng bao mặt sóng mới →thu được hệ thức:
+sin 𝜃1
+sin 𝜃2
+= 𝑣1
+𝑣2
+• Vì 𝑛= 𝑐/𝑣 nên:
+𝑛1 sin 𝜃1 = 𝑛2 sin 𝜃2
+• Kết luận:
+• Định luật Snell là hệ quả tự nhiên của việc 
+“sóng đi chậm/nhanh khác nhau”
+38
+
+
+===== PAGE 39 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+13.7. Nguyên lý Huygens 
+Mirage (ảo ảnh): Huygens “hoạt động” trong không khí phân lớp
+• Gần mặt đất nóng: không khí loãng hơn →𝑛 nhỏ hơn →ánh sáng đi nhanh hơn
+• Vì 𝑣 thay đổi theo độ cao:
+• các sóng thứ cấp (wavelet) có bán kính khác nhau →mặt sóng bị “nghiêng”
+• tia sáng bị “cong”
+• Mắt nhận tia cong và kéo thẳng đường ngắm →thấy ảnh ảo như có nước
+39
+
+
+===== PAGE 40 =====
+13. BẢN CHẤT VÀ SỰ TRUYỀN ÁNH SÁNG 
+Tóm tắt công thức trọng tâm
+• Chiết suất: 
+𝑛=
+𝑐
+𝑣
+• Phản xạ: 
+𝜃𝑟= 𝜃𝑖
+• Khúc xạ (Snell): 𝑛1 sin 𝜃1 = 𝑛2 sin 𝜃2
+• Bước sóng trong môi trường: 𝜆=
+𝜆0
+𝑛
+• Góc tới hạn: 
+sin 𝜃𝑐=
+𝑛2
+𝑛1
+𝑛1 > 𝑛2
+• Malus:  
+𝐼= 𝐼max cos2 𝜙
+• Brewster: 
+tan 𝜃𝑝=
+𝑛2
+𝑛1
+40
+
+
+===== PAGE 41 =====
+41
+14.  GIAO THOA
+
+
+===== PAGE 42 =====
+14.  GIAO THOA
+14.1. Giao thoa và Nguồn kết hợp 
+➢Vân màu trên lớp dầu/nước (giao thoa 
+màng mỏng).
+➢Ý tưởng: chồng chất sóng →có nơi tăng 
+cường, có nơi triệt tiêu.
+➢Vì sao quan trọng: giải thích nhiều hiện 
+tượng quang học (màu màng xà phòng, 
+phủ chống phản xạ, giao thoa kế đo dịch 
+chuyển cực nhỏ…).
+42
+
+
+===== PAGE 43 =====
+14.  GIAO THOA
+14.1. Giao thoa và Nguồn kết hợp 
+Nguyên lý chồng chất (Principle of superposition)
+• Tại mọi điểm và mọi thời điểm, li độ tổng bằng tổng li độ của từng sóng thành phần (cộng 
+đại số).
+• Giao thoa chỉ “bộc lộ rõ” khi các sóng có quan hệ pha ổn định (kết hợp).
+43
+
+
+===== PAGE 44 =====
+14.  GIAO THOA
+14.1. Giao thoa và Nguồn kết hợp 
+“Interference in Two or Three Dimensions” 
+• Sóng lan trong không gian 2D/3D tạo các mặt sóng (wavefronts).
+• Khi hai hệ mặt sóng chồng nhau →hình giao thoa là “bản đồ” cực 
+đại/cực tiểu trong không gian.
+Lưu ý: năng lượng không biến mất, chỉ phân bố lại (chỗ sáng hơn –
+chỗ tối hơn).
+• Các vòng tròn đồng tâm: cùng pha (crest–crest, trough–trough).
+• Khoảng cách giữa hai crest liên tiếp trên một bán kính = bước sóng 𝜆.
+44
+
+
+===== PAGE 45 =====
+14.  GIAO THOA
+14.1. Giao thoa và Nguồn kết hợp 
+“Constructive and Destructive Interference” 
+➢Hai nguồn 𝑆1, 𝑆2 kết hợp: cùng tần số, độ lệch pha 
+ổn định.
+➢Tại điểm 𝑃: hai sóng đi quãng 𝑟1 và 𝑟2 →quyết định 
+hiệu đường đi
+Δ𝑟= 𝑟2 −𝑟1
+➢Ý tưởng:
+❖nếu đến cùng pha →cộng biên độ (sáng/lớn)
+❖nếu đến ngược pha →triệt tiêu (tối/nhỏ)
+45
+
+
+===== PAGE 46 =====
+14.  GIAO THOA
+14.1. Giao thoa và Nguồn kết hợp 
+❑ Điều kiện tăng cường (constructive)
+•
+Tại 𝑃, nếu 𝑟2 −𝑟1 đúng bằng bội số nguyên của 𝜆:
+Δ𝑟= 𝑟2 −𝑟1 = 𝑚𝜆 (𝑚= 0, ±1, ±2, … )
+•
+Diễn giải pha:
+o Δ𝑟= 0→cùng pha     
+o Δ𝑟= 𝜆→vẫn cùng pha (lệch 1 chu kỳ)
+❑ Điều kiện triệt tiêu (destructive)
+•
+Khi hiệu đường đi bằng nửa nguyên lần bước sóng:
+𝑟2 −𝑟1 =
+𝑚+ 1
+2 𝜆
+•
+Diễn giải pha: Δ𝑟=
+𝜆
+2 ⇒ lệch pha 𝜋→crest gặp trough →biên độ giảm 
+mạnh (có thể về 0 nếu biên độ hai sóng bằng nhau).
+46
+
+
+===== PAGE 47 =====
+14.  GIAO THOA
+14.1. Giao thoa và Nguồn kết hợp 
+Antinodal curves & Nodal curves (bản đồ giao thoa)
+• Các đường đỏ (hoặc vùng cực đại) là antinodal curves: 
+Δ𝑟= 𝑚𝜆
+• Các đường giữa là nodal curves: 
+Δ𝑟=
+𝑚+ 1
+2 𝜆
+• Trên trục đối xứng qua trung điểm 𝑆1𝑆2 :
+𝑟1 = 𝑟2 ⇒Δ𝑟= 0 ⇒cực đại trung tâm.
+47
+
+
+===== PAGE 48 =====
+14.  GIAO THOA
+14.2. Giao thoa hai nguồn ánh sáng
+Vì sao cần nguồn kết hợp trong giao thoa hai nguồn ánh 
+sáng?
+➢Ánh sáng thường (đèn) có pha thay đổi ngẫu nhiên →giao thoa 
+“tự mất”.
+➢Cần tạo hai nguồn kết hợp (thực tế: chia một chùm sáng thành 
+hai nhánh) →Young’s experiment.
+48
+
+
+===== PAGE 49 =====
+14.  GIAO THOA
+14.2. Giao thoa hai nguồn ánh sáng
+Bố trí thí nghiệm Young 
+➢ Khe 𝑆0 (hoặc nguồn hẹp) tạo chùm tới 
+“đồng bộ”.
+➢ Hai khe 𝑆1, 𝑆2 hoạt động như hai nguồn 
+kết hợp.
+➢ Màn quan sát có các vân sáng/tối xen kẽ.
+49
+
+
+===== PAGE 50 =====
+14.  GIAO THOA
+14.2. Giao thoa hai nguồn ánh sáng
+Giao thoa từ hai khe:
+• Vùng sáng: nơi Δ𝑟  là bội 𝜆.
+• Vùng tối: nơi Δ𝑟 là 𝑚+
+1
+2 𝜆.
+• Điều kiện quan sát rõ: màn đủ xa để các tia 
+tới gần song song (giả thiết góc nhỏ).
+50
+
+
+===== PAGE 51 =====
+14.  GIAO THOA
+14.2. Giao thoa hai nguồn ánh sáng
+Xấp xỉ hình học để có Δ𝑟≈𝑑sin 𝜃
+• Từ hình học tam giác:
+• 𝑑: khoảng cách hai khe
+• 𝜃: góc lệch của điểm P so với trục trung tâm
+• Khi màn xa (𝑅≫𝑑) → hai tia gần song song 
+→ Δ𝑟= 𝑟2 −𝑟1 ≈𝑑sin 𝜃
+• Đây là “chốt” để chuyển từ điều kiện Δ𝑟 sang 
+điều kiện theo góc.
+51
+
+
+===== PAGE 52 =====
+14.  GIAO THOA
+14.2. Giao thoa hai nguồn ánh sáng
+❑Điều kiện vân sáng 
+• Tăng cường: 𝑑sin 𝜃= 𝑚𝜆 (𝑚= 0, ±1, ±2, … )
+• Ý nghĩa bậc vân:  
+ 𝑚= 0: vân trung tâm
+ 
+ 
+ 
+ 𝑚= ±1: vân sáng bậc 1, …
+❑Điều kiện vân tối 
+• Triệt tiêu:
+𝑑sin 𝜃=
+𝑚+ 1
+2 𝜆
+• Nhận xét : giữa hai vân sáng liên tiếp luôn có một vân tối.
+52
+
+
+===== PAGE 53 =====
+14.  GIAO THOA
+14.2. Giao thoa hai nguồn ánh sáng
+Từ góc sang vị trí trên màn: 𝑦𝑚=
+𝑚𝜆𝑅
+𝑑
+• Với góc nhỏ: tan 𝜃≈sin 𝜃≈
+𝑦
+𝑅
+• Thế vào 𝑑sin 𝜃= 𝑚𝜆:
+𝑦𝑚≈𝑚𝜆𝑅
+𝑑
+• Khoảng vân:
+Δ𝑦= 𝑦𝑚+1 −𝑦𝑚= 𝜆𝑅
+𝑑
+53
+
+
+===== PAGE 54 =====
+14.  GIAO THOA
+14.2. Giao thoa hai nguồn ánh sáng
+Ví dụ 35.1: Hình 35.7 mô tả một thí nghiệm giao thoa hai khe, trong đó khoảng cách giữa hai khe là 0,200 mm và màn 
+quan sát cách hai khe 1,00 m. Vân sáng bậc m = 3 trong hình nằm cách vân trung tâm 9,49 mm. Hãy tìm bước sóng của 
+ánh sáng.
+54
+
+
+===== PAGE 55 =====
+14.  GIAO THOA
+14.2. Giao thoa hai nguồn ánh sáng
+Ví dụ 35.2: Người ta thường muốn phát phần lớn năng lượng từ một máy phát vô tuyến theo một số hướng nhất định thay vì 
+đều theo mọi hướng. Vì vậy, người ta hay dùng cặp anten hoặc dãy anten để tạo ra mẫu bức xạnhư mong muốn. Ví dụ, 
+hãy xét hai anten thẳng đứng giống hệt nhau cách nhau 400 m, hoạt động ở tần số 1500 kHz = 1,5 × 10⁶ Hz (gần phía 
+trên của băng phát thanh AM) và dao động cùng pha. Ở các khoảng cách lớn hơn rất nhiều so với 400 m, cường độ sóng 
+do hai anten tạo ra lớn nhất theo những hướng nào?
+55
+
+
+===== PAGE 56 =====
+14.  GIAO THOA
+14.3. Cường độ trong các vân giao thoa 
+❑Phasor diagram
+• Hai vector biên độ điện trường 𝐸1, 𝐸2 cùng độ lớn 𝐸, lệch nhau góc pha 𝜙.
+• Tổng 𝐸𝑃= 𝐸1 + 𝐸2 là đường chéo hình bình hành.
+• Từ hình học: độ lớn 𝐸𝑃 liên hệ 𝐜𝐨𝐬(
+𝝓
+𝟐).
+❑Kết quả biên độ tổng 
+• Từ phasor: 𝐸𝑃= 2𝐸cos
+𝜙
+2
+• Bình phương: 𝐸𝑃
+2 = 4𝐸2 cos2
+𝜙
+2
+• Ý nghĩa: biên độ phụ thuộc mạnh vào 𝜙; 
+𝜙= 0 ⇒𝐸𝑃= 2𝐸
+56
+
+
+===== PAGE 57 =====
+14.  GIAO THOA
+14.3. Cường độ trong các vân giao thoa 
+❑Cường độ theo lệch pha 
+• Cường độ tỉ lệ bình phương biên độ: 𝐼∝𝐸𝑃
+2
+• Suy ra: 𝐼= 𝐼0 cos2
+𝜙
+2
+• Trong đó 𝐼0 là cường độ cực đại (khi 𝜙= 0).
+❑Liên hệ 𝜙 với hiệu đường đi
+• Pha tăng theo quãng đường: 𝜙=
+2𝜋
+𝜆Δ𝑟
+• Với 2 nguồn: 𝜙=
+2𝜋
+𝜆
+𝑟2 −𝑟1
+• Nếu trong môi trường chiết suất 𝑛: 𝜆=
+𝜆0
+𝑛, 𝑘= 𝑛𝑘0
+57
+
+
+===== PAGE 58 =====
+14.  GIAO THOA
+14.3. Cường độ trong các vân giao thoa 
+❑Công thức 𝐼𝜃 và 𝐼𝑦 cho thí nghiệm Young
+• Với Δ𝑟≈𝑑sin 𝜃: 𝐼𝜃= 𝐼0 cos2
+𝜋𝑑sin 𝜃
+𝜆
+• Với góc nhỏ sin 𝜃≈
+𝑦
+𝑅: 𝐼𝑦= 𝐼0 cos2
+𝜋𝑑𝑦
+𝜆𝑅
+58
+❑Đồ thị phân bố cường độ theo vị trí
+• Các đỉnh cực đại tại 𝑦= ±𝑚
+𝜆𝑅
+𝑑.
+• Tại tâm 𝑦= 0: 𝐼= 𝐼0.
+• Các cực tiểu tại 𝑦= ± 𝑚+
+1
+2
+𝜆𝑅
+𝑑.
+
+
+===== PAGE 59 =====
+14.  GIAO THOA
+14.3. Cường độ trong các vân giao thoa 
+Ví dụ 35.3: Giả sử hai anten vô tuyến giống hệt nhau trong Hình 35.8 được dịch lại gần nhau sao cho khoảng cách giữa chúng 
+chỉ còn 10,0 m, và tần số phát sóng được tăng lên f = 60,0 MHz.
+Tại một điểm cách 700 m tính từ điểm chính giữa hai anten, theo hướng = 0 (xem Hình 35.8), cường độ thu được là
+𝐼0 = 0,020 W
+m2 .
+Ở cùng khoảng cách 700 m, hãy tìm:
+(a) Cường độ theo hướng = 4,0° là bao nhiêu?
+(b) Hướng (gần = 0) mà tại đó cường độ bằng 
+𝐼0
+2 là bao nhiêu?
+(c) Những hướng nào mà tại đó cường độ bằng 0 (triệt tiêu hoàn toàn)?
+59
+
+
+===== PAGE 60 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+❑ Vì sao màng mỏng tạo màu?
+• Hai tia phản xạ từ mặt trên và mặt dưới của màng.
+• Hai tia này có thể giao thoa nếu vẫn còn kết hợp (màng rất mỏng).
+❑ Giao thoa trong màng mỏng
+• Tia 1: phản xạ ở mặt trên (khí–màng).
+• Tia 2: khúc xạ vào màng, phản xạ ở mặt dưới (màng–khí), rồi đi ra.
+• Độ lệch pha phụ thuộc:
+o hiệu đường đi trong màng (xấp xỉ 2𝑡 với tới vuông góc)
+o đảo pha khi phản xạ.
+60
+
+
+===== PAGE 61 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+Hai tia phản xạ có thể cùng pha hoặc ngược pha
+• Hình cho thấy: nếu crest gặp crest →tăng cường; crest gặp trough 
+→triệt tiêu.
+• Đây là “phiên bản quang học” của giao thoa 2 nguồn, nhưng phải 
+cộng thêm quy tắc đảo pha.
+61
+
+
+===== PAGE 62 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+Quy tắc đảo pha khi phản xạ 
+• Phản xạ từ môi trường chiết suất nhỏ →lớn: sóng phản xạ đảo pha 𝜋 (lệch nửa chu kỳ).
+• Phản xạ từ môi trường lớn →nhỏ: không đảo pha.
+62
+
+
+===== PAGE 63 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+❑ Điều kiện giao thoa trong màng mỏng: bước sóng trong màng
+• Trong màng chiết suất 𝑛: 𝜆=
+𝜆0
+𝑛
+• Với tới gần vuông góc: hiệu đường đi xấp xỉ 2𝑡 (đi xuống rồi lên).
+❑ Trường hợp A: không có “đảo pha tương đối”: 
+• Áp dụng khi
+o hoặc cả hai tia phản xạ cùng đảo pha,
+o hoặc cùng không đảo pha
+⇒“không có” lệch pha thêm do phản xạ.
+• Khi đó (phản xạ):
+o Tăng cường: 2𝑡= 𝑚𝜆
+o Triệt tiêu: 2𝑡= 𝑚+
+1
+2 𝜆
+63
+
+
+===== PAGE 64 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+Trường hợp B: có đúng 1 lần đảo pha 𝜋
+Áp dụng khi chỉ một tia bị đảo pha khi phản xạ ⇒điều 
+kiện bị “đảo ngược”: (phản xạ)
+• Tăng cường: 
+2𝑡=
+𝑚+ 1
+2 𝜆
+• Triệt tiêu:
+2𝑡= 𝑚𝜆
+64
+
+
+===== PAGE 65 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+Thin film vs Thick film (màng mỏng và màng dày)
+• Thin film: hai tia phản xạ có thể còn kết hợp → vân 
+rõ.
+• Thick film: nhiều bề dày khác nhau + mất kết hợp → 
+trung bình hóa → không thấy vân ổn định.
+65
+
+
+===== PAGE 66 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+Ví dụ 35.4: Giả sử hai tấm kính trong Hình 35.12 là hai lam kính hiển vi dài 10,0 cm. 
+Một đầu, tiếp xúc nhau; đầu kia, được đệm cách nhau bởi một mảnh giấy dày 0,0200 mm.
+Hỏi: khoảng cách giữa các vân giao thoa quan sát được bằng ánh sáng phản xạlà bao 
+nhiêu? Vân ngay tại đường tiếp xúc là sáng hay tối?
+Giả sử dùng ánh sáng đơn sắc có bước sóng trong không khí 𝜆= 𝜆0 = 500 nm.
+66
+Giải
+Xem xét sự giao thoa giữa ánh sáng phản xạ từ bề mặt trên và bề mặt dưới của nêm không khí giữa các lam kính. điều kiện để giao 
+thoa triệt tiêu (vân tối) là: 2𝑡= 𝑚𝜆0
+𝑚= 0,1,2, …
+Từ các tam giác đồng dạng → độ dày t của nêm không khí tại mỗi điểm tỷ lệ thuận với khoảng cách x từ đường tiếp xúc:
+𝑡
+𝑥=
+ℎ
+𝑙
+Ta thu được:
+2𝑥ℎ
+𝑙
+= 𝑚𝜆0 →𝑥= 𝑚𝑙𝜆0
+2ℎ= 𝑚0,100 m
+500 × 10−9 m
+2
+0,0200 × 10−3 m
+= 𝑚× 1,25 mm
+
+
+===== PAGE 67 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+Ví dụ 35.5: Giả sử các tấm kính trong Ví dụ 35.4 có chiết suất 𝑛= 1,52 và khoảng không giữa hai tấm 
+không phải là không khí nữa mà được đổ đầy nước có chiết suất 𝑛= 1,332. Khi đó điều gì sẽ xảy ra?
+67
+
+
+===== PAGE 68 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+Ví dụ 35.6: Giả sử tấm trên trong hai tấm của Ví dụ 35.4 là nhựa có chiết suất 𝑛= 1,40, lớp nêm
+(khoảng giữa hai tấm) được đổ đầy mỡ silicone có chiết suất 𝑛= 1,50, và tấm dưới là thủy tinh 
+flint đặc có chiết suất 𝑛= 1,60. Khi đó điều gì sẽ xảy ra?
+68
+
+
+===== PAGE 69 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+❑ Vân tròn Newton (Newton’s Rings) 
+• Cấu hình: thấu kính lồi đặt trên kính phẳng → tạo màng mỏng có 𝑡𝑟 tăng theo bán 
+kính.
+• Quan sát vân tròn đồng tâm: Vân tròn Newton. 
+(a) Sơ đồ tia & hình học lớp không khí mỏng.
+(b) Ảnh thực nghiệm các vòng tròn đồng tâm (một vùng tối ở giữa tuỳ điều kiện đảo pha).
+Ứng dụng: kiểm tra độ phẳng bề mặt/đo bán kính cong.
+69
+
+
+===== PAGE 70 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+Lớp phủ chống phản xạ và tăng phản xạ (Nonreflective and Reflective Coatings)
+• Ý tưởng: dùng giao thoa màng mỏng để chống phản xạ(anti-reflection) hoặc tăng phản xạ(reflective).
+• Điều khiển bằng:
+• chiết suất lớp phủ
+• bề dày lớp phủ
+• bước sóng thiết kế 𝜆0
+70
+
+
+===== PAGE 71 =====
+14.  GIAO THOA
+14.4. Giao thoa trong bản mỏng
+Ví dụ 35.7: Một vật liệu phủ chống phản xạ thường dùng cho thấu kính là magie florua (MgF2), có chiết suất 𝑛
+= 1,38. Lớp phủ chống phản xạ nên có bề dày bao nhiêu đối với ánh sáng có bước sóng 550 nm, nếu lớp phủ 
+được phủ lên kính có chiết suất 𝑛= 1,52?
+Giải
+Độ dày phải bằng một phần tư bước sóng của ánh sáng này bên trong lớp phủ.
+Bước sóng trong không khí là 𝜆0 = 550 nm, vì vậy bước sóng của nó trong lớp phủMgF2 là:
+𝜆= 𝜆0/𝑛 = 550 nm /1,38 = 400 nm
+Độ dày lớp phủ phải bằng một phần tư giá trị này, hay 𝜆/4 = 100 nm.
+71
+
+
+===== PAGE 72 =====
+14.  GIAO THOA
+14.5. Giao thoa kế Michelson
+Giao thoa kế Michelson dùng để làm gì?
+• Dụng cụ cực nhạy để đo:
+• bước sóng ánh sáng
+• dịch chuyển cực nhỏ
+• thay đổi chiết suất/chiều dài quang học
+72
+
+
+===== PAGE 73 =====
+14.  GIAO THOA
+14.5. Giao thoa kế Michelson
+❑Cấu tạo của giao thoa kế Michelson 
+• Bộ phân chùm: chia chùm tới thành 2 chùm vuông góc.
+• Gương di động M1 và cố định M2 )phản xạ và đảo chiều chùm ánh 
+sáng).
+• Phiến bù: bù đường đi trong kính để 2 nhánh tương đương.
+→ Hai chùm quay lại chồng nhau →tạo vân giao thoa.
+❑Cách hoạt động: vì sao dịch gương làm “vân chạy”?
+•
+Khi gương di chuyển một đoạn 𝑦, chùm tia đổi độ dài quang học 2𝑦.
+•
+Mỗi khi hiệu đường đi tăng thêm 𝜆→ mẫu vân dịch đi 1 bậc.
+❑ Công thức đo 𝜆:
+•
+Nếu quan sát được 𝑚 vân “đi qua” khi dịch gương 𝑦:
+2𝑦= 𝑚𝜆⇒𝑦= 𝑚𝜆
+2
+•
+Suy ra: 𝜆=
+2𝑦
+𝑚
+73
+
+
+===== PAGE 74 =====
+14.  GIAO THOA
+14.5. Giao thoa kế Michelson
+Thí nghiệm Michelson–Morley 
+• Dùng giao thoa kế Michelson để so sánh thời gian truyền theo 
+hai phương vuông góc nhằm phát hiện ra “gió ê-te” (aether).
+• “Gió ê-te” là một khái niệm cổ điển vào thế kỷ 19 cho rằng ánh 
+sáng truyền trong môi trường “ê-te” đứng yên và khi Trái Đất 
+chuyển động qua ê-te thì phải tồn tại “gió ê-te”. Từ khái niệm 
+này, người ta dự đoán sự dịch vân rõ ràng khi quay thiết bị 90° 
+nếu ê-te tồn tại.
+• Kết quả kinh điển: dịch vân quan sát rất nhỏ ~0, điều này hoàn 
+toàn trái ngược với dự đoán cổ điển.
+• Ý nghĩa lịch sử:
+✓Bác bỏ ê-te.
+✓Gợi ý tính bất biến của tốc độ ánh sáng.
+✓Đặt nền tảng cho thuyết tương đối hẹp.
+74
