@@ -32,6 +32,7 @@
     selectedProblemGroup: 'all',
     selectedExam: 'exam2',
     selectedCramPlan: 'p24',
+    cramTab: 'plans',
     glossaryCat: 'all',
     fcDeck: 'all',
     fcOnlyUnknown: false,
@@ -265,6 +266,10 @@
               <h2>Lộ trình 12 buổi chi tiết</h2>
               <p class="muted small">Đánh dấu từng việc hoàn thành — tự động lưu vào trình duyệt.</p>
             </div>
+            <div class="row">
+              <button type="button" class="btn btn--sm btn--ghost" id="expandAllSessions">Mở tất cả</button>
+              <button type="button" class="btn btn--sm btn--ghost" id="collapseAllSessions">Thu gọn</button>
+            </div>
           </div>
           <div class="roadmap">
             ${rm.sessions.map((s, idx) => {
@@ -468,6 +473,10 @@
   }
 
   function renderTheoryDetail(t) {
+    const topics = DATA.theory?.topics || [];
+    const idx = topics.findIndex(x => x.id === t.id);
+    const prev = idx > 0 ? topics[idx - 1] : null;
+    const next = idx >= 0 && idx < topics.length - 1 ? topics[idx + 1] : null;
     const done = !!state.theoryDone[t.id];
     const prioClass = t.priority === 'veryhigh' ? 'badge--veryhigh' : t.priority === 'high' ? 'badge--high' : 'badge--mid';
     return `
@@ -534,6 +543,11 @@
             </div>
           </div>
         ` : ''}
+
+        <div class="theory-pager">
+          ${prev ? `<button type="button" class="btn btn--sm btn--ghost" data-select-theory="${prev.id}">← ${prev.num}. ${esc(prev.title)}</button>` : '<span></span>'}
+          ${next ? `<button type="button" class="btn btn--sm btn--primary" data-select-theory="${next.id}">${next.num}. ${esc(next.title)} →</button>` : '<span></span>'}
+        </div>
       </article>
     `;
   }
@@ -557,7 +571,16 @@
             <button type="button" class="chip ${group === 'all' ? 'is-active' : ''}" data-prob-group="all">Tất cả (12)</button>
             <button type="button" class="chip ${group === 'quang' ? 'is-active' : ''}" data-prob-group="quang">Quang học · 3đ (3)</button>
             <button type="button" class="chip ${group === 'dien' ? 'is-active' : ''}" data-prob-group="dien">Điện &amp; Từ · 4đ (9)</button>
+            <button type="button" class="btn btn--sm btn--ghost" id="toggleAllSolutions">Mở hết lời giải</button>
           </div>
+        </div>
+
+        <div class="quick-jump mb-2" aria-label="Nhảy nhanh tới dạng bài">
+          ${filtered.map(tp => `
+            <button type="button" class="quick-jump__btn ${tp.group === 'quang' ? 'quick-jump__btn--quang' : ''}" data-scroll-to="prob-type-${tp.id}">
+              ${tp.num}. ${esc(tp.title.replace(/\(.*?\)/g, '').trim())}
+            </button>
+          `).join('')}
         </div>
 
         <div class="stack">
@@ -1036,105 +1059,130 @@
     const cram = DATA.cram || { plans: [], topTheory: [], coreFormulas: [], traps: [], checklist: [] };
     const plan = cram.plans.find(p => p.id === state.selectedCramPlan) || cram.plans[0];
     const doneChk = cram.checklist.filter(c => state.cramChecklist[c.id]).length;
+    const cTab = state.cramTab || 'plans';
+    const show = id => cTab === 'all' || cTab === id;
 
     el.innerHTML = `
       <div class="cram-shell">
         <section class="cram-banner">
-          <div class="row row--between">
+          <div class="cram-banner__top">
             <div>
-              <span class="cram-kicker">⚡ CHẾ ĐỘ CẤP TỐC / TRỌNG TÂM</span>
+              <span class="cram-kicker">⚡ CHẾ ĐỘ CẤP TỐC / TRỌNG TÂM · ${state.theme === 'dark' ? 'NỀN TỐI' : 'NỀN SÁNG'}</span>
               <h1 class="mt-1">Không gian sinh tồn phòng thi VLDC2</h1>
-              <p class="lead">Bỏ toàn bộ nội dung râu ria — tập trung 100% vào phần có tỉ suất điểm / thời gian (ROI) cao nhất: <strong>3đ Quang + Cụm Chương 9/Maxwell + 5 dạng Điện–Từ dễ ăn điểm</strong>.</p>
+              <p class="lead">Tập trung 100% vào phần điểm/thời gian cao nhất: <strong>3đ Quang + Cụm Chương 9/Maxwell + 5 dạng Điện–Từ dễ ăn điểm</strong>.</p>
             </div>
-            <button type="button" class="btn btn--ghost" id="exitCramBtn">← Quay lại Ôn toàn diện</button>
+            <div class="row">
+              <button type="button" class="btn btn--sm cram-banner__exit" id="cramThemeToggleBtn">${state.theme === 'dark' ? '☀ Chuyển nền sáng' : '☾ Chuyển nền tối'}</button>
+              <button type="button" class="btn btn--sm cram-banner__exit" id="exitCramBtn">← Ôn toàn diện</button>
+            </div>
           </div>
         </section>
 
-        <section class="mt-3">
-          <div class="section-head">
-            <div>
-              <h2>Chọn gói sinh tồn theo thời gian còn lại</h2>
+        <nav class="cram-subnav" aria-label="Điều hướng nhanh chế độ cấp tốc">
+          <button type="button" class="cram-pill ${cTab === 'plans' ? 'is-active' : ''}" data-cram-tab="plans">⏱ Lộ trình 24h–72h</button>
+          <button type="button" class="cram-pill ${cTab === 'formulas' ? 'is-active' : ''}" data-cram-tab="formulas">∑ Công thức 7đ</button>
+          <button type="button" class="cram-pill ${cTab === 'theory' ? 'is-active' : ''}" data-cram-tab="theory">✎ Top 8 Lý thuyết</button>
+          <button type="button" class="cram-pill ${cTab === 'traps' ? 'is-active' : ''}" data-cram-tab="traps">⚠ 12 Bẫy hay sai</button>
+          <button type="button" class="cram-pill ${cTab === 'checklist' ? 'is-active' : ''}" data-cram-tab="checklist">✓ Checklist (${doneChk}/${cram.checklist.length})</button>
+          <button type="button" class="cram-pill ${cTab === 'all' ? 'is-active' : ''}" data-cram-tab="all">Xem tất cả</button>
+        </nav>
+
+        ${show('plans') ? `
+          <section class="mt-2">
+            <div class="section-head">
+              <div><h2>Chọn gói sinh tồn theo thời gian còn lại</h2></div>
             </div>
-          </div>
-          <div class="cram-plan-grid">
-            ${cram.plans.map(p => `
-              <button type="button" class="cram-plan-card ${plan && plan.id === p.id ? 'is-active' : ''}" data-cram-plan="${p.id}">
-                <span class="plan-target">${esc(p.target)}</span>
-                <h3 class="mt-1">${esc(p.title)}</h3>
-                <p class="small muted mt-1">${esc(p.desc)}</p>
-              </button>
-            `).join('')}
-          </div>
-          ${plan ? `
-            <div class="stack-sm mt-2">
-              ${plan.blocks.map(b => `
-                <div class="cram-block">
-                  <div class="cram-block__head">
-                    <span class="cram-block__time">${esc(b.time)}</span>
-                    <strong>${esc(b.title)}</strong>
+            <div class="cram-plan-grid">
+              ${cram.plans.map(p => `
+                <button type="button" class="cram-plan-card ${plan && plan.id === p.id ? 'is-active' : ''}" data-cram-plan="${p.id}">
+                  <span class="plan-target">${esc(p.target)}</span>
+                  <strong>${esc(p.title)}</strong>
+                  <small>${esc(p.desc)}</small>
+                </button>
+              `).join('')}
+            </div>
+            ${plan ? `
+              <div class="stack-sm mt-2">
+                ${plan.blocks.map(b => `
+                  <div class="cram-block">
+                    <div class="cram-block__head">
+                      <span class="cram-block__time">${esc(b.time)}</span>
+                      <h3>${esc(b.title)}</h3>
+                    </div>
+                    <p>${fmt(b.detail)}</p>
                   </div>
-                  <p class="small mt-1">${fmt(b.detail)}</p>
+                `).join('')}
+              </div>
+            ` : ''}
+          </section>
+        ` : ''}
+
+        ${show('formulas') ? `
+          <section class="mt-2">
+            <h2>Công thức xương sống 7 điểm bài tập</h2>
+            <div class="cram-formula-strip mt-2">
+              ${cram.coreFormulas.map(f => `
+                <div class="cram-formula">
+                  <div class="tiny muted">${esc(f.label)}</div>
+                  <div class="mt-1">${f.tex}</div>
                 </div>
               `).join('')}
             </div>
-          ` : ''}
-        </section>
+          </section>
+        ` : ''}
 
-        <section class="mt-3">
-          <h2>Công thức xương sống 7 điểm bài tập</h2>
-          <div class="cram-formula-strip mt-2">
-            ${cram.coreFormulas.map(f => `
-              <div class="cram-formula">
-                <div class="tiny muted">${esc(f.label)}</div>
-                <div class="mt-1">${f.tex}</div>
-              </div>
-            `).join('')}
-          </div>
-        </section>
-
-        <section class="mt-3">
-          <h2>Khung mẫu Top 8 câu lý thuyết xác suất cao nhất</h2>
-          <div class="cram-grid-2 mt-2">
-            ${cram.topTheory.map(t => `
-              <article class="cram-theory-card">
-                <h3>${esc(t.title)}</h3>
-                <ul class="steps mt-1">
-                  ${t.points.map(pt => `<li>${fmt(pt)}</li>`).join('')}
-                </ul>
-              </article>
-            `).join('')}
-          </div>
-        </section>
-
-        <section class="mt-3">
-          <h2>Top 12 bẫy chết người trong phòng thi</h2>
-          <div class="trap-grid mt-2">
-            ${cram.traps.map(tr => `
-              <article class="trap-card">
-                <span class="trap-card__num">#${tr.num}</span>
-                <h4>${esc(tr.title)}</h4>
-                <p class="trap-fix mt-1">${esc(tr.fix)}</p>
-              </article>
-            `).join('')}
-          </div>
-        </section>
-
-        <section class="mt-3">
-          <div class="card card--danger">
-            <div class="row row--between">
-              <h3>Checklist 2 giờ trước khi vào phòng thi</h3>
-              <span class="badge badge--cram">${doneChk}/${cram.checklist.length} hoàn thành</span>
-            </div>
-            <div class="checklist mt-2">
-              ${cram.checklist.map(c => `
-                <label class="checklist-item">
-                  <input type="checkbox" data-cram-chk="${c.id}" ${state.cramChecklist[c.id] ? 'checked' : ''}>
-                  <span>${esc(c.text)}</span>
-                </label>
+        ${show('theory') ? `
+          <section class="mt-2">
+            <h2>Khung mẫu Top 8 câu lý thuyết xác suất cao nhất</h2>
+            <div class="cram-grid-2 mt-2">
+              ${cram.topTheory.map(t => `
+                <article class="cram-theory-card">
+                  <h3>${esc(t.title)}</h3>
+                  <ul class="steps mt-1">
+                    ${t.points.map(pt => `<li>${fmt(pt)}</li>`).join('')}
+                  </ul>
+                </article>
               `).join('')}
             </div>
-          </div>
-        </section>
+          </section>
+        ` : ''}
+
+        ${show('traps') ? `
+          <section class="mt-2">
+            <h2>Top 12 bẫy chết người trong phòng thi</h2>
+            <div class="trap-grid mt-2">
+              ${cram.traps.map(tr => `
+                <article class="trap-card">
+                  <span class="trap-card__num">#${tr.num}</span>
+                  <h4>${esc(tr.title)}</h4>
+                  <p class="trap-fix">${esc(tr.fix)}</p>
+                </article>
+              `).join('')}
+            </div>
+          </section>
+        ` : ''}
+
+        ${show('checklist') ? `
+          <section class="mt-2">
+            <div class="card card--danger">
+              <div class="row row--between">
+                <h3>Checklist 2 giờ trước khi vào phòng thi</h3>
+                <span class="badge badge--cram">${doneChk}/${cram.checklist.length} hoàn thành</span>
+              </div>
+              <div class="checklist mt-2">
+                ${cram.checklist.map(c => {
+                  const isDone = !!state.cramChecklist[c.id];
+                  return `
+                    <label class="checklist-item ${isDone ? 'is-done' : ''}">
+                      <input type="checkbox" data-cram-chk="${c.id}" ${isDone ? 'checked' : ''}>
+                      <span>${esc(c.text)}</span>
+                    </label>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          </section>
+        ` : ''}
       </div>
     `;
     renderMath(el);
@@ -1165,6 +1213,52 @@
       state.mode = 'standard';
       saveState();
       applyThemeAndMode();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+
+    if (e.target.closest('#cramThemeToggleBtn')) {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      saveState();
+      applyThemeAndMode();
+      return;
+    }
+
+    const cramTabBtn = e.target.closest('[data-cram-tab]');
+    if (cramTabBtn) {
+      state.cramTab = cramTabBtn.dataset.cramTab;
+      saveState();
+      renderCramView();
+      return;
+    }
+
+    if (e.target.closest('#expandAllSessions')) {
+      $$('.session').forEach(s => s.classList.add('is-open'));
+      return;
+    }
+
+    if (e.target.closest('#collapseAllSessions')) {
+      $$('.session').forEach(s => s.classList.remove('is-open'));
+      return;
+    }
+
+    if (e.target.closest('#toggleAllSolutions')) {
+      const sols = $$('#view details.solution');
+      const allOpen = sols.length && sols.every(d => d.open);
+      sols.forEach(d => { d.open = !allOpen; });
+      const btn = $('#toggleAllSolutions');
+      if (btn) btn.textContent = allOpen ? 'Mở hết lời giải' : 'Thu gọn lời giải';
+      return;
+    }
+
+    const scrollBtn = e.target.closest('[data-scroll-to]');
+    if (scrollBtn) {
+      const target = document.getElementById(scrollBtn.dataset.scrollTo);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+
+    if (e.target.closest('#backTopBtn')) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;
     }
@@ -1203,6 +1297,10 @@
       saveState();
       renderTheory($('#view'));
       renderMath($('#view'));
+      const panel = $('.detail-panel');
+      if (panel && window.innerWidth <= 1040) {
+        panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
       return;
     }
 
@@ -1444,6 +1542,11 @@
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') closeModal();
   });
+
+  window.addEventListener('scroll', () => {
+    const btn = $('#backTopBtn');
+    if (btn) btn.classList.toggle('is-show', window.scrollY > 360);
+  }, { passive: true });
 
   /* Header controls: Theme, Export, Import */
   $('#themeBtn')?.addEventListener('click', () => {
